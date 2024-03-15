@@ -1,0 +1,58 @@
+# Azure Network Security
+
+## Overview
+Azure Network Security provides comprehensive protection across the physical and logical network layers. This guide outlines best practices, segmentation strategies, DDoS protection, and the use of network security groups (NSGs) and Azure Firewall to secure your Azure environment.
+
+## General Resources
+- [Azure Network Security Docs- Homepage](https://learn.microsoft.com/en-us/azure/networking/security/)
+- [Azure Network Security Blogs](https://techcommunity.microsoft.com/t5/azure-network-security-blog/bg-p/AzureNetworkSecurityBlog)
+- [Best practices for network security - Microsoft Azure](https://learn.microsoft.com/en-us/azure/security/fundamentals/network-best-practices)
+- [Azure security baseline for Virtual Network](https://learn.microsoft.com/en-us/security/benchmark/azure/baselines/virtual-network-security-baseline)
+- [Secure networks with Zero Trust](https://learn.microsoft.com/en-us/security/zero-trust/)
+- [Zero Trust—Part 1: Networking](https://www.microsoft.com/security/blog/2020/07/08/zero-trust-networking/)
+- [Evolving Zero Trust – Microsoft Position Paper](https://query.prod.cms.rt.microsoft.com/cms/api/am/binary/RE4FCUY)
+
+## Segmentation
+Effective network segmentation is critical for minimizing the potential impact of a breach. Azure provides tools and practices for defining clear boundaries within your network architecture.
+
+- [Plan for landing zone network segmentation - Cloud Adoption Framework](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/azure-best-practices/landing-zone-segmentation)
+- [Implement network segmentation patterns - Microsoft Azure Well-Architected Framework](https://learn.microsoft.com/en-us/azure/architecture/framework/security/design-storage)
+- [VWAN Isolation scenarios VRFs and Virtual WAN – Cloudtrooper](https://cloudtrooper.net/2020/06/15/vwan-isolation-scenarios-vrfs-and-virtual-wan/)
+
+## Ingress Control
+Controlling inbound traffic is a fundamental aspect of network security, ensuring that only legitimate traffic can access your resources.
+
+### General Guidance
+- [Azure Network Architecture Best Practice](https://docs.microsoft.com/en-us/answers/questions/441407/index.html)
+
+## DDoS Protection
+Azure DDoS Protection safeguards your applications by monitoring and mitigating potential attacks.
+
+- [Azure DDoS Protection](https://learn.microsoft.com/en-us/azure/ddos-protection/ddos-protection-overview)
+- [Inline L7 DDoS Protection with Gateway Load Balancer](https://learn.microsoft.com/en-us/azure/load-balancer/load-balancer-standard-availability-zones)
+
+## Network Security Groups (NSGs)
+NSGs help you filter network traffic to and from Azure resources in an Azure Virtual Network (VNet).
+
+- [Azure network security groups overview](https://learn.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)
+- [Tutorial: Filter network traffic with a network security group (NSG) - Azure portal](https://learn.microsoft.com/en-us/azure/virtual-network/tutorial-filter-network-traffic)
+
+## NSG Flow Logs
+- [VNet flow logs (preview) - Azure Network Watcher](https://learn.microsoft.com/en-us/azure/network-watcher/network-watcher-nsg-flow-logging-portal)
+
+## Azure Firewall
+Azure Firewall is a managed, cloud-based network security service that protects your Azure Virtual Network resources.
+
+- [Azure Firewall Tips from the Field - Microsoft Community Hub](https://techcommunity.microsoft.com/t5/azure-networking-blog/bg-p/AzureNetworkingBlog)
+- [Azure Firewall NAT Behaviors](https://learn.microsoft.com/en-us/azure/firewall/firewall-multi-hub-spoke)
+- [Azure Firewall forced tunneling](https://learn.microsoft.com/en-us/azure/firewall/forced-tunneling)
+
+## Network Virtual Appliances (NVAs)
+- [Routing via NVA Scenario: Route traffic through a Network Virtual Appliance (NVA) - Azure Virtual WAN](https://learn.microsoft.com/en-us/azure/virtual-wan/virtual-wan-route-traffic-through-nva)
+
+## Azure Bastion
+- [Configure Bastion for native client connections - Azure Bastion](https://learn.microsoft.com/en-us/azure/bastion/bastion-connect-vm-rdp)
+
+## Azure Virtual Network Manager
+- [Securing Your Virtual Networks with Azure Virtual Network Manager - Microsoft Community Hub](https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/securing-your-virtual-networks-with-azure-virtual-network/ba-p/2241581)
+- [Quickstart: Create a mesh network topology with Azure Virtual Network Manager using Terraform](https://learn.microsoft.com/en-us/azure/virtual-network-manager/quickstart-create-mesh-with-terraform)
