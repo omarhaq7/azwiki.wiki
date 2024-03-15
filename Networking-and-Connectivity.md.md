@@ -20,6 +20,49 @@ Discover guidelines for setting up networking for workloads migrated to Azure an
 - [Best practices for network security - Microsoft Azure](https://learn.microsoft.com/en-us/azure/best-practices-network-security)
 - [Best practices to secure your Azure Virtual WAN - Microsoft Community Hub](https://techcommunity.microsoft.com/t5/azure-networking-blog/bg-p/AzureNetworkingBlog)
 
+
+
+## ExpressRoute
+Deep dive into Azure ExpressRoute features, pricing, and how to establish private connectivity to Azure services.
+
+- [FAQ - Azure ExpressRoute](https://learn.microsoft.com/en-us/azure/expressroute/expressroute-faqs)
+- [Configure ExpressRoute Direct: CLI](https://learn.microsoft.com/en-us/azure/expressroute/how-to-expressroute-direct-cli)
+
+## Firewall and Network Security
+Explore Azure Firewall features, NAT behaviors, and how to implement network security groups.
+
+- [Azure Firewall Tips from the Field - Microsoft Community Hub](https://techcommunity.microsoft.com/t5/azure-networking-blog/bg-p/AzureNetworkingBlog)
+
+## Azure Virtual Network Manager
+Understand how to use Azure Virtual Network Manager to secure, connect, and simplify network resources.
+
+- [Securing Your Virtual Networks with Azure Virtual Network Manager - Microsoft Community Hub](https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/securing-your-virtual-networks-with-azure-virtual-network/ba-p/2241581)
+
+## Private Link & Service Endpoints
+Compare Private Link and Service Endpoints, and learn how to manage network policies for private endpoints.
+
+- [Manage network policies for private endpoints - Azure Private Link](https://learn.microsoft.com/en-us/azure/private-link/private-endpoint-overview)
+
+## VPN Gateway and NAT Gateway
+Configure BGP for VPN Gateway and understand the supported metrics for NAT Gateway.
+
+- [Configure BGP for VPN Gateway: Portal - Azure VPN Gateway](https://learn.microsoft.com/en-us/azure/vpn-gateway/bgp-howto)
+
+## Virtual WAN
+Dive into the documentation and best practices for deploying and managing Azure Virtual WAN.
+
+- [About virtual hub routing - Azure Virtual WAN](https://learn.microsoft.com/en-us/azure/virtual-wan/virtual-wan-about)
+
+## IP Management
+Handle IP management tasks like secondary CIDR additions and overlapping IP scenarios.
+
+- [Tip 224 - How to add a new CIDR to an existing Virtual Network](https://azure.microsoft.com/en-us/blog/azure-tips-and-tricks224/)
+
+## Workshops / Demos
+Participate in workshops and demos to get hands-on experience with enterprise-class networking in Azure.
+
+- [Enterprise-class networking in Azure.md - Microsoft Cloud Workshop](https://github.com/microsoft/MCW-Enterprise-class-networking/blob/main/Hands-on%20lab/HOL%20step-by-step%20-%20Enterprise-class%20networking%20in%20Azure.md)
+
 # Azure Networking Resources on GitHub
 
 Below is a curated list of repositories related to Azure networking that could prove invaluable for cloud solutions architects.
@@ -68,45 +111,3 @@ Utilize Terraform to automate the provisioning and management of your Azure netw
 
 - [azurerm_virtual_wan - Terraform Registry](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/virtual_wan)
 - [Sample Virtual WAN Terraform Repository](https://github.com/kaysalawu/azure-network-terraform/tree/main/2-virtual-wan)
-
-## ExpressRoute
-Deep dive into Azure ExpressRoute features, pricing, and how to establish private connectivity to Azure services.
-
-- [FAQ - Azure ExpressRoute](https://learn.microsoft.com/en-us/azure/expressroute/expressroute-faqs)
-- [Configure ExpressRoute Direct: CLI](https://learn.microsoft.com/en-us/azure/expressroute/how-to-expressroute-direct-cli)
-
-## Firewall and Network Security
-Explore Azure Firewall features, NAT behaviors, and how to implement network security groups.
-
-- [Azure Firewall Tips from the Field - Microsoft Community Hub](https://techcommunity.microsoft.com/t5/azure-networking-blog/bg-p/AzureNetworkingBlog)
-
-## Azure Virtual Network Manager
-Understand how to use Azure Virtual Network Manager to secure, connect, and simplify network resources.
-
-- [Securing Your Virtual Networks with Azure Virtual Network Manager - Microsoft Community Hub](https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/securing-your-virtual-networks-with-azure-virtual-network/ba-p/2241581)
-
-## Private Link & Service Endpoints
-Compare Private Link and Service Endpoints, and learn how to manage network policies for private endpoints.
-
-- [Manage network policies for private endpoints - Azure Private Link](https://learn.microsoft.com/en-us/azure/private-link/private-endpoint-overview)
-
-## VPN Gateway and NAT Gateway
-Configure BGP for VPN Gateway and understand the supported metrics for NAT Gateway.
-
-- [Configure BGP for VPN Gateway: Portal - Azure VPN Gateway](https://learn.microsoft.com/en-us/azure/vpn-gateway/bgp-howto)
-
-## Virtual WAN
-Dive into the documentation and best practices for deploying and managing Azure Virtual WAN.
-
-- [About virtual hub routing - Azure Virtual WAN](https://learn.microsoft.com/en-us/azure/virtual-wan/virtual-wan-about)
-
-## IP Management
-Handle IP management tasks like secondary CIDR additions and overlapping IP scenarios.
-
-- [Tip 224 - How to add a new CIDR to an existing Virtual Network](https://azure.microsoft.com/en-us/blog/azure-tips-and-tricks224/)
-
-## Workshops / Demos
-Participate in workshops and demos to get hands-on experience with enterprise-class networking in Azure.
-
-- [Enterprise-class networking in Azure.md - Microsoft Cloud Workshop](https://github.com/microsoft/MCW-Enterprise-class-networking/blob/main/Hands-on%20lab/HOL%20step-by-step%20-%20Enterprise-class%20networking%20in%20Azure.md)
-
