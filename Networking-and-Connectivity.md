@@ -20,13 +20,48 @@ Discover guidelines for setting up networking for workloads migrated to Azure an
 - [Best practices for network security - Microsoft Azure](https://learn.microsoft.com/en-us/azure/best-practices-network-security)
 - [Best practices to secure your Azure Virtual WAN - Microsoft Community Hub](https://techcommunity.microsoft.com/t5/azure-networking-blog/bg-p/AzureNetworkingBlog)
 
-## General Repositories
-Access a collection of GitHub repositories with valuable content and tools for Azure networking.
+# Azure Networking Resources on GitHub
 
-1. [dmauser (Daniel Mauser) - GitHub](https://github.com/dmauser)
-2. [mddazure (Marc de Droog) - GitHub](https://github.com/mddazure)
-3. [nehalineogi/azure-networking - GitHub](https://github.com/nehalineogi/azure-networking)
-4. ... _(More repositories continue in the same fashion.)_
+Below is a curated list of repositories related to Azure networking that could prove invaluable for cloud solutions architects.
+
+## General Networking Repositories
+These repositories offer a range of content from starting guides to advanced networking designs and implementations.
+
+- [Daniel Mauser - dmauser](https://github.com/dmauser): A collection of networking labs and examples, great as a starting point.
+- [Marc de Droog - mddazure](https://github.com/mddazure): Various Azure networking resources and tools.
+- [Azure Networking Design and Architectures - nehalineogi](https://github.com/nehalineogi/azure-networking): Designs and code for complex Azure networking scenarios.
+- [Collection of Terraform Codes - kaysalawu](https://github.com/kaysalawu/azure-network-terraform): Terraform codes for Azure network topologies like Virtual WAN, hub-and-spoke models, and more.
+- [Azure Terraform Modules](https://github.com/Azure/terraform-azurerm-azuread): Official Terraform modules for Azure resources.
+- [Network Segmentation IaC Samples - erjosito](https://github.com/erjosito/segmentation-iac): Infrastructure as Code samples for Azure network segmentation.
+- [Azure Network Security Resources - Azure](https://github.com/Azure/Azure-Network-Security): Official resources for improving network security in Azure.
+- [Cross-Solution Network Designs - nehalineogi](https://github.com/nehalineogi/azure-cross-solution-network-architectures): Network designs involving Azure PaaS and on-premise connectivity.
+- [Azure Testbed Deployment - poomnupong](https://github.com/poomnupong/azure-cat01): Deploying common Azure testbeds using GitHub Actions.
+
+## Virtual WAN and ExpressRoute
+Focused on Azure's Virtual WAN service and ExpressRoute connections, these repos provide detailed guidance and examples.
+
+- [vWAN and AVNM for Red-Blue Environments - Danieleg82](https://github.com/Danieleg82/vWAN-and-AVNM-For-Red-Blue): Implementing Virtual WAN with advanced network manager for security-focused environments.
+- [ExpressRoute Resiliency - cynthiatreger](https://github.com/cynthiatreger/er-resiliency): A deep dive into the resiliency aspects of Azure ExpressRoute.
+- [ExpressRoute 'Bowtie' model - Danieleg82](https://github.com/Danieleg82/Exr-Bowtie): Exploring the 'Bowtie' routing model for ExpressRoute.
+
+## Site-to-Site VPN
+For architectures that require secure site-to-site connectivity, these resources provide guidance and code.
+
+- [Azure Site-to-Site VPN Overview - Danieleg82](https://github.com/Danieleg82/AzureS2SVPN-Overview): An overview of setting up site-to-site VPNs in Azure.
+
+## Private Endpoints and Service Topologies
+These repositories delve into the management of Azure Private Endpoints and DNS Zones, offering strategies for various network topologies.
+
+- [Private Endpoint Topologies - paolosalvatori](https://github.com/paolosalvatori/private-endpoints-topologies): Managing Azure Private Endpoints in complex network topologies.
+
+## Global Black Belt (GBB) Repositories
+Resources and examples provided by Azure's Global Black Belts, which are specialized in high-complexity scenarios.
+
+- [Adam Stuart - adstuart](https://github.com/adstuart)
+- [Daniele Gaiulli - Danieleg82](https://github.com/Danieleg82)
+- [Cynthia Treger - cynthiatreger](https://github.com/cynthiatreger)
+- [Marc de Droog - mddazure](https://github.com/mddazure)
+
 
 ## Network Automation with Terraform
 Utilize Terraform to automate the provisioning and management of your Azure networking resources.
