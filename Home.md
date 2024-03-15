@@ -9,7 +9,7 @@ Welcome to the Azure Cloud Architecture Wiki. This wiki aims to provide insights
 - [Compute](Compute.md)
 - [Storage](Storage.md)
 - [Identity and Access Management (IAM)](Identity-and-Access-Management.md)
-- [Cost Management](Cost Management.md)
+- [Cost Management](Cost-Management.md)
 - [Governance and Compliance](Governance-and-Compliance.md)
 - [Disaster Recovery and Backup](Disaster-Recovery-and-Backup.md)
 - [Monitoring and Operations](Monitoring-and-Operations.md)
