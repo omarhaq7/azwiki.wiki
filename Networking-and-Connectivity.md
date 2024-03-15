@@ -34,9 +34,6 @@ Utilize Terraform to automate the provisioning and management of your Azure netw
 - [azurerm_virtual_wan - Terraform Registry](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/virtual_wan)
 - [Sample Virtual WAN Terraform Repository](https://github.com/kaysalawu/azure-network-terraform/tree/main/2-virtual-wan)
 
-## Load Balancing
-_Information on load balancing will be added here._
-
 ## ExpressRoute
 Deep dive into Azure ExpressRoute features, pricing, and how to establish private connectivity to Azure services.
 
