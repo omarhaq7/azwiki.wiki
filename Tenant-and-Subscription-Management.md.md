@@ -39,6 +39,3 @@ Effective governance of Azure subscriptions is necessary to maintain compliance 
 ### Subscription Governance
 - [Block users from creating Azure subscriptions](https://stackoverflow.com/questions/how-block-user-from-creating-azure-subscription)
 - [Visual Studio Subscription Support](https://visualstudio.microsoft.com/support/)
-
-## GitHub Repositories
-- [Azure Governance Best Practices](https://github.com/Azure/azure-policy): This repository contains examples and best practices for implementing Azure Policy to manage and govern your subscriptions and resources.
