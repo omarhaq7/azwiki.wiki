@@ -6,6 +6,7 @@ Welcome to the Azure Cloud Architecture Wiki. This wiki aims to provide insights
 ## Table of Contents
 - [Tenant and Subscription Management](Tenant-and-Subscription-Management.md)
 - [Networking and Connectivity](Networking-and-Connectivity.md)
+- [Network Security](Network-Security.md)
 - [Compute](Compute.md)
 - [Storage](Storage.md)
 - [Identity and Access Management (IAM)](Identity-and-Access-Management.md)
