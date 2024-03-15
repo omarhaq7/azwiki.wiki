@@ -21,9 +21,7 @@ Effective network segmentation is critical for minimizing the potential impact o
 
 ## Ingress Control
 Controlling inbound traffic is a fundamental aspect of network security, ensuring that only legitimate traffic can access your resources.
-
-### General Guidance
-- [Azure Network Architecture Best Practice](https://docs.microsoft.com/en-us/answers/questions/441407/index.html)
+...Section in work
 
 ## DDoS Protection
 Azure DDoS Protection safeguards your applications by monitoring and mitigating potential attacks.
