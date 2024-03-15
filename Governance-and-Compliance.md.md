@@ -12,9 +12,7 @@ Azure Governance encompasses tools, practices, and guidelines for managing and s
 
 - **JulianHayward/Azure-MG-Sub-Governance-Reporting** - [GitHub Repository](https://github.com/JulianHayward/Azure-MG-Sub-Governance-Reporting)
 
-## Decks
 
-- **Azure governance Security & Management** - [Download PPTX](https://sharepoint.com/Azure-governance-Security-Management.pptx)
 
 ## Management Groups
 
