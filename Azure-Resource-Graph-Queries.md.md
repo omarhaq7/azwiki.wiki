@@ -1,6 +1,6 @@
 # Azure Resource Graph Queries - Storage
 ## List properties of Azure Storage Accounts
-'
+'''
 Resources
 | where type == 'microsoft.storage/storageaccounts'
 | project 
@@ -15,4 +15,4 @@ Resources
     allowBlobPublicAccess = properties.allowBlobPublicAccess, 
     minimumTlsVersion = properties.minimumTlsVersion,
     publicNetworkAccess = properties.publicNetworkAccess
-'
+'''
