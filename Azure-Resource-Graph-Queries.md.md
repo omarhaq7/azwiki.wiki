@@ -20,7 +20,6 @@ Resources
 
 ## List all storage accounts with Blob public access (anonymous access) is enabled
 
-```kql
 Resources
 | where type == 'microsoft.storage/storageaccounts'
 | where properties.allowBlobPublicAccess == true
@@ -36,5 +35,6 @@ Resources
     allowBlobPublicAccess = properties.allowBlobPublicAccess, 
     minimumTlsVersion = properties.minimumTlsVersion,
     publicNetworkAccess = properties.publicNetworkAccess
+
 
 
