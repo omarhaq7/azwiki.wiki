@@ -36,6 +36,12 @@ Resources
     minimumTlsVersion = properties.minimumTlsVersion,
     publicNetworkAccess = properties.publicNetworkAccess
 ```
-
+## List all storage accounts with no network rules
+```kql
+resources
+| where type =~ 'microsoft.storage/storageAccounts'
+| extend networkACLs_defaultAction=parse_json(properties.networkAcls).defaultAction
+| where networkACLs_defaultAction =~ 'allow'
+```
 
 
