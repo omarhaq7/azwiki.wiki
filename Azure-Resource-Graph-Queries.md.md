@@ -1,3 +1,28 @@
+# Azure Resource Graph Queries - Networking
+
+## List All VNets, Subnets and NSG Associations
+
+```kql
+Resources
+| where type =~ 'microsoft.network/virtualnetworks'
+| project vnetId = id, vnetName = name, resourceGroup, location, subnets = properties.subnets
+| mv-expand subnets
+| extend subnetName = subnets.name, subnetId = subnets.id, nsgId = tostring(subnets.properties.networkSecurityGroup.id)
+| project vnetName, vnetId, resourceGroup, location, subnetName, subnetId, nsgId
+```
+
+## Identify Uunassociated NSGs in Azure Virtual Network Subnets
+
+```kql
+Resources
+| where type =~ 'microsoft.network/virtualnetworks'
+| project vnetId = id, vnetName = name, resourceGroupName = resourceGroup, location, subnets = properties.subnets
+| mv-expand subnets
+| extend subnetName = subnets.name, subnetId = subnets.id, nsgId = tostring(subnets.properties.networkSecurityGroup.id)
+| where isempty(nsgId)
+| project vnetName, vnetId, resourceGroupName, location, subnetName, subnetId, nsgId
+```
+
 # Azure Resource Graph Queries - Storage
 
 ## List properties of Azure Storage Accounts
