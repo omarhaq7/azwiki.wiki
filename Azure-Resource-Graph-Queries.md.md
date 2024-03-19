@@ -11,7 +11,7 @@ Resources
 | project vnetName, vnetId, resourceGroup, location, subnetName, subnetId, nsgId
 ```
 
-## Identify Uunassociated NSGs in Azure Virtual Network Subnets
+## Identify Unassociated NSGs in Azure Virtual Network Subnets
 
 ```kql
 Resources
