@@ -4,9 +4,18 @@ https://techcommunity.microsoft.com/t5/fasttrack-for-azure/aks-review-1-2-networ
 https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/private-aks-and-acr-using-private-endpoint-part-2-2/ba-p/3122281
 https://learn.microsoft.com/en-us/azure/aks/operator-best-practices-network
 
-## CNI Options
+## Network Security in AKS
+https://learn.microsoft.com/en-US/azure/aks/api-server-vnet-integration (in preview)
+https://learn.microsoft.com/en-us/azure/aks/private-clusters?tabs=azure-portal#use-a-private-endpoint-connection
+
+## CNI
+### CNI Flowchart 
+![image](https://github.com/omarhaq7/azwiki/assets/116299060/438e347f-e8a6-4a2a-9943-fa1cf8013d89)
+
+### CNI Plugins
 https://learn.microsoft.com/en-us/azure/aks/configure-azure-cni?tabs=configure-networking-portal
 https://learn.microsoft.com/en-us/azure/aks/configure-azure-cni?tabs=configure-networking-portal
 
 ## Network Policies in AKS
 https://learn.microsoft.com/en-us/azure/aks/use-network-policies
+
