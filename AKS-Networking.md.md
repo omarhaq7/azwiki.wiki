@@ -5,6 +5,12 @@
 ### Best Practices
 * https://learn.microsoft.com/en-us/azure/aks/operator-best-practices-network
 
+## Load Balancing in AKS
+### AFD
+https://techcommunity.microsoft.com/t5/fasttrack-for-azure/end-to-end-tls-with-aks-azure-front-door-azure-private-link/ba-p/4081775
+### Kube Proxy
+https://learn.microsoft.com/en-us/azure/aks/configure-kube-proxy
+
 ## Network Security in AKS
 * https://learn.microsoft.com/en-US/azure/aks/api-server-vnet-integration (in preview)
 * https://learn.microsoft.com/en-us/azure/aks/private-clusters?tabs=azure-portal#use-a-private-endpoint-connection
