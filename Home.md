@@ -32,7 +32,7 @@ Welcome to the Azure Cloud Architecture Wiki. This wiki aims to provide insights
 Containers and microservices are foundational to modern application development and deployment practices. Azure provides robust services to support containerized applications, enabling scalable, efficient, and secure architectures. Below, we delve into key Azure services and concepts in the container ecosystem.
 
 - **Azure Kubernetes Service (AKS)**
-    - [Introduction to AKS](AKS-Introduction.md): Understand the basics of AKS and how it can simplify the deployment, management, and operations of Kubernetes.
+    - [Introduction to AKS](AKS.md): Understand the basics of AKS and how it can simplify the deployment, management, and operations of Kubernetes.
     - [AKS Networking](AKS-Networking.md): Deep dive into networking concepts within AKS, covering network models, integration with Azure networking resources, and best practices for security and performance.
     - [Managing Containers in AKS](Managing-Containers-in-AKS.md): Guidelines on container management, scaling, and deployment strategies within AKS environments.
     - [Monitoring and Security in AKS](Monitoring-and-Security-in-AKS.md): Explore tools and practices for monitoring AKS clusters and securing your containerized applications.
