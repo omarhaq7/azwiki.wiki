@@ -1,4 +1,47 @@
-# General Commands
+# Azure CLI Quick Reference Guide
+
+This page serves as a quick reference for the most frequently used Azure CLI commands, essential for Azure administration tasks including resource management, network configuration, and Azure Policy administration.
+
+## Prerequisites
+- Azure CLI installed ([Installation guide](https://docs.microsoft.com/cli/azure/install-azure-cli))
+- Logged in to your Azure account (`az login`)
+
+## Common Commands
+
+### Resource Management
+- **Create a resource group**: `az group create --name <GroupName> --location <Location>`
+- **List resource groups**: `az group list --output table`
+- **Delete a resource group**: `az group delete --name <GroupName>`
+
+### Azure Policy
+- **Initiate a policy scan**: 'az policy state trigger-scan'
+- **Assign a policy**: `az policy assignment create --name <AssignmentName> --scope <Scope> --policy <PolicyId>`
+- **List policy assignments**: `az policy assignment list`
+- **Delete a policy assignment**: `az policy assignment delete --name <AssignmentName>`
+
+### Virtual Machines
+- **Create a VM**: `az vm create --resource-group <GroupName> --name <VMName> --image UbuntuLTS --generate-ssh-keys`
+- **Start a VM**: `az vm start --resource-group <GroupName> --name <VMName>`
+- **Stop a VM**: `az vm stop --resource-group <GroupName> --name <VMName>`
+
+### Storage Accounts
+- **Create a storage account**: `az storage account create --name <AccountName> --resource-group <GroupName> --location <Location> --sku Standard_LRS`
+- **List storage accounts**: `az storage account list`
+
+### Networking
+- **Create a virtual network**: `az network vnet create --resource-group <GroupName> --name <VNetName> --address-prefix 10.0.0.0/16`
+- **Create a subnet**: `az network vnet subnet create --resource-group <GroupName> --vnet-name <VNetName> --name <SubnetName> --address-prefixes 10.0.0.0/24`
+
+### Azure Active Directory
+- **Create a user**: `az ad user create --display-name <DisplayName> --password <Password> --user-principal-name <UserPrincipalName>`
+- **List users**: `az ad user list`
+- **Delete a user**: `az ad user delete --id <UserPrincipalName>`
+
+## Additional Resources
+For a comprehensive guide and additional commands, refer to the [Azure CLI documentation](https://docs.microsoft.com/cli/azure/).
+
+Remember, Azure CLI commands can be executed in PowerShell, Command Prompt, or any shell that supports it, offering a flexible way to script and automate your Azure management tasks.
+
 
 # Azure Policy
 az policy state trigger-scan 
