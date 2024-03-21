@@ -29,7 +29,7 @@ This page serves as a quick reference for the most frequently used Azure CLI com
 - **List storage accounts**: `az storage account list`
 
 ### Networking
-- ** check network traffic on a specific eth interface**: `ethtool -S eth0 | grep ' vf_'`
+- **Check network traffic on a specific eth interface**: `ethtool -S eth0 | grep ' vf_'`
 - **Create a virtual network**: `az network vnet create --resource-group <GroupName> --name <VNetName> --address-prefix 10.0.0.0/16`
 - **Create a subnet**: `az network vnet subnet create --resource-group <GroupName> --vnet-name <VNetName> --name <SubnetName> --address-prefixes 10.0.0.0/24`
 
