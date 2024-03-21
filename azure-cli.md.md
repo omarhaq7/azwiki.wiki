@@ -39,9 +39,3 @@ This page serves as a quick reference for the most frequently used Azure CLI com
 
 ## Additional Resources
 For a comprehensive guide and additional commands, refer to the [Azure CLI documentation](https://docs.microsoft.com/cli/azure/).
-
-Remember, Azure CLI commands can be executed in PowerShell, Command Prompt, or any shell that supports it, offering a flexible way to script and automate your Azure management tasks.
-
-
-# Azure Policy
-az policy state trigger-scan 
