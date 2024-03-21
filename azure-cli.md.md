@@ -14,7 +14,7 @@ This page serves as a quick reference for the most frequently used Azure CLI com
 - **Delete a resource group**: `az group delete --name <GroupName>`
 
 ### Azure Policy
-- **Initiate a policy scan**: 'az policy state trigger-scan'
+- **Initiate a policy scan**: 'az policy state trigger-scan --no-wait'
 - **Assign a policy**: `az policy assignment create --name <AssignmentName> --scope <Scope> --policy <PolicyId>`
 - **List policy assignments**: `az policy assignment list`
 - **Delete a policy assignment**: `az policy assignment delete --name <AssignmentName>`
