@@ -33,10 +33,11 @@ This page serves as a quick reference for the most frequently used Azure CLI com
 - **Create a virtual network**: `az network vnet create --resource-group <GroupName> --name <VNetName> --address-prefix 10.0.0.0/16`
 - **Create a subnet**: `az network vnet subnet create --resource-group <GroupName> --vnet-name <VNetName> --name <SubnetName> --address-prefixes 10.0.0.0/24`
 
-### Azure Active Directory
+### Azure Active Directory / Entra ID
 - **Create a user**: `az ad user create --display-name <DisplayName> --password <Password> --user-principal-name <UserPrincipalName>`
 - **List users**: `az ad user list`
 - **Delete a user**: `az ad user delete --id <UserPrincipalName>`
+- **Add managed identity to a group**: ``az ad group member add --group <Group Object ID or Name> --member-id <Object ID of your managed identity>`
 
 ### Deployment Stacks
 - **Create an Deployment stack and exclude a security principal (User, Group or SPN)**: `az stack group create --name teststack --resource-group stack-rg --template-file main.bicep --deny-settings-mode denyDelete --deny-settings-excluded-principals '<principalobjectid>'`
