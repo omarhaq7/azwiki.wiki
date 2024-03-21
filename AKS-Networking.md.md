@@ -11,6 +11,9 @@ https://learn.microsoft.com/en-us/azure/aks/operator-best-practices-network
 ## CNI
 ### CNI Flowchart 
 ![image](https://github.com/omarhaq7/azwiki/assets/116299060/438e347f-e8a6-4a2a-9943-fa1cf8013d89)
+Source: [how-to-choose-the-right-network-plugin-for-your-aks-cluster-a/ba-p/3969292](https://techcommunity.microsoft.com/t5/apps-on-azure-blog/how-to-choose-the-right-network-plugin-for-your-aks-cluster-a/ba-p/3969292)
+
+
 
 ### CNI Plugins
 https://learn.microsoft.com/en-us/azure/aks/configure-azure-cni?tabs=configure-networking-portal
