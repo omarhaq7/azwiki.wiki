@@ -72,5 +72,6 @@ Containers and microservices are foundational to modern application development 
 <summary><b>Development & DevOps</b></summary>
 
 - [DevOps and Automation](DevOps-and-Automation.md)
+- [Azure CLI](azure-cli.md)
 
 </details>
