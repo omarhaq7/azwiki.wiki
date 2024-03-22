@@ -58,7 +58,11 @@ Containers and microservices are foundational to modern application development 
 </details>
 
 <details>
-<summary><b>Management & Operations</b></summary>
+<summary><b>Management & Governance</b></summary>
+
+**Azure Policy**
+- [Azure Policy](Azure-Policy.md)
+
 
 - **Operational Excellence**
     - [Cost Management](Cost-Management.md)
