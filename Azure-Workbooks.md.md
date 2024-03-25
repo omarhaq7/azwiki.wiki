@@ -2,6 +2,10 @@
 https://github.com/Azure/Microsoft-Defender-for-Cloud/tree/main/Workbooks#contributing
 
 ## Use-case specific
+### Network Security
+* https://techcommunity.microsoft.com/t5/azure-network-security-blog/introducing-the-network-security-dashboard-for-microsoft/ba-p/2779842
 * https://github.com/Azure/Microsoft-Defender-for-Cloud/tree/main/Workbooks/Compute%20Security%20Dashboard
+
+### Security
 * https://github.com/Azure/Microsoft-Defender-for-Cloud/tree/main/Workbooks/WellArchitected%20Framework%20Security
 * https://github.com/Azure/Microsoft-Defender-for-Cloud/tree/main/Workbooks/Azure%20Security%20Benchmark%20v3
