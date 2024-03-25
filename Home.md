@@ -73,6 +73,15 @@ Containers and microservices are foundational to modern application development 
 </details>
 
 <details>
+<summary><b>Development & DevOps</b></summary>
+
+- [DevOps and Automation](DevOps-and-Automation.md)
+- [Azure CLI](azure-cli.md)
+
+</details>
+
+
+<details>
 <summary><b>Operations & Management</b></summary>
 Comprehensive management and robust operations are the backbones of Azure infrastructure. This major section encompasses tools, practices, and strategies for monitoring, operating, troubleshooting, and optimizing your Azure resources.
 
@@ -123,71 +132,5 @@ Comprehensive management and robust operations are the backbones of Azure infras
 
 - [Log Analytics](Log-Analytics.md): Aggregate and analyze log data.
 - [Azure Sentinel](Azure-Sentinel.md): Oversee enterprise-level security and log management.
-
-</details>
-
-</details>
-
-
-## Operations & Monitoring
-
-In this section, we cover the extensive monitoring tools and operational practices necessary to manage Azure cloud environments effectively, including hybrid scenarios and specialized managed instances.
-
-<details>
-<summary><b>Monitoring & Insights</b></summary>
-
-- [Azure Monitor](Azure-Monitor.md)
-- [Application Insights](Application-Insights.md)
-
-</details>
-
-<details>
-<summary><b>Hybrid Monitoring</b></summary>
-
-- [Hybrid Cloud Monitoring](Hybrid-Cloud-Monitoring.md): Strategies and tools for monitoring across your hybrid cloud environment.
-- [Azure Arc](Azure-Arc.md): Use Azure Arc to extend Azure management and services to any infrastructure.
-- [Azure Stack](Azure-Stack.md): Learn how Azure Stack integrates with your on-premises infrastructure for consistent hybrid cloud monitoring.
-
-</details>
-
-<details>
-<summary><b>Azure SCOM Managed Instance</b></summary>
-
-- [Introduction to Azure SCOM Managed Instance](Azure-SCOM-Managed-Instance.md): Overview of Azure SCOM Managed Instance and its integration within Azure.
-- [Monitoring with SCOM](Monitoring-with-SCOM.md): Deep dive into monitoring Azure resources using System Center Operations Manager Managed Instance.
-- [Best Practices for SCOM in Azure](SCOM-Best-Practices.md): Guidelines and best practices for deploying and managing SCOM Managed Instance in Azure.
-
-</details>
-
-<details>
-<summary><b>Operations Management</b></summary>
-
-- [Service Health](Service-Health.md)
-- [Automation & Scaling](Automation-and-Scaling.md)
-
-</details>
-
-<details>
-<summary><b>Troubleshooting & Diagnostics</b></summary>
-
-- [Troubleshooting Guides](Troubleshooting-Guides.md)
-- [Diagnostic Tools](Diagnostic-Tools.md)
-
-</details>
-
-<details>
-<summary><b>Logging & Analysis</b></summary>
-
-- [Log Analytics](Log-Analytics.md)
-- [Azure Sentinel](Azure-Sentinel.md)
-
-</details>
-
-
-<details>
-<summary><b>Development & DevOps</b></summary>
-
-- [DevOps and Automation](DevOps-and-Automation.md)
-- [Azure CLI](azure-cli.md)
 
 </details>
