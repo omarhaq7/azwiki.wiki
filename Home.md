@@ -105,9 +105,7 @@ Comprehensive management and robust operations are the backbones of Azure infras
 <details>
 <summary><b>Azure SCOM Managed Instance</b></summary>
 
-- [Introduction to Azure SCOM Managed Instance](Azure-SCOM-Managed-Instance.md): Leverage SCOM for Azure resource monitoring.
-- [Monitoring with SCOM](Monitoring-with-SCOM.md): Utilize SCOM for in-depth Azure monitoring.
-- [Best Practices for SCOM in Azure](SCOM-Best-Practices.md): Optimize SCOM deployment in Azure.
+- [Azure SCOM Managed Instance](Azure-SCOM-Managed-Instance.md): Leverage SCOM for Azure resource monitoring.
 
 </details>
 
