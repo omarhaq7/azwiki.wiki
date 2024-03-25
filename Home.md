@@ -134,3 +134,11 @@ Comprehensive management and robust operations are the backbones of Azure infras
 - [Azure Sentinel](Azure-Sentinel.md): Oversee enterprise-level security and log management.
 
 </details>
+
+<details>
+<summary><b>Well-Architected</b></summary>
+
+- [Reliability](WAF-Reliability.md): Reliability Pillar. 
+- [Security](WAF-Security.md): Security Pillar.
+
+</details>
