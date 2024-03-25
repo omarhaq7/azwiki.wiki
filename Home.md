@@ -72,6 +72,63 @@ Containers and microservices are foundational to modern application development 
 
 </details>
 
+<details>
+<summary><b>Operations & Management</b></summary>
+Comprehensive management and robust operations are the backbones of Azure infrastructure. This major section encompasses tools, practices, and strategies for monitoring, operating, troubleshooting, and optimizing your Azure resources.
+
+<details>
+<summary><b>Monitoring & Insights</b></summary>
+
+- [Azure Monitor](Azure-Monitor.md): Use Azure Monitor to collect, analyze, and act on telemetry data.
+- [Application Insights](Application-Insights.md): Integrate Application Insights for application performance management.
+
+</details>
+
+<details>
+<summary><b>Hybrid Monitoring</b></summary>
+
+- [Hybrid Cloud Monitoring](Hybrid-Cloud-Monitoring.md): Approaches for monitoring across your hybrid cloud environments.
+- [Azure Arc](Azure-Arc.md): Extend Azure management to any infrastructure.
+- [Azure Stack](Azure-Stack.md): Achieve hybrid cloud consistency with Azure Stack.
+
+</details>
+
+<details>
+<summary><b>Azure SCOM Managed Instance</b></summary>
+
+- [Introduction to Azure SCOM Managed Instance](Azure-SCOM-Managed-Instance.md): Leverage SCOM for Azure resource monitoring.
+- [Monitoring with SCOM](Monitoring-with-SCOM.md): Utilize SCOM for in-depth Azure monitoring.
+- [Best Practices for SCOM in Azure](SCOM-Best-Practices.md): Optimize SCOM deployment in Azure.
+
+</details>
+
+<details>
+<summary><b>Operations Management</b></summary>
+
+- [Service Health](Service-Health.md): Stay informed on Azure service health issues.
+- [Automation & Scaling](Automation-and-Scaling.md): Tools for automation and effectively scaling your resources.
+
+</details>
+
+<details>
+<summary><b>Troubleshooting & Diagnostics</b></summary>
+
+- [Troubleshooting Guides](Troubleshooting-Guides.md): Resolve common Azure issues with these resources.
+- [Diagnostic Tools](Diagnostic-Tools.md): Identify and resolve operational problems.
+
+</details>
+
+<details>
+<summary><b>Logging & Analysis</b></summary>
+
+- [Log Analytics](Log-Analytics.md): Aggregate and analyze log data.
+- [Azure Sentinel](Azure-Sentinel.md): Oversee enterprise-level security and log management.
+
+</details>
+
+</details>
+
+
 ## Operations & Monitoring
 
 In this section, we cover the extensive monitoring tools and operational practices necessary to manage Azure cloud environments effectively, including hybrid scenarios and specialized managed instances.
