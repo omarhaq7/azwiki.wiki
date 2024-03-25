@@ -135,8 +135,10 @@ Comprehensive management and robust operations are the backbones of Azure infras
 
 </details>
 
+</details>
+
 <details>
-<summary><b>Well-Architected</b></summary>
+<summary><b>Well-Architected Framework</summary>
 
 - [Reliability](WAF-Reliability.md): Reliability Pillar. 
 - [Security](WAF-Security.md): Security Pillar.
