@@ -83,7 +83,7 @@ Containers and microservices are foundational to modern application development 
 
 
 <details>
-<summary><b>Operations & Management</b></summary>
+<summary><b>Operations & Monitoring</b></summary>
 Comprehensive management and robust operations are the backbones of Azure infrastructure. This major section encompasses tools, practices, and strategies for monitoring, operating, troubleshooting, and optimizing your Azure resources.
 
 <details>
@@ -91,6 +91,7 @@ Comprehensive management and robust operations are the backbones of Azure infras
 
 - [Azure Monitor](Azure-Monitor.md): Use Azure Monitor to collect, analyze, and act on telemetry data.
 - [Application Insights](Application-Insights.md): Integrate Application Insights for application performance management.
+- [Azure Workbooks](Azure-Workbooks.md): Aure Workbooks provide a flexible canvas for data analysis and the creation of rich visual reports within the Azure portal.
 
 </details>
 
