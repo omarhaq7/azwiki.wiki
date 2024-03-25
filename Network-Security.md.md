@@ -34,6 +34,8 @@ NSGs help you filter network traffic to and from Azure resources in an Azure Vir
 
 - [Azure network security groups overview](https://learn.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)
 - [Tutorial: Filter network traffic with a network security group (NSG) - Azure portal](https://learn.microsoft.com/en-us/azure/virtual-network/tutorial-filter-network-traffic)
+- [Logically segment subnets using NSGs](https://learn.microsoft.com/en-us/azure/security/fundamentals/network-best-practices)
+
 
 ## NSG Flow Logs
 - [VNet flow logs (preview) - Azure Network Watcher](https://learn.microsoft.com/en-us/azure/network-watcher/network-watcher-nsg-flow-logging-portal)
@@ -47,7 +49,6 @@ Azure Firewall is a managed, cloud-based network security service that protects 
 
 ## Network Virtual Appliances (NVAs)
 - [Routing via NVA Scenario: Route traffic through a Network Virtual Appliance (NVA) - Azure Virtual WAN](https://learn.microsoft.com/en-us/azure/virtual-wan/virtual-wan-route-traffic-through-nva)
-
 ## Azure Bastion
 - [Configure Bastion for native client connections - Azure Bastion](https://learn.microsoft.com/en-us/azure/bastion/bastion-connect-vm-rdp)
 
