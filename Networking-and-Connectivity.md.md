@@ -52,6 +52,8 @@ Configure BGP for VPN Gateway and understand the supported metrics for NAT Gatew
 Dive into the documentation and best practices for deploying and managing Azure Virtual WAN.
 
 - [About virtual hub routing - Azure Virtual WAN](https://learn.microsoft.com/en-us/azure/virtual-wan/virtual-wan-about)
+- [Resilency in VWAN](https://learn.microsoft.com/en-us/azure/virtual-wan/virtual-wan-faq#how-are-availability-zones-and-resiliency-handled-in-virtual-wan)
+
 
 ## IP Management
 Handle IP management tasks like secondary CIDR additions and overlapping IP scenarios.
