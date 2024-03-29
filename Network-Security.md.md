@@ -23,11 +23,12 @@ Effective network segmentation is critical for minimizing the potential impact o
 Controlling inbound traffic is a fundamental aspect of network security, ensuring that only legitimate traffic can access your resources.
 ...Section in work
 
-## DDoS Protection
+## DDoS & WAF Protection
 Azure DDoS Protection safeguards your applications by monitoring and mitigating potential attacks.
 
 - [Azure DDoS Protection](https://learn.microsoft.com/en-us/azure/ddos-protection/ddos-protection-overview)
 - [Inline L7 DDoS Protection with Gateway Load Balancer](https://learn.microsoft.com/en-us/azure/load-balancer/load-balancer-standard-availability-zones)
+- [WAF Post Deployment Practices](https://techcommunity.microsoft.com/t5/azure-network-security-blog/azure-waf-post-deployment-check-best-practices/ba-p/3932724)
 
 ## Network Security Groups (NSGs)
 NSGs help you filter network traffic to and from Azure resources in an Azure Virtual Network (VNet).
