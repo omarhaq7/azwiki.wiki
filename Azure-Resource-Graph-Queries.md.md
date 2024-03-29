@@ -26,6 +26,23 @@ Resources
 | project vmSize, VMCounts, TotalVMCores
 ```
 
+## Summary of stopped/start VMs
+```kql
+Resources
+| where type == "microsoft.compute/virtualmachines"
+| extend powerState = tostring(properties.extended.instanceView.powerState.code)
+| where powerState in ("PowerState/running", "PowerState/stopped")
+| summarize CountByRegion = count() by location, powerState
+| union (
+    Resources
+    | where type == "microsoft.compute/virtualmachines"
+    | extend powerState = tostring(properties.extended.instanceView.powerState.code)
+    | where powerState in ("PowerState/running", "PowerState/stopped")
+    | summarize TotalCount = count() by powerState
+)
+| project location, powerState, CountByRegion, TotalC
+```
+
 # Azure Resource Graph Queries - Networking
 
 ## List All VNets, Subnets and NSG Associations
