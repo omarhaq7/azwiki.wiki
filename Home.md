@@ -13,6 +13,41 @@ Welcome to the Azure Cloud Architecture Wiki. This wiki aims to provide insights
 </details>
 
 <details>
+<summary><b>Compute</b></summary>
+<p>In this section, we explore Azure services related to computing resources.</p>
+
+<blockquote>
+<details>
+<summary>Virtual Machines (VMs)</summary>
+<p>Detailed information on provisioning, configuring, and managing Azure VMs.</p>
+<!-- Subsection content links go here -->
+</details>
+
+<details>
+<summary>VM Maintenance</summary>
+<p>Guidance on managing and automating VM updates and maintenance tasks.</p>
+<!-- Subsection content links go here -->
+</details>
+
+<details>
+<summary>Azure VMware Solution</summary>
+<p>Integration and migration strategies for existing VMware workloads to Azure.</p>
+<!-- Subsection content links go here -->
+</details>
+
+<details>
+<summary>Azure Virtual Desktop</summary>
+<p>Setup and management of virtual desktop experiences within Azure.</p>
+<!-- Subsection content links go here -->
+</details>
+</blockquote>
+
+</details>
+
+<!-- Other main topics like Networking, Storage, etc. follow here -->
+
+
+<details>
 <summary><b>Azure Core Services</b></summary>
 
 - **Compute Services**
