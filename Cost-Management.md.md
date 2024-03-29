@@ -1,19 +1,33 @@
+# Cost Management
+
+Understanding and optimizing your Azure spending is crucial for maintaining cost efficiency. This guide provides an array of resources to help you manage your costs effectively.
+
+## Exporting Cost Management Data
+Learn how to export Azure cost management data with this tutorial:
+- [Exporting Cost Management Data Tutorial](https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/tutorial-export-acm-data?tabs=azure-portal)
+
+## FinOps Toolkit
+The FinOps Toolkit offers resources for managing financial operations in Azure, including Power BI dashboards, governance workbooks, and deployment resources:
+- [FinOps Toolkit Main Page](https://microsoft.github.io/finops-toolkit/)
+- [Latest Releases](https://github.com/microsoft/finops-toolkit/releases/tag/v0.2)
+- [FinOps Hubs](https://microsoft.github.io/finops-toolkit/hubs)
+- [Power BI Dashboards](https://microsoft.github.io/finops-toolkit/power-bi)
+- [Governance Workbook](https://microsoft.github.io/finops-toolkit/governance-workbook)
+- [Deployment Resources](https://microsoft.github.io/finops-toolkit/resources/deploy)
+- [Azure Quickstart FinOps Hub](https://learn.microsoft.com/en-us/samples/azure/azure-quickstart-templates/finops-hub/)
+
+## Power BI Templates
+Utilize these Power BI templates to visualize and manage Azure costs:
+- [Cost Management Power BI Templates](https://github.com/flanakin/cost-management-powerbi/tree/main)
+- [Azure Cost Management PBIT](https://github.com/rowilson/azure-cost-management-pbit/tree/main)
+
 ## Cost Management APIs
-Balances: [Balances - Get By Billing Account - REST API (Azure Consumption) | Microsoft Docs](https://nam06.safelinks.protection.outlook.com/?url=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Frest%2Fapi%2Fconsumption%2Fbalances%2Fget-by-billing-account&data=05%7C01%7Cwwcsvc%40microsoft.com%7Ccaf357feb1e44261f64a08da3885aaf0%7C72f988bf86f141af91ab2d7cd011db47%7C1%7C0%7C637884444265140551%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=c6ziDD9fYd6Hdky3kaOBzjPDuxVlsMQu6%2B3hkkLXcY0%3D&reserved=0)
-
-Budgets: [Budgets - Get - REST API (Azure Consumption) | Microsoft Docs](https://nam06.safelinks.protection.outlook.com/?url=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Frest%2Fapi%2Fconsumption%2Fbudgets%2Fget&data=05%7C01%7Cwwcsvc%40microsoft.com%7Ccaf357feb1e44261f64a08da3885aaf0%7C72f988bf86f141af91ab2d7cd011db47%7C1%7C0%7C637884444265140551%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=L%2FAxV1Mrqc5xxLmzv6M4mYx0aQoIk4dBF23%2BR8GQs8Q%3D&reserved=0)
-
-Price sheet: [Price Sheet - Get - REST API (Azure Consumption) | Microsoft Docs](https://nam06.safelinks.protection.outlook.com/?url=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Frest%2Fapi%2Fconsumption%2Fprice-sheet%2Fget&data=05%7C01%7Cwwcsvc%40microsoft.com%7Ccaf357feb1e44261f64a08da3885aaf0%7C72f988bf86f141af91ab2d7cd011db47%7C1%7C0%7C637884444265140551%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=xoVkhMM6r3VCsg46PY5eAn9168RTfTd9OfpP%2FnopgkA%3D&reserved=0)
-
-RI recommendations: [Reservation Recommendations - List - REST API (Azure Consumption) | Microsoft Docs](https://nam06.safelinks.protection.outlook.com/?url=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Frest%2Fapi%2Fconsumption%2Freservation-recommendations%2Flist&data=05%7C01%7Cwwcsvc%40microsoft.com%7Ccaf357feb1e44261f64a08da3885aaf0%7C72f988bf86f141af91ab2d7cd011db47%7C1%7C0%7C637884444265140551%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=XP0bOW%2BIQHg95BGyWs7Sdl%2BZ8YzPA6HP1cjVtFxAOTo%3D&reserved=0)
-
-RI transactions /RI Charges: [Reservation Transactions - List - REST API (Azure Consumption) | Microsoft Docs](https://nam06.safelinks.protection.outlook.com/?url=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Frest%2Fapi%2Fconsumption%2Freservation-transactions%2Flist&data=05%7C01%7Cwwcsvc%40microsoft.com%7Ccaf357feb1e44261f64a08da3885aaf0%7C72f988bf86f141af91ab2d7cd011db47%7C1%7C0%7C637884444265140551%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=YuCSCBBpz8u0HEebqTh40AaBjeN0ZhUIyTopY7gLeOs%3D&reserved=0)
-
-RI usage details: [Reservations Details - List - REST API (Azure Consumption) | Microsoft Docs](https://nam06.safelinks.protection.outlook.com/?url=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Frest%2Fapi%2Fconsumption%2Freservations-details%2Flist&data=05%7C01%7Cwwcsvc%40microsoft.com%7Ccaf357feb1e44261f64a08da3885aaf0%7C72f988bf86f141af91ab2d7cd011db47%7C1%7C0%7C637884444265140551%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=s74aNZTqJEJ7nd4ix5PaDcOM2%2BAm6VU4LDKn1xudakw%3D&reserved=0)
-
-RI summaries: [Reservations Summaries - List - REST API (Azure Consumption) | Microsoft Docs](https://nam06.safelinks.protection.outlook.com/?url=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Frest%2Fapi%2Fconsumption%2Freservations-summaries%2Flist&data=05%7C01%7Cwwcsvc%40microsoft.com%7Ccaf357feb1e44261f64a08da3885aaf0%7C72f988bf86f141af91ab2d7cd011db47%7C1%7C0%7C637884444265140551%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=spl2Fr7hWYVrWzYe7PDcBuWqtj%2Fp3Lq9Rm5NdXbQ3qM%3D&reserved=0)
-
-Amortized (and actual) cost is available with Usage Details API: [Usage Details - List - REST API (Azure Consumption) | Microsoft Docs](https://nam06.safelinks.protection.outlook.com/?url=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Frest%2Fapi%2Fconsumption%2Fusage-details%2Flist&data=05%7C01%7Cwwcsvc%40microsoft.com%7Ccaf357feb1e44261f64a08da3885aaf0%7C72f988bf86f141af91ab2d7cd011db47%7C1%7C0%7C637884444265140551%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=2kvIf3VuhX46O7ezP7tLk7LD%2FvGz6bND30U%2Bpa9wPVI%3D&reserved=0)
-
-## PowerBI Integration
-https://github.com/rowilson/azure-cost-management-pbit/tree/main
+Directly access Azure cost and usage data through these APIs:
+- [Balances: Get By Billing Account](https://docs.microsoft.com/en-us/rest/api/consumption/balances/get-by-billing-account)
+- [Budgets: Get](https://docs.microsoft.com/en-us/rest/api/consumption/budgets/get)
+- [Price Sheet: Get](https://docs.microsoft.com/en-us/rest/api/consumption/price-sheet/get)
+- [Reservation Recommendations: List](https://docs.microsoft.com/en-us/rest/api/consumption/reservation-recommendations/list)
+- [Reservation Transactions: List](https://docs.microsoft.com/en-us/rest/api/consumption/reservation-transactions/list)
+- [Reservations Details: List](https://docs.microsoft.com/en-us/rest/api/consumption/reservations-details/list)
+- [Reservations Summaries: List](https://docs.microsoft.com/en-us/rest/api/consumption/reservations-summaries/list)
+- [Usage Details: List (Amortized and Actual Cost)](https://docs.microsoft.com/en-us/rest/api/consumption/usage-details/list)
