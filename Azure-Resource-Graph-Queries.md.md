@@ -1,3 +1,13 @@
+# Azure Resource Graph Queries - Compute
+
+## List VMs in a failed state
+```kql
+Resources
+| where type == "microsoft.compute/virtualmachines"
+| where properties.provisioningState == "Failed" 
+| project name, type, location, properties.provisioningState
+```
+
 # Azure Resource Graph Queries - Networking
 
 ## List All VNets, Subnets and NSG Associations
