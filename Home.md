@@ -120,7 +120,6 @@ Containers and microservices are foundational to modern application development 
 - [Cost Management](Cost-Management.md)
 
 - **Operational Excellence**
-    - [Monitoring and Operations](Monitoring-and-Operations.md)
     - [Azure Resource Graph](Azure-Resource-Graph-Queries.md)
     - [Disaster Recovery and Backup](Disaster-Recovery-and-Backup.md)
 
