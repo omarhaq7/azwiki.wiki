@@ -89,7 +89,7 @@ Containers and microservices are foundational to modern application development 
 <summary><b>Azure App Services</b></summary>
 - **Azure Web Apps**
     - [Getting Started with Azure Web Apps](webapps.md): Information on Azure Web Apps
-
+</details>
 
 <details>
 <summary><b>Security & Compliance</b></summary>
