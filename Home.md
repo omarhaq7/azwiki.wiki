@@ -140,7 +140,7 @@ Containers and microservices are foundational to modern application development 
 Comprehensive management and robust operations are the backbones of Azure infrastructure. This major section encompasses tools, practices, and strategies for monitoring, operating, troubleshooting, and optimizing your Azure resources.
 
 <details>
-<summary><b>Monitoring & Insights</b></summary>
+<summary><b>Monitoring, Alerting & Insights</b></summary>
 
 - [Azure Monitor](Azure-Monitor.md): Use Azure Monitor to collect, analyze, and act on telemetry data.
 - [Application Insights](Application-Insights.md): Integrate Application Insights for application performance management.
