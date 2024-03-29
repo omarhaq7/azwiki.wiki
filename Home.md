@@ -19,14 +19,11 @@ Welcome to the Azure Cloud Architecture Wiki. This wiki aims to provide insights
 <blockquote>
 <details>
 <summary>Virtual Machines (VMs)</summary>
-<p>Detailed information on provisioning, configuring, and managing Azure VMs.</p>
-<!-- Subsection content links go here -->
-</details>
-
-<details>
-<summary>VM Maintenance</summary>
-<p>Guidance on managing and automating VM updates and maintenance tasks.</p>
-<!-- Subsection content links go here -->
+<ul>
+  <li><a href="VMs.md">Azure Virtual Machines</a></li>
+  <li><a href="VMSS.md">VM Scale Sets (VMSS)</a></li>
+  <li><a href="GPUs.md">GPUs (GPUs)</a></li>
+</ul>
 </details>
 
 <details>
