@@ -48,6 +48,8 @@ Welcome to the Azure Cloud Architecture Wiki. This wiki aims to provide insights
   <li><a href="Networking-and-Connectivity.md">Network and Connectivity</a></li>
   <li><a href="Load-Balancing.md">Load-Balancing</a></li>
   <li><a href="Network-Security.md">Network Security</a></li>
+  <li><a href="Network-Tools.md">Networking Tools</a></li>
+
 
 </ul>
 
@@ -60,7 +62,6 @@ Welcome to the Azure Cloud Architecture Wiki. This wiki aims to provide insights
   <li><a href="Storage.md">Storage Overview</a></li>
   <li><a href="Blob.md">Azure Blob Storage</a></li>
   <li><a href="Files.md">File Share based Storage</a></li>
-  <li><a href="Network-Tools.md">Networking Tools</a></li>
 </ul>
 
 </details>
