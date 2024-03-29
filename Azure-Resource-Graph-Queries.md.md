@@ -1,4 +1,4 @@
-# Resources
+# Helpful Resources
 https://techcommunity.microsoft.com/t5/azure-governance-and-management/azure-monitor-availability-alerts-using-resource-graph-queries/ba-p/4096469
 
 # Azure Resource Graph Queries - Compute
