@@ -3,5 +3,15 @@
 https://learn.microsoft.com/en-us/azure/virtual-machines/overview
 
 # Operations
+## Image Management
+https://learn.microsoft.com/en-us/azure/virtual-machines/windows/prepare-for-upload-vhd-image
+https://learn.microsoft.com/en-us/azure/virtual-machines/windows/tutorial-custom-images
+
+### Windows Images with different languages
+General Notes
+* When deploying images that need local language its best just to get the ISO from Microsoft and download the specific ISO in the language that you want vs trying to install the specific language pack
+* https://www.microsoft.com/en-us/software-download/windows10
+* https://learn.microsoft.com/en-us/azure/virtual-desktop/language-packs
+
 ## VM Maintenance
 https://techcommunity.microsoft.com/t5/azure-architecture-blog/demystifying-azure-vm-maintenance-a-practical-guide-to/ba-p/4077523?WT.mc_id=DT-MVP-5001664
