@@ -116,36 +116,10 @@ Containers and microservices are foundational to modern application development 
 **Azure Policy**
 - [Azure Policy](Azure-Policy.md)
 
-
-<blockquote>
-<details>
-<summary><b>Cost Management</b></summary>
-<p>Understand and optimize your Azure spending with these resources:</p>
-
-<ul>
-  <li><a href="https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/tutorial-export-acm-data?tabs=azure-portal">Exporting Cost Management Data</a>: A tutorial on exporting Azure cost management data.</li>
-
-  <li><a href="https://microsoft.github.io/finops-toolkit/">FinOps Toolkit</a>
-    <ul>
-      <li><a href="https://github.com/microsoft/finops-toolkit/releases/tag/v0.2">FinOps Toolkit Releases</a>: Latest releases of the FinOps Toolkit.</li>
-      <li><a href="https://microsoft.github.io/finops-toolkit/hubs">FinOps Hubs</a>: Centralized hubs for financial operations on Azure.</li>
-      <li><a href="https://microsoft.github.io/finops-toolkit/power-bi">FinOps Power BI Dashboards</a>: Power BI templates for financial monitoring.</li>
-      <li><a href="https://microsoft.github.io/finops-toolkit/governance-workbook">Governance Workbook</a>: Workbook for governance best practices in cost management.</li>
-      <li><a href="https://microsoft.github.io/finops-toolkit/resources/deploy">FinOps Deployment Resources</a>: Resources to deploy and manage FinOps tools.</li>
-      <li><a href="https://learn.microsoft.com/en-us/samples/azure/azure-quickstart-templates/finops-hub/">Azure Quickstart FinOps Hub</a>: Quickstart template for setting up a FinOps Hub.</li>
-    </ul>
-  </li>
-
-  <li><a href="https://github.com/flanakin/cost-management-powerbi/tree/main">Cost Management Power BI Templates</a>: Customizable Power BI templates for Azure cost management.</li>
-  
-  <li><a href="https://github.com/rowilson/azure-cost-management-pbit/tree/main">Azure Cost Management PBIT</a>: Power BI Template files for visualizing Azure costs.</li>
-</ul>
-
-</details>
-</blockquote>
+**Cost Management**
+- [Cost Management](Cost-Management.md)
 
 - **Operational Excellence**
-    - [Cost Management](Cost-Management.md)
     - [Monitoring and Operations](Monitoring-and-Operations.md)
     - [Azure Resource Graph](Azure-Resource-Graph-Queries.md)
     - [Disaster Recovery and Backup](Disaster-Recovery-and-Backup.md)
