@@ -45,25 +45,21 @@ Welcome to the Azure Cloud Architecture Wiki. This wiki aims to provide insights
 <summary><b>Networking</b></summary>
 <p>In this section, we explore Azure services related to Azure Networking.</p>
 <ul>
-  <li><a href="Networking-and-Connectivity.md">Networking-and-Connectivity</a></li>
-  <li><a href="Load-Balancing.md">Load-Balancing (Load-Balancing)</a></li>
-  <li><a href="Network-Security.md">GPUs (Network-Security)</a></li>
+  <li><a href="Networking-and-Connectivity.md">Network and Connectivity</a></li>
+  <li><a href="Load-Balancing.md">Load-Balancing</a></li>
+  <li><a href="Network-Security.md">Network Security</a></li>
 </ul>
-- **Networking**
-    - [Networking and Connectivity](Networking-and-Connectivity.md)
-    - [Load Balancing](Load-Balancing.md)
-    - [Network Security](Network-Security.md)
+
 </details>
-</blockquote>
 
 <details>
-<summary><b>Azure Core Services</b></summary>
-
-- **Compute Services**
-    - [Compute](Compute.md)
-- **Storage Solutions**
-    - [Storage](Storage.md)
-
+<summary><b>Storage</b></summary>
+<p>In this section, we explore Azure services related to storage solutions on Azure</p>
+<ul>
+  <li><a href="Storage.md">Storage Overview</a></li>
+  <li><a href="Blob.md">Azure Blob Storage</a></li>
+  <li><a href="Files.md">File Share based Storage</a></li>
+</ul>
 
 </details>
 
