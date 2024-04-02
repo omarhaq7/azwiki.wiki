@@ -7,4 +7,5 @@ https://learn.microsoft.com/en-us/azure/reliability/reliability-app-service?tabs
 ## Networking Solutions
 ### Express Route
 https://learn.microsoft.com/en-us/azure/well-architected/service-guides/azure-expressroute
+https://techcommunity.microsoft.com/t5/azure-networking-blog/understanding-expressroute-private-peering-to-address/ba-p/4081850
 
