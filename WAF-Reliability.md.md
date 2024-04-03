@@ -1,4 +1,9 @@
+## General Tools
 https://azure.github.io/Azure-Proactive-Resiliency-Library/
+
+
+## Availability Zones
+* Check subscription logical AZ: https://learn.microsoft.com/en-us/azure/reliability/availability-zones-overview?tabs=azure-cli#physical-and-logical-availability-zones
 
 ## App Services
 https://learn.microsoft.com/en-us/azure/architecture/web-apps/app-service-environment/architectures/ase-high-availability-deployment
