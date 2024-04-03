@@ -1,5 +1,6 @@
 ## General Tools
-https://azure.github.io/Azure-Proactive-Resiliency-Library/
+* https://azure.github.io/Azure-Proactive-Resiliency-Library/
+* https://learn.microsoft.com/en-us/azure/advisor/advisor-resiliency-reviews
 
 
 ## Availability Zones
