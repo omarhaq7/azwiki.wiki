@@ -22,6 +22,9 @@ Azure Policy helps to enforce organizational standards and to assess compliance 
 
 - **Manage Azure Policy with Terraform** - [Brendan Thompson](https://brendanthompson.com.au/articles/manage-azure-policy-with-terraform/)
 
+## Azure Policy for AKS
+* https://www.kristhecodingunicorn.com/post/aks-azure-policy/
+
 ## Enterprise-Scale Policies
 
 - **Policies included in ALZ reference implementation** - [Azure/Enterprise-Scale Wiki](https://github.com/Azure/Enterprise-Scale/wiki/ALZ-Policies)
