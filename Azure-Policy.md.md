@@ -29,6 +29,10 @@ Azure Policy helps to enforce organizational standards and to assess compliance 
 ## Regulatory Compliance Controls
 https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/security-controls-policy
 
+## Automation
+* To get around the policy scan delay you can trigger a policy scan via CLI ```az policy state trigger-scan ```
+* Reference: https://learn.microsoft.com/en-us/cli/azure/policy/state?view=azure-cli-latest#az-policy-state-trigger-scan
+
 ## Examples and Tools
 
 - **AzurePolicyTestFramework** - [GitHub Repository](https://github.com/microsoft/AzurePolicyTestFramework)
