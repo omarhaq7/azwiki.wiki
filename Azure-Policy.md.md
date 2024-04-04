@@ -4,8 +4,9 @@ Azure Policy helps to enforce organizational standards and to assess compliance 
 
 ## Overview and Best Practices
 
-- **Overview of Microsoft cloud security benchmark** - [Microsoft Learn](https://learn.microsoft.com/en-us/security/benchmark/azure/overview)
-- **Azure security baseline for Azure Policy** - [Microsoft Learn](https://learn.microsoft.com/en-us/security/benchmark/azure/baselines/azure-policy-security-baseline)
+- **Azure Policy Index** - [Azure Policy Index & Samples](https://learn.microsoft.com/en-us/azure/governance/policy/samples/)
+- **Overview of Microsoft cloud security benchmark** - https://learn.microsoft.com/en-us/security/benchmark/azure/overview
+- **Azure security baseline for Azure Policy** - https://learn.microsoft.com/en-us/security/benchmark/azure/baselines/azure-policy-security-baseline
 
 ### Security policies in Defender for Cloud
 Security standards in Defender for Cloud come from these sources:
