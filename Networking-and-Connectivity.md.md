@@ -41,11 +41,6 @@ Understand how to use Azure Virtual Network Manager to secure, connect, and simp
 
 - [Securing Your Virtual Networks with Azure Virtual Network Manager - Microsoft Community Hub](https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/securing-your-virtual-networks-with-azure-virtual-network/ba-p/2241581)
 
-## Private Link & Service Endpoints
-Compare Private Link and Service Endpoints, and learn how to manage network policies for private endpoints.
-
-- [Manage network policies for private endpoints - Azure Private Link](https://learn.microsoft.com/en-us/azure/private-link/private-endpoint-overview)
-
 ## VPN Gateway and NAT Gateway
 Configure BGP for VPN Gateway and understand the supported metrics for NAT Gateway.
 
