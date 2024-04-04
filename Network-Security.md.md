@@ -23,11 +23,45 @@ Effective network segmentation is critical for minimizing the potential impact o
 Controlling inbound traffic is a fundamental aspect of network security, ensuring that only legitimate traffic can access your resources.
 ...Section in work
 
-## DDoS & WAF Protection
-Azure DDoS Protection safeguards your applications by monitoring and mitigating potential attacks.
+## DDoS
+
+### Key Points
+* Azure DDoS Protection safeguards your applications by monitoring and mitigating potential attacks.
+* Azure DDoS Protection is always-on but not inline and takes 30-60 seconds from the time an attack is detected until it's mitigated. Azure DDoS Protection also works at L3/4 (network layer) and doesn't inspect the packet payload that is, application layer (L7).
+
+### Azure DDoS Protection can mitigate the following types of attacks:
+
+* Volumetric attacks: These attacks flood the network layer with a substantial amount of seemingly legitimate traffic. They include UDP floods, amplification floods, and other spoofed-packet floods. DDoS Protection mitigates these potential multi-gigabyte attacks by absorbing and scrubbing them, with Azure's global network scale, automatically.
+* Protocol attacks: These attacks render a target inaccessible, by exploiting a weakness in the layer 3 and layer 4 protocol stack. They include SYN flood attacks, reflection attacks, and other protocol attacks. DDoS Protection mitigates these attacks, differentiating between malicious and legitimate traffic, by interacting with the client, and blocking malicious traffic.
+* Resource (application) layer attacks: These attacks target web application packets, to disrupt the transmission of data between hosts. They include HTTP protocol violations, SQL injection, cross-site scripting, and other layer 7 attacks. Use a Web Application Firewall, such as the Azure [Application Gateway web application firewall](https://learn.microsoft.com/en-us/azure/web-application-firewall/ag/ag-overview?toc=/azure/virtual-network/toc.json), as well as DDoS Protection to provide defense against these attacks.
+
+### Protected Resources
+**Supported resources include:**
+
+Public IPs attached to:
+* An IaaS virtual machine.
+* Application Gateway (including WAF) cluster.
+* Azure API Management (Premium tier only).
+* Bastion.
+* Connected to a virtual network (VNet) in the external mode.
+* Firewall.
+* IaaS based Network Virtual Appliance (NVA).
+* Load Balancer (Classic & Standard Load Balancers).
+* Service Fabric.
+* VPN Gateway.
+* Protection also covers public IP ranges brought to Azure via Custom IP Prefixes (BYOIPs).
+
+Unsupported resources include:
+* Azure Virtual WAN.
+* Azure API Management in deployment modes other than the supported modes.
+* PaaS services (multi-tenant) including Azure App Service Environment for Power Apps.
+* Protected resources that include public IPs created from public IP address prefix.
+* NAT Gateway.
 
 - [Azure DDoS Protection](https://learn.microsoft.com/en-us/azure/ddos-protection/ddos-protection-overview)
 - [Inline L7 DDoS Protection with Gateway Load Balancer](https://learn.microsoft.com/en-us/azure/load-balancer/load-balancer-standard-availability-zones)
+
+## WAF
 - [WAF Post Deployment Practices](https://techcommunity.microsoft.com/t5/azure-network-security-blog/azure-waf-post-deployment-check-best-practices/ba-p/3932724)
 
 ## Network Security Groups (NSGs)
