@@ -204,7 +204,7 @@ Comprehensive management and robust operations are the backbones of Azure infras
 
 ***
 <details>
-<summary><b>AI/summary>
+<summary><b>AI & Copilot</summary>
 
 - [AI](AI.md) 
 
