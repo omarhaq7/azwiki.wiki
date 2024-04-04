@@ -49,6 +49,8 @@ Welcome to the Azure Cloud Architecture Wiki. This wiki aims to provide insights
   <li><a href="Load-Balancing.md">Load-Balancing</a></li>
   <li><a href="Network-Security.md">Network Security</a></li>
   <li><a href="Network-Tools.md">Networking Tools</a></li>
+  <li><a href="PrivateLink&ServiceEndpoints.md">PrivateLink ServiceEndpoints.md</a></li>
+
 
 
 </ul>
