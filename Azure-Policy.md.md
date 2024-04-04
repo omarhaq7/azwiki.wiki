@@ -7,6 +7,18 @@ Azure Policy helps to enforce organizational standards and to assess compliance 
 - **Overview of Microsoft cloud security benchmark** - [Microsoft Learn](https://learn.microsoft.com/en-us/security/benchmark/azure/overview)
 - **Azure security baseline for Azure Policy** - [Microsoft Learn](https://learn.microsoft.com/en-us/security/benchmark/azure/baselines/azure-policy-security-baseline)
 
+### Security policies in Defender for Cloud
+Security standards in Defender for Cloud come from these sources:
+
+* Microsoft cloud security benchmark (MCSB): The MCSB standard is applied by default when you onboard Defender for Cloud to a management group or subscription. Your [secure score](https://learn.microsoft.com/en-us/azure/defender-for-cloud/secure-score-security-controls) is based on assessment against some MCSB recommendations.
+
+* Regulatory compliance standards: When you enable one or more [Defender for Cloud plans](https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction), you can add standards from a wide range of predefined regulatory compliance programs.
+
+* Custom standards: You can create custom security standards in Defender for Cloud, and then add built-in and custom recommendations to those custom standards as needed.
+
+References
+* https://learn.microsoft.com/en-us/azure/defender-for-cloud/security-policy-concept
+
 ## Tools & Resources
 
 - **List of built-in policies and initiatives** - [Azure Policy](https://learn.microsoft.com/en-us/azure/governance/policy/samples/built-in-policies)
