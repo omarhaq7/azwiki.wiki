@@ -201,3 +201,11 @@ Comprehensive management and robust operations are the backbones of Azure infras
 - [Security](WAF-Security.md): Security Pillar.
 
 </details>
+
+***
+<details>
+<summary><b>AI/summary>
+
+- [AI](AI.md) 
+
+</details>
