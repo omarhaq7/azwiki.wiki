@@ -36,6 +36,9 @@ Welcome to the Azure Cloud Architecture Wiki. This wiki aims to provide insights
 <summary>Azure Virtual Desktop</summary>
 <p>Setup and management of virtual desktop experiences within Azure.</p>
 <!-- Subsection content links go here -->
+<ul>
+  <li><a href="AVD.md">Azure Virtual Desktop</a></li>
+</ul>
 </details>
 </blockquote>
 
