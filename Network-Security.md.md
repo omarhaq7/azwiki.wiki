@@ -25,6 +25,11 @@ Controlling inbound traffic is a fundamental aspect of network security, ensurin
 
 ## DDoS
 
+### DDoS Resources
+- [Azure DDoS Protection](https://learn.microsoft.com/en-us/azure/ddos-protection/ddos-protection-overview)
+- https://techcommunity.microsoft.com/t5/azure-network-security-blog/understanding-azure-ddos-protection-a-closer-look/ba-p/3983767
+- [Inline L7 DDoS Protection with Gateway Load Balancer](https://learn.microsoft.com/en-us/azure/load-balancer/load-balancer-standard-availability-zones)
+
 ### Key Points
 * Azure DDoS Protection safeguards your applications by monitoring and mitigating potential attacks.
 * Azure DDoS Protection is always-on but not inline and takes 30-60 seconds from the time an attack is detected until it's mitigated. Azure DDoS Protection also works at L3/4 (network layer) and doesn't inspect the packet payload that is, application layer (L7).
@@ -57,9 +62,6 @@ Unsupported resources include:
 * PaaS services (multi-tenant) including Azure App Service Environment for Power Apps.
 * Protected resources that include public IPs created from public IP address prefix.
 * NAT Gateway.
-
-- [Azure DDoS Protection](https://learn.microsoft.com/en-us/azure/ddos-protection/ddos-protection-overview)
-- [Inline L7 DDoS Protection with Gateway Load Balancer](https://learn.microsoft.com/en-us/azure/load-balancer/load-balancer-standard-availability-zones)
 
 ## WAF
 - [WAF Post Deployment Practices](https://techcommunity.microsoft.com/t5/azure-network-security-blog/azure-waf-post-deployment-check-best-practices/ba-p/3932724)
