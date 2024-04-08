@@ -32,7 +32,7 @@ Resources
 ```kql
 Resources
 | where type == 'microsoft.compute/virtualmachines'
-| where tostring(properties.hardwareProfile.vmSize) contains 'A10_v5' \\adjust as needed
+| where tostring(properties.hardwareProfile.vmSize) contains 'A10_v5' //adjust as needed
 | extend OS = properties.storageProfile.osDisk.osType, 
           VMSize = properties.hardwareProfile.vmSize,
           DataDisksCount = array_length(properties.storageProfile.dataDisks),
