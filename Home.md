@@ -29,7 +29,10 @@ Welcome to the Azure Cloud Architecture Wiki. This wiki aims to provide insights
 <details>
 <summary>Azure VMware Solution</summary>
 <p>Integration and migration strategies for existing VMware workloads to Azure.</p>
-<!-- Subsection content links go here -->
+<ul>
+  <li><a href="avs.md">Azure VMWare Solution</a></li>
+</ul>
+
 </details>
 
 <details>
