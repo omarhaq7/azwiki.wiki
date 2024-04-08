@@ -1,0 +1,52 @@
+# General
+## Repos / Community Hub
+[Azure VMware Solution GitHub Repository is now live! - Microsoft Community Hub](https://techcommunity.microsoft.com/t5/azure-migration-and/azure-vmware-solution-github-repository-is-now-live/ba-p/3667413)
+[Landing Zone Accelerator for Microsoft Azure VMware Solution - Cloud Adoption Framework | Microsoft Learn](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/scenarios/azure-vmware/enterprise-scale-landing-zone)
+[Azure/azure-vmware-solution: This repository contains prescriptive architectural approaches and tools for customers & partners using the Azure VMware Solution service. (github.com)](https://github.com/Azure/azure-vmware-solution)
+[Azure VMware Solution for Partners - Documents - All Documents (sharepoint.com)](https://microsoft.sharepoint.com/teams/AVSUSGPS/Shared%20Documents/Forms/AllItems.aspx?FolderCTID=0x0120000639492C443802428EEC2647DB6974D2&viewid=cf4cdbe6%2D49ca%2D4918%2Dabf7%2D09dbf566ff16)
+Automation
+[Az.VMware Module | Microsoft Learn](https://learn.microsoft.com/en-us/powershell/module/az.vmware/?view=azps-11.3.0&viewFallbackFrom=azps-9.0.1)
+[az vmware | Microsoft Learn](https://learn.microsoft.com/en-us/cli/azure/vmware?view=azure-cli-latest)
+Pricing
+[Pricing - Azure VMware Solution | Microsoft Azure](https://azure.microsoft.com/en-us/pricing/details/azure-vmware/)
+Training / Labs
+[Azure VMware Solution Hands-on Labs | VMware](https://vmc.techzone.vmware.com/avs-hol)
+[Course Catalog - VMware Hands-on Labs](https://labs.hol.vmware.com/HOL/catalog)
+
+# Architecture
+## Networking
+[Azure VMware Solution networking - Azure Solution Ideas | Microsoft Learn](https://learn.microsoft.com/en-us/azure/architecture/solution-ideas/articles/azure-vmware-solution-foundation-networking#architecture)
+[Concept - Internet connectivity design considerations - Azure VMware Solution | Microsoft Learn](https://learn.microsoft.com/en-us/azure/azure-vmware/concepts-design-public-internet-access)
+[Configure a site-to-site VPN in vWAN for Azure VMware Solution - Azure VMware Solution | Microsoft Learn](https://learn.microsoft.com/en-us/azure/azure-vmware/configure-site-to-site-vpn-gateway)
+
+## Authentication
+[Concepts - Identity and access - Azure VMware Solution | Microsoft Learn](https://learn.microsoft.com/en-us/azure/azure-vmware/concepts-identity)
+[vSphere 8.0 Update 2: Federated Authentication with Azure Active Directory | VMware](https://core.vmware.com/resource/vCenterAzureADFederation?check_logged_in=1#Intro)
+[Windows smart card sign-in using Microsoft Entra certificate-based authentication - Microsoft Entra ID | Microsoft Learn](https://learn.microsoft.com/en-us/entra/identity/authentication/concept-certificate-based-authentication-smartcard)
+HCX
+[Install and activate VMware HCX in Azure VMware Solution - Azure VMware Solution | Microsoft Learn](https://learn.microsoft.com/en-us/azure/azure-vmware/install-vmware-hcx)
+Add ons
+[Microsoft.AVS/privateClouds/addons - Bicep, ARM template & Terraform AzAPI reference | Microsoft Learn](https://learn.microsoft.com/en-us/azure/templates/microsoft.avs/privateclouds/addons?pivots=deployment-language-arm-template)
+## BCDR
+[Deploy disaster recovery with VMware Site Recovery Manager - Azure VMware Solution | Microsoft Learn](https://learn.microsoft.com/en-us/azure/azure-vmware/disaster-recovery-using-vmware-site-recovery-manager)
+Migration
+Azure Migrate
+[Create and manage projects - Azure Migrate | Microsoft Learn](https://learn.microsoft.com/en-us/azure/migrate/create-manage-projects)
+
+# Migration
+## Assessments
+[Azure VMware Solution assessment calculations in Azure Migrate - Azure Migrate | Microsoft Learn](https://learn.microsoft.com/en-us/azure/migrate/concepts-azure-vmware-solution-assessment-calculation?bc=%2Fazure%2Fcloud-adoption-framework%2F_bread%2Ftoc.json&toc=%2Fazure%2Fcloud-adoption-framework%2Fscenarios%2Fazure-vmware%2Ftoc.json)
+https://learn.microsoft.com/en-us/azure/migrate/concepts-azure-vmware-solution-assessment-calculation?bc=%2Fazure%2Fcloud-adoption-framework%2F_bread%2Ftoc.json&toc=%2Fazure%2Fcloud-adoption-framework%2Fscenarios%2Fazure-vmware%2Ftoc.json#whats-in-an-azure-vmware-solution-assessment 
+https://learn.microsoft.com/en-us/azure/migrate/tutorial-discover-import (CSV option)
+Collected data
+https://learn.microsoft.com/en-us/azure/migrate/discovered-metadata#collected-metadata-for-vmware-servers 
+[Azure VMware Solution assessment calculations in Azure Migrate - Azure Migrate | Microsoft Learn](https://learn.microsoft.com/en-us/azure/migrate/concepts-azure-vmware-solution-assessment-calculation#whats-in-an-azure-vmware-solution-assessment)
+Agent & Agentless
+[Set up agentless dependency analysis in Azure Migrate - Azure Migrate | Microsoft Learn](https://learn.microsoft.com/en-us/azure/migrate/how-to-create-group-machine-dependencies-agentless)
+[Set up agent-based dependency analysis in Azure Migrate - Azure Migrate | Microsoft Learn](https://learn.microsoft.com/en-us/azure/migrate/how-to-create-group-machine-dependencies)
+
+[Build a business case or assess servers using an imported CSV file - Azure Migrate | Microsoft Learn](https://learn.microsoft.com/en-us/azure/migrate/tutorial-discover-import)
+https://learn.microsoft.com/en-us/azure/migrate/how-to-set-up-appliance-vmware (OVA template)
+
+## Partners
+[Azure VMware Solution (AVS) Migration | RiverMeadow](https://www.rivermeadow.com/migrating-to-vmware-on-azure)
