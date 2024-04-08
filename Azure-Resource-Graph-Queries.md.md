@@ -39,6 +39,18 @@ Resources
           VNet = properties.networkProfile.networkInterfaces[0].id
 | project name, resourceGroup, subscriptionId, location, OS, VMSize, DataDisksCount, VNet
 ```
+## Search for specific vm size and include power state
+```kql
+Resources
+| where type == "microsoft.compute/virtualmachines"
+| extend VMSize = tostring(properties.hardwareProfile.vmSize),
+        powerState = tostring(properties.extended.instanceView.powerState.code),
+        location = location,
+        resourceGroup = resourceGroup
+| where VMSize contains 'A10_v5' and powerState in ("PowerState/running", "PowerState/stopped")
+| summarize CountByRegion = count() by VMSize, location, powerState, resourceGroup
+| order by CountByRegion desc
+```
 
 ## List VMs in a failed state
 ```kql
