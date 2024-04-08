@@ -15,6 +15,19 @@ Resources
 | order by VMSizeCounts desc
 ```
 
+## List VM SKUs and include subscription, resource group, region and include power state
+```kql
+Resources
+| where type == "microsoft.compute/virtualmachines"
+| extend VMSize = tostring(properties.hardwareProfile.vmSize),
+        powerState = tostring(properties.extended.instanceView.powerState.code),
+        location = location,
+        resourceGroup = resourceGroup
+| where powerState in ("PowerState/running", "PowerState/stopped")
+| summarize CountByRegion = count() by VMSize, location, powerState, resourceGroup
+| order by CountByRegion desc
+```
+
 ## List VMs in a failed state
 ```kql
 Resources
