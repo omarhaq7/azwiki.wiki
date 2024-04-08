@@ -28,6 +28,18 @@ Resources
 | order by CountByRegion desc
 ```
 
+## Search for a specific vm size (adjust the contains)
+```kql
+Resources
+| where type == 'microsoft.compute/virtualmachines'
+| where tostring(properties.hardwareProfile.vmSize) contains 'A10_v5' \\adjust as needed
+| extend OS = properties.storageProfile.osDisk.osType, 
+          VMSize = properties.hardwareProfile.vmSize,
+          DataDisksCount = array_length(properties.storageProfile.dataDisks),
+          VNet = properties.networkProfile.networkInterfaces[0].id
+| project name, resourceGroup, subscriptionId, location, OS, VMSize, DataDisksCount, VNet
+```
+
 ## List VMs in a failed state
 ```kql
 Resources
