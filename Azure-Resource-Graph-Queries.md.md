@@ -3,6 +3,18 @@ https://techcommunity.microsoft.com/t5/azure-governance-and-management/azure-mon
 
 # Azure Resource Graph Queries - Compute
 
+## List VM SKUs and include subscription, resource group and region
+```kql
+Resources
+| where type == 'microsoft.compute/virtualmachines'
+| summarize VMSizeCounts = count() by 
+    VMSize = tostring(properties.hardwareProfile.vmSize), 
+    subscriptionId, 
+    resourceGroup = resourceGroup,
+    location
+| order by VMSizeCounts desc
+```
+
 ## List VMs in a failed state
 ```kql
 Resources
