@@ -84,6 +84,9 @@ Azure Firewall is a managed, cloud-based network security service that protects 
 - [Azure Firewall NAT Behaviors](https://learn.microsoft.com/en-us/azure/firewall/firewall-multi-hub-spoke)
 - [Azure Firewall forced tunneling](https://learn.microsoft.com/en-us/azure/firewall/forced-tunneling)
 
+### Firewall Manager & Analytics
+https://www.microsoft.com/insidetrack/blog/enhancing-microsofts-security-posture-with-microsoft-azure-firewall-manager/
+
 ## Network Virtual Appliances (NVAs)
 - [Routing via NVA Scenario: Route traffic through a Network Virtual Appliance (NVA) - Azure Virtual WAN](https://learn.microsoft.com/en-us/azure/virtual-wan/virtual-wan-route-traffic-through-nva)
 ## Azure Bastion
