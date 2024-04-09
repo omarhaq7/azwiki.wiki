@@ -19,6 +19,7 @@
 
 # Architecture
 ## Networking
+* https://github.com/Azure/Enterprise-Scale-for-AVS/tree/main/BrownField/Networking
 * https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/scenarios/azure-vmware/network-design-guide-intro
 * [Azure VMware Solution networking - Azure Solution Ideas | Microsoft Learn](https://learn.microsoft.com/en-us/azure/architecture/solution-ideas/articles/azure-vmware-solution-foundation-networking#architecture)
 * [Concept - Internet connectivity design considerations - Azure VMware Solution | Microsoft Learn](https://learn.microsoft.com/en-us/azure/azure-vmware/concepts-design-public-internet-access)
