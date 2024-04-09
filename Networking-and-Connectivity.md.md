@@ -20,7 +20,8 @@ Discover guidelines for setting up networking for workloads migrated to Azure an
 - [Best practices for network security - Microsoft Azure](https://learn.microsoft.com/en-us/azure/best-practices-network-security)
 - [Best practices to secure your Azure Virtual WAN - Microsoft Community Hub](https://techcommunity.microsoft.com/t5/azure-networking-blog/bg-p/AzureNetworkingBlog)
 
-
+## Routing
+- [Routing preference](https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/routing-preference-overview)
 
 ## ExpressRoute
 Deep dive into Azure ExpressRoute features, pricing, and how to establish private connectivity to Azure services.
