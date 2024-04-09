@@ -1,9 +1,10 @@
 # General
 ## Repos / Community Hub
-[Azure VMware Solution GitHub Repository is now live! - Microsoft Community Hub](https://techcommunity.microsoft.com/t5/azure-migration-and/azure-vmware-solution-github-repository-is-now-live/ba-p/3667413)
-[Landing Zone Accelerator for Microsoft Azure VMware Solution - Cloud Adoption Framework | Microsoft Learn](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/scenarios/azure-vmware/enterprise-scale-landing-zone)
-[Azure/azure-vmware-solution: This repository contains prescriptive architectural approaches and tools for customers & partners using the Azure VMware Solution service. (github.com)](https://github.com/Azure/azure-vmware-solution)
-[Azure VMware Solution for Partners - Documents - All Documents (sharepoint.com)](https://microsoft.sharepoint.com/teams/AVSUSGPS/Shared%20Documents/Forms/AllItems.aspx?FolderCTID=0x0120000639492C443802428EEC2647DB6974D2&viewid=cf4cdbe6%2D49ca%2D4918%2Dabf7%2D09dbf566ff16)
+* https://github.com/Azure/Enterprise-Scale-for-AVS/tree/main
+* [Azure VMware Solution GitHub Repository is now live! - Microsoft Community Hub](https://techcommunity.microsoft.com/t5/azure-migration-and/azure-vmware-solution-github-repository-is-now-live/ba-p/3667413)
+* [Landing Zone Accelerator for Microsoft Azure VMware Solution - Cloud Adoption Framework | Microsoft Learn](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/scenarios/azure-vmware/enterprise-scale-landing-zone)
+* [Azure/azure-vmware-solution: This repository contains prescriptive architectural approaches and tools for customers & partners using the Azure VMware Solution service. (github.com)](https://github.com/Azure/azure-vmware-solution)
+* [Azure VMware Solution for Partners - Documents - All Documents (sharepoint.com)](https://microsoft.sharepoint.com/teams/AVSUSGPS/Shared%20Documents/Forms/AllItems.aspx?FolderCTID=0x0120000639492C443802428EEC2647DB6974D2&viewid=cf4cdbe6%2D49ca%2D4918%2Dabf7%2D09dbf566ff16)
 
 ## Automation
 [Az.VMware Module | Microsoft Learn](https://learn.microsoft.com/en-us/powershell/module/az.vmware/?view=azps-11.3.0&viewFallbackFrom=azps-9.0.1)
