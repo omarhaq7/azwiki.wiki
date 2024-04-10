@@ -43,6 +43,14 @@ Welcome to the Azure Cloud Architecture Wiki. This wiki aims to provide insights
   <li><a href="AVD.md">Azure Virtual Desktop</a></li>
 </ul>
 </details>
+
+<details>
+<summary>Azure Stack HCI</summary>
+<ul>
+  <li><a href="hci.md">Azure Stack HCI</a></li>
+</ul>
+</details>
+
 </blockquote>
 
 </details>
