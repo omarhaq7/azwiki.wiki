@@ -201,7 +201,7 @@ Comprehensive management and robust operations are the backbones of Azure infras
 </details>
 
 <details>
-<summary><b>Assessments & Well-Architected Framework</summary>
+<summary><b>Assessments & Well-Architected Framework</b></summary>
 - [Assessments](Assessments.md): Microsoft Assessments.
 - [Reliability](WAF-Reliability.md): Reliability Pillar. 
 - [Security](WAF-Security.md): Security Pillar.
