@@ -26,6 +26,9 @@ References
 - **Official Azure Policy GitHub repo** - [azure-policy](https://github.com/Azure/azure-policy)
 - **Policy explorer tool** - [AzPolicyAdvertizer Pro](https://www.azadvertizer.net/)
 
+## Workshops
+https://github.com/marckean/AzurePolicyWorkshop
+
 ## Remediation and Exemption
 
 - **Remediate non-compliant resources** - [Azure Policy](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/remediation)
