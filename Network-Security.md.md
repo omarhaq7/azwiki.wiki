@@ -77,15 +77,24 @@ NSGs help you filter network traffic to and from Azure resources in an Azure Vir
 ## NSG Flow Logs
 - [VNet flow logs (preview) - Azure Network Watcher](https://learn.microsoft.com/en-us/azure/network-watcher/network-watcher-nsg-flow-logging-portal)
 
-## Azure Firewall
+# Azure Firewall
 Azure Firewall is a managed, cloud-based network security service that protects your Azure Virtual Network resources.
 
 - [Azure Firewall Tips from the Field - Microsoft Community Hub](https://techcommunity.microsoft.com/t5/azure-networking-blog/bg-p/AzureNetworkingBlog)
 - [Azure Firewall NAT Behaviors](https://learn.microsoft.com/en-us/azure/firewall/firewall-multi-hub-spoke)
 - [Azure Firewall forced tunneling](https://learn.microsoft.com/en-us/azure/firewall/forced-tunneling)
 
-### Firewall Manager & Analytics
+## Firewall Manager & Analytics
 https://www.microsoft.com/insidetrack/blog/enhancing-microsofts-security-posture-with-microsoft-azure-firewall-manager/
+
+## Tag based policy
+### Illumio
+https://techcommunity.microsoft.com/t5/azure-network-security-blog/part-1-managing-network-rules-by-using-azure-tags-with-illumio/ba-p/3940905
+https://techcommunity.microsoft.com/t5/azure-network-security-blog/part-2-managing-azure-firewall-network-rules-with-illumination/ba-p/3976181
+https://www.illumio.com/products/illumio-for-azure-firewall
+https://azuremarketplace.microsoft.com/en-us/marketplace/apps/illumioinc1629822633689.illumio_for_azure_firewall?tab=Overview
+https://assets-global.website-files.com/63e25fb5e66132e6387676dc/65271ca155775c3e9acd15cf_illumio%20for%20microsoft%20azure%20firewall%20pricing%20examples.pdf
+
 
 ## Network Virtual Appliances (NVAs)
 - [Routing via NVA Scenario: Route traffic through a Network Virtual Appliance (NVA) - Azure Virtual WAN](https://learn.microsoft.com/en-us/azure/virtual-wan/virtual-wan-route-traffic-through-nva)
