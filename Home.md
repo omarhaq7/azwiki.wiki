@@ -231,7 +231,7 @@ Comprehensive management and robust operations are the backbones of Azure infras
 <details>
 <summary><b>Gaming</summary>
 
-- [AI](Gaming.md)
+- [Gaming](Gaming.md)
 
 </details>
 
