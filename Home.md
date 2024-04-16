@@ -227,3 +227,11 @@ Comprehensive management and robust operations are the backbones of Azure infras
 - [Databricks](Databricks.md)
 
 </details>
+
+<details>
+<summary><b>Gaming</summary>
+
+- [AI](Gaming.md)
+
+</details>
+
