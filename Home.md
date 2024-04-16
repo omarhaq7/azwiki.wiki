@@ -64,6 +64,8 @@ Welcome to the Azure Cloud Architecture Wiki. This wiki aims to provide insights
   <li><a href="Network-Security.md">Network Security</a></li>
   <li><a href="Network-Tools.md">Networking Tools</a></li>
   <li><a href="PrivateLink&ServiceEndpoints.md">PrivateLink & ServiceEndpoints</a></li>
+  <li><a href="CDN.md">CDN</a></li>
+
 
 
 
