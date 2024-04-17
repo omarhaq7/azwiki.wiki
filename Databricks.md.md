@@ -8,7 +8,9 @@
 https://learn.microsoft.com/en-us/azure/databricks/resources/supported-regions#--ip-addresses-and-domains
 
 ### Worker Nodes
-https://learn.microsoft.com/en-us/azure/databricks/compute/configure#worker-node-ip-addresses
+> :bulb:**Note:**
+> 
+> Azure Databricks launches worker nodes with two private IP addresses each. The node’s primary private IP address hosts Azure Databricks internal traffic. The secondary private IP address is used by the Spark container for intra-cluster communication. This model allows Azure Databricks to provide isolation between multiple compute in the same workspace. More details: https://learn.microsoft.com/en-us/azure/databricks/compute/configure#worker-node-ip-addresses
 
 ## Security & Platform Administration
 * https://learn.microsoft.com/en-us/azure/databricks/cheat-sheet/administration
