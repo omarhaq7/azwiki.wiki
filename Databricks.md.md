@@ -17,6 +17,7 @@ https://learn.microsoft.com/en-us/azure/databricks/resources/supported-regions#-
 
 ### Network Troubleshooting
 * https://techcommunity.microsoft.com/t5/analytics-on-azure-blog/how-to-capture-tcp-dump-from-azure-databricks-notebook/ba-p/3958590
+* https://techcommunity.microsoft.com/t5/azure-paas-blog/custom-dns-server-issues-while-connecting-from-databricks-to/ba-p/3762570
 
 ## Security & Platform Administration
 * https://learn.microsoft.com/en-us/azure/databricks/cheat-sheet/administration
