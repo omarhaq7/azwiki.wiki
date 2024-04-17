@@ -7,6 +7,9 @@
 ### Control Plane
 https://learn.microsoft.com/en-us/azure/databricks/resources/supported-regions#--ip-addresses-and-domains
 
+### Worker Nodes
+https://learn.microsoft.com/en-us/azure/databricks/compute/configure#worker-node-ip-addresses
+
 ## Security & Platform Administration
 * https://learn.microsoft.com/en-us/azure/databricks/cheat-sheet/administration
 * https://cms.databricks.com/sites/default/files/2023-03/Azure-Databricks-Security-Best-Practices-and-Threat-Model.pdf
