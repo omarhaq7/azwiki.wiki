@@ -1,6 +1,9 @@
 ## Azure Policy for AKS
 * https://learn.microsoft.com/en-us/azure/governance/policy/concepts/policy-for-kubernetes
 
+## Logging and Monitoring
+* [Logs](https://learn.microsoft.com/en-us/azure/aks/monitor-aks#logs)
+
 ## Governance
 * https://learn.microsoft.com/en-us/azure/architecture/aws-professional/eks-to-aks/governance
 * https://learn.microsoft.com/en-us/azure/architecture/guide/devsecops/devsecops-on-aks
