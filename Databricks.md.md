@@ -1,6 +1,6 @@
 ## Compute Instances
-https://azure.microsoft.com/en-us/pricing/details/databricks/#instances
-https://learn.microsoft.com/en-us/azure/databricks/cheat-sheet/compute
+* https://azure.microsoft.com/en-us/pricing/details/databricks/#instances
+* https://learn.microsoft.com/en-us/azure/databricks/cheat-sheet/compute
 
 ## Networking
 ### Control Plane
