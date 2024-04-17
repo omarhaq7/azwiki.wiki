@@ -22,5 +22,9 @@ https://learn.microsoft.com/en-us/azure/databricks/resources/supported-regions#-
 * https://learn.microsoft.com/en-us/azure/databricks/cheat-sheet/administration
 * https://cms.databricks.com/sites/default/files/2023-03/Azure-Databricks-Security-Best-Practices-and-Threat-Model.pdf
 
+## Automation
+### Terraform
+https://techcommunity.microsoft.com/t5/fasttrack-for-azure/integrating-terraform-and-azure-devops-to-manage-azure/ba-p/3295414
+
 ## Usage & Analytics
 https://docs.databricks.com/en/_extras/notebooks/source/usage-delivery-analysis-dashboard.html
