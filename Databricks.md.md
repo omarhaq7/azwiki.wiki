@@ -1,6 +1,7 @@
-## Compute Instances
+## Compute Instances & Sizing
 * https://azure.microsoft.com/en-us/pricing/details/databricks/#instances
 * https://learn.microsoft.com/en-us/azure/databricks/cheat-sheet/compute
+* https://learn.microsoft.com/en-us/azure/databricks/compute/cluster-config-best-practices#--compute-sizing-examples
 
 ## Networking
 ### Control Plane
