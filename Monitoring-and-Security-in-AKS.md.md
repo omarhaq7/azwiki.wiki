@@ -2,6 +2,7 @@
 * https://learn.microsoft.com/en-us/azure/governance/policy/concepts/policy-for-kubernetes
 
 ## Logging and Monitoring
+* [Monitoring](https://learn.microsoft.com/en-us/azure/aks/monitor-aks)
 * [Logs](https://learn.microsoft.com/en-us/azure/aks/monitor-aks#logs)
 
 ## Governance
