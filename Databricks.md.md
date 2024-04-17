@@ -6,8 +6,9 @@
 ### Control Plane
 https://learn.microsoft.com/en-us/azure/databricks/resources/supported-regions#--ip-addresses-and-domains
 
-## Security
-https://cms.databricks.com/sites/default/files/2023-03/Azure-Databricks-Security-Best-Practices-and-Threat-Model.pdf
+## Security & Platform Administration
+* https://learn.microsoft.com/en-us/azure/databricks/cheat-sheet/administration
+* https://cms.databricks.com/sites/default/files/2023-03/Azure-Databricks-Security-Best-Practices-and-Threat-Model.pdf
 
 ## Usage & Analytics
 https://docs.databricks.com/en/_extras/notebooks/source/usage-delivery-analysis-dashboard.html
