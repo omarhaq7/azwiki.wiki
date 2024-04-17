@@ -2,6 +2,8 @@
 https://github.com/peterbax117/azure-sas-token-expiration-alert
 
 # OpenTelemetry
+- Overview of OpenTelemetry: https://opentelemetry.io/docs/what-is-opentelemetry/
+
 - Really good blog post on Microsoft’s investment in OpenTelmetry (we are one of the top contributors to the project). There is also some info on AKS integration around automatic instrumentation: [Making Azure the Best Place to Observe Your Apps with OpenTelemetry (microsoft.com)](https://techcommunity.microsoft.com/t5/azure-observability-blog/making-azure-the-best-place-to-observe-your-apps-with/ba-p/3995896)
 
 - Private preview sign up for upcoming features: [OpenTelemetry Early Adopter Community (office.com)](https://forms.office.com/Pages/ResponsePage.aspx?id=v4j5cvGGr0GRqy180BHbR8h1sI6P7qJKh_zPVwIHgD1UNEVZOThDR05JV1JRQkxERFRZRlFLSjZDVi4u)
