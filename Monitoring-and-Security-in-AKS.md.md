@@ -4,6 +4,7 @@
 ## Logging and Monitoring
 * [Monitoring](https://learn.microsoft.com/en-us/azure/aks/monitor-aks)
 * [Logs](https://learn.microsoft.com/en-us/azure/aks/monitor-aks#logs)
+* [Workbook for AKS](https://learn.microsoft.com/en-us/azure/azure-monitor/containers/container-insights-reports)
 
 ## Governance
 * https://learn.microsoft.com/en-us/azure/architecture/aws-professional/eks-to-aks/governance
