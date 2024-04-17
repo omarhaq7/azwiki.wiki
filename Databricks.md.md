@@ -7,6 +7,9 @@
 ### Control Plane
 https://learn.microsoft.com/en-us/azure/databricks/resources/supported-regions#--ip-addresses-and-domains
 
+### Private Endpoints
+* https://techcommunity.microsoft.com/t5/azure-architecture-blog/scale-azure-databricks-secure-network-access-to-azure-data-lake/ba-p/4005179
+
 ### Worker Nodes
 > :bulb:**Note:**
 > 
