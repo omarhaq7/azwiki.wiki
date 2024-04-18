@@ -237,3 +237,10 @@ Comprehensive management and robust operations are the backbones of Azure infras
 
 </details>
 
+<details>
+<summary><b>Sample Workloads</summary>
+
+- [Sample Workloads](Workloads.md)
+
+</details>
+
