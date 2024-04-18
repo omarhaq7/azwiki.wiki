@@ -2,6 +2,9 @@
 ## SKUs
 https://learn.microsoft.com/en-us/azure/virtual-machines/overview
 
+# Disks
+* https://learn.microsoft.com/en-us/azure/virtual-machines/disks-enable-performance?tabs=azure-cli
+
 # Operations
 ## Image Management
 https://learn.microsoft.com/en-us/azure/virtual-machines/windows/prepare-for-upload-vhd-image
