@@ -31,4 +31,4 @@ Add-Content 'C:\LGPO\GPUPolicies-Add.txt' "Computer`r`nSOFTWARE\Policies\Microso
 Add-Content 'C:\LGPO\GPUPolicies-Add.txt' "Computer`r`nSOFTWARE\Policies\Microsoft\Windows NT\Terminal Services`r`nfDisablePNPRedir`r`nDWORD:0"
 C:\LGPO\LGPO_30\LGPO.exe /t 'C:\LGPO\GPUPolicies-Add.txt'
 
-Reference: https://github.com/Azure/avdaccelerator/blob/main/workload/terraform/example/gamedevwm/packer/windows/scripts/General-CommonComponents.ps1
+[Source - AVD Accelerator](https://github.com/Azure/avdaccelerator/blob/main/workload/terraform/example/gamedevwm/packer/windows/scripts/General-CommonComponents.ps1)
