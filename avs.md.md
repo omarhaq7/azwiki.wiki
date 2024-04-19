@@ -6,6 +6,8 @@
 * [Azure/azure-vmware-solution: This repository contains prescriptive architectural approaches and tools for customers & partners using the Azure VMware Solution service. (github.com)](https://github.com/Azure/azure-vmware-solution)
 * [Azure VMware Solution for Partners - Documents - All Documents (sharepoint.com)](https://microsoft.sharepoint.com/teams/AVSUSGPS/Shared%20Documents/Forms/AllItems.aspx?FolderCTID=0x0120000639492C443802428EEC2647DB6974D2&viewid=cf4cdbe6%2D49ca%2D4918%2Dabf7%2D09dbf566ff16)
 
+- https://www.avshub.io/
+
 ## Automation
 [Az.VMware Module | Microsoft Learn](https://learn.microsoft.com/en-us/powershell/module/az.vmware/?view=azps-11.3.0&viewFallbackFrom=azps-9.0.1)
 [az vmware | Microsoft Learn](https://learn.microsoft.com/en-us/cli/azure/vmware?view=azure-cli-latest)
@@ -36,8 +38,23 @@
 ## Add ons
 * [Microsoft.AVS/privateClouds/addons - Bicep, ARM template & Terraform AzAPI reference | Microsoft Learn](https://learn.microsoft.com/en-us/azure/templates/microsoft.avs/privateclouds/addons?pivots=deployment-language-arm-template)
 
-## BCDR
-[Deploy disaster recovery with VMware Site Recovery Manager - Azure VMware Solution | Microsoft Learn](https://learn.microsoft.com/en-us/azure/azure-vmware/disaster-recovery-using-vmware-site-recovery-manager)
+# BCDR
+- [Disaster recovery solutions for Azure VMware Solution virtual machines (VMs)](https://learn.microsoft.com/en-us/azure/azure-vmware/ecosystem-disaster-recovery-vms)
+- [Deploy disaster recovery with VMware Site Recovery Manager - Azure VMware Solution | Microsoft Learn](https://learn.microsoft.com/en-us/azure/azure-vmware/disaster-recovery-using-vmware-site-recovery-manager)
+
+## SRM
+[VMware Site Recovery Manager (SRM)](https://www.avshub.io/workshop-guide/module-3/)
+
+## HCX (not recommended for large deployments)
+[Using VMware Cloud Disaster Recovery and HCX Stretched Networks](https://vmc.techzone.vmware.com/resource/using-vmware-cloud-disaster-recovery-and-hcx-stretched-networks#executive-overview)
+
+## ANF
+- [Protecting Azure VMware Solution VMs and datastores on Azure NetApp Files with Cloud Backup for VMs](https://techcommunity.microsoft.com/t5/azure-architecture-blog/protecting-azure-vmware-solution-vms-and-datastores-on-azure/ba-p/3894887)
+
+## Partner Solutions
+[Disaster Recovery with ANF and JetStream](https://docs.netapp.com/us-en/netapp-solutions/ehc/azure-native-dr-jetstream.html)
+[White Paper: DR with ANF, JetStream DR and AVS](https://jetstreamsoft.com/portal/jetstream-knowledge-base/disaster-recovery-with-azure-netapp-files-jetstream-dr-and-avs-azure-vmware-solution/)
+[Azure VMware and Zerto IT Resilience Solution](https://content.zerto.com/ws-cloud-azure/benefits-of-zerto-on-azure-vmware-solution_ds_op_pdf)
 
 # Migration
 ## Assessments
