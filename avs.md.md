@@ -7,6 +7,7 @@
 * [Azure VMware Solution for Partners - Documents - All Documents (sharepoint.com)](https://microsoft.sharepoint.com/teams/AVSUSGPS/Shared%20Documents/Forms/AllItems.aspx?FolderCTID=0x0120000639492C443802428EEC2647DB6974D2&viewid=cf4cdbe6%2D49ca%2D4918%2Dabf7%2D09dbf566ff16)
 
 - https://www.avshub.io/
+- https://avs.ms/ (outdated)
 
 ## Automation
 [Az.VMware Module | Microsoft Learn](https://learn.microsoft.com/en-us/powershell/module/az.vmware/?view=azps-11.3.0&viewFallbackFrom=azps-9.0.1)
@@ -40,6 +41,7 @@
 
 # BCDR
 - [Disaster recovery solutions for Azure VMware Solution virtual machines (VMs)](https://learn.microsoft.com/en-us/azure/azure-vmware/ecosystem-disaster-recovery-vms)
+- [Which DR Solution is Right for You?](https://core.vmware.com/blog/which-dr-solution-right-you)
 - [Deploy disaster recovery with VMware Site Recovery Manager - Azure VMware Solution | Microsoft Learn](https://learn.microsoft.com/en-us/azure/azure-vmware/disaster-recovery-using-vmware-site-recovery-manager)
 
 ## SRM
@@ -50,6 +52,7 @@
 
 ## ANF
 - [Protecting Azure VMware Solution VMs and datastores on Azure NetApp Files with Cloud Backup for VMs](https://techcommunity.microsoft.com/t5/azure-architecture-blog/protecting-azure-vmware-solution-vms-and-datastores-on-azure/ba-p/3894887)
+- [Cloud Backup for Virtual Machines](https://learn.microsoft.com/en-us/azure/azure-vmware/install-cloud-backup-virtual-machines)
 
 ## Partner Solutions
 [Disaster Recovery with ANF and JetStream](https://docs.netapp.com/us-en/netapp-solutions/ehc/azure-native-dr-jetstream.html)
