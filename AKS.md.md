@@ -6,5 +6,9 @@
 > **Node autoprovisioning (NAP):**
 > 
 > NAP is based on the Open Source [Karpenter](https://karpenter.sh/) project, and the [AKS provider](https://github.com/Azure/karpenter) is also Open Source. NAP automatically deploys and configures and manages Karpenter on your AKS clusters: See: https://learn.microsoft.com/en-gb/azure/aks/node-autoprovision?tabs=azure-cli
+
 ### Karpenter
 * https://github.com/Azure/karpenter-provider-azure
+
+## Cost Optimization
+- [https://learn.microsoft.com/en-us/community/content/how-to-utilize-kubecost-for-cost-management-of-aks](https://nam06.safelinks.protection.outlook.com/?url=https%3A%2F%2Flearn.microsoft.com%2Fen-us%2Fcommunity%2Fcontent%2Fhow-to-utilize-kubecost-for-cost-management-of-aks&data=05%7C02%7Comarhaq%40microsoft.com%7C930740a5bdbc45130c2008dc5ff948be%7C72f988bf86f141af91ab2d7cd011db47%7C1%7C0%7C638490771481623791%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&sdata=ZHtBU6wGiUUOeq66Nl88SESYvWs8AqTgc7QoCdI3SqE%3D&reserved=0)
