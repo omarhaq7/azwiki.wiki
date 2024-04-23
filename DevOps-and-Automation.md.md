@@ -4,3 +4,6 @@
 
 ## SDKs
 - https://github.com/manicminer/hamilton (light weight package for GO / GraphAPI)
+
+## Postman
+- [Postman Configuration Example on Azure](https://github.com/microsoft/MTC_AzurePolicySamples/tree/master/Lab1#lab-1--configure-services-and-use-postman)
