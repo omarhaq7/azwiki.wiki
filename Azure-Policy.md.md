@@ -21,7 +21,7 @@ References
 * https://learn.microsoft.com/en-us/azure/defender-for-cloud/security-policy-concept
 
 ## Tools & Resources
-
+- **Curated list of Azure Policy resources, demos, videos and blogs** - [Awesome Azure Policy](https://github.com/globalbao/awesome-azure-policy)
 - **List of built-in policies and initiatives** - [Azure Policy](https://learn.microsoft.com/en-us/azure/governance/policy/samples/built-in-policies)
 - **Official Azure Policy GitHub repo** - [azure-policy](https://github.com/Azure/azure-policy)
 - **Policy explorer tool** - [AzPolicyAdvertizer Pro](https://www.azadvertizer.net/)
