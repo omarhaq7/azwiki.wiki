@@ -27,5 +27,8 @@ https://learn.microsoft.com/en-us/azure/databricks/resources/supported-regions#-
 ### Terraform
 https://techcommunity.microsoft.com/t5/fasttrack-for-azure/integrating-terraform-and-azure-devops-to-manage-azure/ba-p/3295414
 
+## Labs
+- https://github.com/mddazure/databricks-lab
+
 ## Usage & Analytics
 https://docs.databricks.com/en/_extras/notebooks/source/usage-delivery-analysis-dashboard.html
