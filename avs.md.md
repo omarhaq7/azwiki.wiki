@@ -41,6 +41,7 @@
 
 # BCDR
 - [Disaster recovery solutions for Azure VMware Solution virtual machines (VMs)](https://learn.microsoft.com/en-us/azure/azure-vmware/ecosystem-disaster-recovery-vms)
+[BCDR for AVS](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/scenarios/azure-vmware/eslz-business-continuity-and-disaster-recovery)
 - [Which DR Solution is Right for You?](https://core.vmware.com/blog/which-dr-solution-right-you)
 - [Deploy disaster recovery with VMware Site Recovery Manager - Azure VMware Solution | Microsoft Learn](https://learn.microsoft.com/en-us/azure/azure-vmware/disaster-recovery-using-vmware-site-recovery-manager)
 
