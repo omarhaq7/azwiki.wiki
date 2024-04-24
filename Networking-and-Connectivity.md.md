@@ -53,6 +53,7 @@ Dive into the documentation and best practices for deploying and managing Azure 
 
 - [About virtual hub routing - Azure Virtual WAN](https://learn.microsoft.com/en-us/azure/virtual-wan/virtual-wan-about)
 - [Resilency in VWAN](https://learn.microsoft.com/en-us/azure/virtual-wan/virtual-wan-faq#how-are-availability-zones-and-resiliency-handled-in-virtual-wan)
+- [VWAN Traffic Patterns](https://techcommunity.microsoft.com/t5/azure-networking-blog/virtual-wan-traffic-flow-patterns/ba-p/4102655?WT.mc_id=DT-MVP-5001664)
 
 
 ## IP Management
