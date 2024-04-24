@@ -76,6 +76,7 @@ These repositories offer a range of content from starting guides to advanced net
 - [Marc de Droog - mddazure](https://github.com/mddazure): Various Azure networking resources and tools.
 - [Azure Networking Design and Architectures - nehalineogi](https://github.com/nehalineogi/azure-networking): Designs and code for complex Azure networking scenarios.
 - [Collection of Terraform Codes - kaysalawu](https://github.com/kaysalawu/azure-network-terraform): Terraform codes for Azure network topologies like Virtual WAN, hub-and-spoke models, and more.
+- [Cynthia Treger](https://github.com/cynthiatreger)
 - [Azure Terraform Modules](https://github.com/Azure/terraform-azurerm-azuread): Official Terraform modules for Azure resources.
 - [Network Segmentation IaC Samples - erjosito](https://github.com/erjosito/segmentation-iac): Infrastructure as Code samples for Azure network segmentation.
 - [Azure Network Security Resources - Azure](https://github.com/Azure/Azure-Network-Security): Official resources for improving network security in Azure.
