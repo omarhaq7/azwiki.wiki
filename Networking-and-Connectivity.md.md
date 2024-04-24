@@ -88,6 +88,7 @@ Focused on Azure's Virtual WAN service and ExpressRoute connections, these repos
 
 - [vWAN and AVNM for Red-Blue Environments - Danieleg82](https://github.com/Danieleg82/vWAN-and-AVNM-For-Red-Blue): Implementing Virtual WAN with advanced network manager for security-focused environments.
 - [ExpressRoute Resiliency - cynthiatreger](https://github.com/cynthiatreger/er-resiliency): A deep dive into the resiliency aspects of Azure ExpressRoute.
+- [HubSpokeLabs](https://github.com/PieterbasNagengast/Azure-HubSpoke-LabBuilder)
 - [ExpressRoute 'Bowtie' model - Danieleg82](https://github.com/Danieleg82/Exr-Bowtie): Exploring the 'Bowtie' routing model for ExpressRoute.
 
 ## Site-to-Site VPN
