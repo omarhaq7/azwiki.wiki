@@ -30,8 +30,11 @@ Deep dive into Azure ExpressRoute features, pricing, and how to establish privat
 - [Configure ExpressRoute Direct: CLI](https://learn.microsoft.com/en-us/azure/expressroute/how-to-expressroute-direct-cli)
 - [ExpressRoute Demystified](https://marckean.com/2018/09/03/azure-expressroute-demystified/) 
 
-### ExpressRoute Resilency
+## ExpressRoute Resilency
 * https://techcommunity.microsoft.com/t5/azure-networking-blog/understanding-expressroute-private-peering-to-address/ba-p/4081850
+
+## ExpressRoute Design Patterns & Routing
+* https://techcommunity.microsoft.com/t5/azure-networking-blog/expressroute-msee-hairpin-design-considerations/ba-p/4101161
 
 ## Firewall and Network Security
 Explore Azure Firewall features, NAT behaviors, and how to implement network security groups.
