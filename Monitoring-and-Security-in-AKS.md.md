@@ -1,5 +1,11 @@
 ## Azure Policy for AKS
 * https://learn.microsoft.com/en-us/azure/governance/policy/concepts/policy-for-kubernetes
+* https://learn.microsoft.com/en-us/azure/aks/policy-reference
+
+### Examples
+* https://www.kristhecodingunicorn.com/post/aks-azure-policy/
+* https://atouati.com/posts/2022/11/custom-azure-policy-for-kubernetes-aks/
+
 
 ## Security
 [OWASP Kubernetes Top 10](https://owasp.org/www-project-kubernetes-top-ten/)
