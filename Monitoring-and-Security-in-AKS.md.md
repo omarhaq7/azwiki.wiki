@@ -1,6 +1,9 @@
 ## Azure Policy for AKS
 * https://learn.microsoft.com/en-us/azure/governance/policy/concepts/policy-for-kubernetes
 
+## Security
+[OWASP Kubernetes Top 10](https://owasp.org/www-project-kubernetes-top-ten/)
+
 ## Logging and Monitoring
 * [Monitoring](https://learn.microsoft.com/en-us/azure/aks/monitor-aks)
 * [Logs](https://learn.microsoft.com/en-us/azure/aks/monitor-aks#logs)
