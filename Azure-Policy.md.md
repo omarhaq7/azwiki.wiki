@@ -26,6 +26,7 @@ References
 - **Official Azure Policy GitHub repo** - [azure-policy](https://github.com/Azure/azure-policy)
 - **Policy explorer tool** - [AzPolicyAdvertizer Pro](https://www.azadvertizer.net/)
 - [AzurePolicyAutomator](https://github.com/msdirtbag/AzurePolicyAutomator)
+- [Policy Testing](https://github.com/fawohlsc/azure-policy-testing)
 
 ## Workshops
 https://github.com/marckean/AzurePolicyWorkshop
