@@ -13,8 +13,9 @@
 ### Karpenter
 * https://github.com/Azure/karpenter-provider-azure
 
-## Repos
+## Repos & Quickstarts
 - https://github.com/fabferri/about-k8s/tree/main
+- [Quickstart: aks-application-gateway-ingress-controller](https://learn.microsoft.com/en-us/samples/azure/azure-quickstart-templates/aks-application-gateway-ingress-controller/)
 
 ## Kubernetes focused Blogs
 * https://atouati.com/posts/
