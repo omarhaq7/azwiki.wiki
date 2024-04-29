@@ -25,6 +25,7 @@ References
 - **List of built-in policies and initiatives** - [Azure Policy](https://learn.microsoft.com/en-us/azure/governance/policy/samples/built-in-policies)
 - **Official Azure Policy GitHub repo** - [azure-policy](https://github.com/Azure/azure-policy)
 - **Policy explorer tool** - [AzPolicyAdvertizer Pro](https://www.azadvertizer.net/)
+- [AzurePolicyAutomator](https://github.com/msdirtbag/AzurePolicyAutomator)
 
 ## Workshops
 https://github.com/marckean/AzurePolicyWorkshop
