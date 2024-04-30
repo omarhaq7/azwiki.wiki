@@ -3,6 +3,9 @@
 * https://learn.microsoft.com/en-us/azure/databricks/cheat-sheet/compute
 * https://learn.microsoft.com/en-us/azure/databricks/compute/cluster-config-best-practices#--compute-sizing-examples
 
+Data Connectivity
+[Connect to Amazon S3](https://learn.microsoft.com/en-us/azure/databricks/connect/storage/amazon-s3)
+
 # Networking
 ## General
 https://learn.microsoft.com/en-us/azure/databricks/security/network/classic/on-prem-network
