@@ -36,6 +36,9 @@ Deep dive into Azure ExpressRoute features, pricing, and how to establish privat
 ## ExpressRoute Design Patterns & Routing
 * https://techcommunity.microsoft.com/t5/azure-networking-blog/expressroute-msee-hairpin-design-considerations/ba-p/4101161
 
+## ExpressRoute Gateways
+- [ExpressRoute virtual network gateways](https://learn.microsoft.com/en-us/azure/expressroute/expressroute-about-virtual-network-gateways)
+
 ## Firewall and Network Security
 Explore Azure Firewall features, NAT behaviors, and how to implement network security groups.
 
@@ -63,6 +66,11 @@ Dive into the documentation and best practices for deploying and managing Azure 
 - [About virtual hub routing - Azure Virtual WAN](https://learn.microsoft.com/en-us/azure/virtual-wan/virtual-wan-about)
 - [Routing Intent](https://learn.microsoft.com/en-us/azure/virtual-wan/how-to-routing-policies)
 - [VWAN Traffic Patterns](https://techcommunity.microsoft.com/t5/azure-networking-blog/virtual-wan-traffic-flow-patterns/ba-p/4102655?WT.mc_id=DT-MVP-5001664)
+
+## Security
+- [Secure Hub Overview](https://learn.microsoft.com/en-us/azure/firewall-manager/secured-virtual-hub?toc=%2Fazure%2Fvirtual-wan%2Ftoc.json&bc=%2Fazure%2Fvirtual-wan%2Fbreadcrumb%2Ftoc.json)
+[Comparison: Hub vs Secure Virtual Hub](https://learn.microsoft.com/en-us/azure/firewall-manager/vhubs-and-vnets)
+[Best practices to secure your Azure Virtual WAN](https://techcommunity.microsoft.com/t5/marketplace-blog/best-practices-to-secure-your-azure-virtual-wan/ba-p/3695803)
 
 ## Scenarios
 - [Route traffic through an NVA](https://learn.microsoft.com/en-us/azure/virtual-wan/scenario-route-through-nva)
