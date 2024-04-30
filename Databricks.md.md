@@ -3,7 +3,10 @@
 * https://learn.microsoft.com/en-us/azure/databricks/cheat-sheet/compute
 * https://learn.microsoft.com/en-us/azure/databricks/compute/cluster-config-best-practices#--compute-sizing-examples
 
-## Networking
+# Networking
+## General
+https://learn.microsoft.com/en-us/azure/databricks/security/network/classic/on-prem-network
+
 ### Control Plane
 https://learn.microsoft.com/en-us/azure/databricks/resources/supported-regions#--ip-addresses-and-domains
 
