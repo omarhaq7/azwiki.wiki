@@ -51,13 +51,24 @@ Configure BGP for VPN Gateway and understand the supported metrics for NAT Gatew
 
 - [Configure BGP for VPN Gateway: Portal - Azure VPN Gateway](https://learn.microsoft.com/en-us/azure/vpn-gateway/bgp-howto)
 
-## Virtual WAN
+# Virtual WAN
 Dive into the documentation and best practices for deploying and managing Azure Virtual WAN.
 
+## Core Concepts
+- [Understanding the core concept and routing of vWAN](https://techcommunity.microsoft.com/t5/azure-networking-blog/understanding-the-core-concept-and-routing-of-vwan-with-example/ba-p/4081473)
+- https://learn.microsoft.com/en-us/azure/virtual-wan/howto-connect-vnet-hub#add-a-connection
+[VWAN Limits](https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-subscription-service-limits#virtual-wan-limits)
+
+## Routing
 - [About virtual hub routing - Azure Virtual WAN](https://learn.microsoft.com/en-us/azure/virtual-wan/virtual-wan-about)
-- [Resilency in VWAN](https://learn.microsoft.com/en-us/azure/virtual-wan/virtual-wan-faq#how-are-availability-zones-and-resiliency-handled-in-virtual-wan)
+- [Routing Intent](https://learn.microsoft.com/en-us/azure/virtual-wan/how-to-routing-policies)
 - [VWAN Traffic Patterns](https://techcommunity.microsoft.com/t5/azure-networking-blog/virtual-wan-traffic-flow-patterns/ba-p/4102655?WT.mc_id=DT-MVP-5001664)
 
+## Scenarios
+- [Route traffic through an NVA](https://learn.microsoft.com/en-us/azure/virtual-wan/scenario-route-through-nva)
+
+## Resiliency
+- [Resilency in VWAN](https://learn.microsoft.com/en-us/azure/virtual-wan/virtual-wan-faq#how-are-availability-zones-and-resiliency-handled-in-virtual-wan) 
 
 ## IP Management
 Handle IP management tasks like secondary CIDR additions and overlapping IP scenarios.
