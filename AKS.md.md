@@ -4,6 +4,11 @@
 ## Resiliency in AKS
 * https://techcommunity.microsoft.com/t5/fasttrack-for-azure/a-practical-guide-to-zone-redundant-aks-clusters-and-storage/ba-p/4036254
 
+## Container Registry
+[Registry Concepts](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-concepts)
+[Get repositories in a registry](https://learn.microsoft.com/en-us/rest/api/containerregistry/repository/get-list?view=rest-containerregistry-2019-08-15&tabs=HTTP#get-repositories-in-a-registry)
+[Get tags of a registry](https://learn.microsoft.com/en-us/rest/api/containerregistry/tag/get-list?view=rest-containerregistry-2019-08-15&tabs=HTTP#get-tags-of-a-repository)
+
 ## Karpenter & Node Auto Provisioning
 ### NAP
 > **Node autoprovisioning (NAP):**
