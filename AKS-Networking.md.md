@@ -11,9 +11,10 @@ https://techcommunity.microsoft.com/t5/fasttrack-for-azure/end-to-end-tls-with-a
 ### Kube Proxy
 https://learn.microsoft.com/en-us/azure/aks/configure-kube-proxy
 
-## Network Security in AKS
+## Network Security & Secure API Server Access in AKS
 * https://learn.microsoft.com/en-US/azure/aks/api-server-vnet-integration (in preview)
 * https://learn.microsoft.com/en-us/azure/aks/private-clusters?tabs=azure-portal#use-a-private-endpoint-connection
+* [Secure access to the API server using authorized IP address ranges in Azure Kubernetes Service (AKS)](https://learn.microsoft.com/en-us/azure/aks/api-server-authorized-ip-ranges?tabs=azure-cli#create-an-aks-cluster-with-api-server-authorized-ip-ranges-enabled)
 
 ## CNI
 ### CNI Flowchart 
