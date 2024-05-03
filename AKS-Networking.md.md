@@ -15,6 +15,7 @@ https://learn.microsoft.com/en-us/azure/aks/configure-kube-proxy
 * https://learn.microsoft.com/en-US/azure/aks/api-server-vnet-integration (in preview)
 * https://learn.microsoft.com/en-us/azure/aks/private-clusters?tabs=azure-portal#use-a-private-endpoint-connection
 * [Secure access to the API server using authorized IP address ranges in Azure Kubernetes Service (AKS)](https://learn.microsoft.com/en-us/azure/aks/api-server-authorized-ip-ranges?tabs=azure-cli#create-an-aks-cluster-with-api-server-authorized-ip-ranges-enabled)
+* [aks-api-server-access](https://learn.microsoft.com/en-us/azure/architecture/guide/security/access-azure-kubernetes-service-cluster-api-server#aks-api-server-access)
 
 ## CNI
 ### CNI Flowchart 
