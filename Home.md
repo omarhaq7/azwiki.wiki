@@ -104,6 +104,9 @@ Containers and microservices are foundational to modern application development 
     - [Using Azure Container Registry](Using-ACR.md): Learn how to manage Docker containers in Azure Container Registry, including how to push, pull, and manage container images.
     - [Security and Compliance in ACR](Security-and-Compliance-in-ACR.md): Best practices for securing your container images and ensuring compliance within your container registry.
 
+- **API Gateway Manager (APIM)**
+    - [API Manager](APIM.md): Various Use-cases for Azure API Manager
+
 </details>
 
 <details>
