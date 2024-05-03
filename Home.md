@@ -142,6 +142,7 @@ Containers and microservices are foundational to modern application development 
 
 - **Operational Excellence**
     - [Azure Resource Graph](Azure-Resource-Graph-Queries.md)
+    - [KQL Queries](KQL.md)
     - [Disaster Recovery and Backup](Disaster-Recovery-and-Backup.md)
 
 </details>
