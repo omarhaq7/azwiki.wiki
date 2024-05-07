@@ -1,0 +1,49 @@
+# Entra ID
+## Blogs
+* https://entra.news/
+https://techcommunity.microsoft.com/t5/microsoft-security-experts-blog/welcome-to-the-microsoft-defender-experts-ninja-hub/ba-p/4061509
+
+
+## Entra ID Overview & Deep Dive Docs
+* https://learn.microsoft.com/en-us/entra/architecture/secure-fundamentals
+* https://charbelnemnom.com/mastering-microsoft-entra-id/#google_vignette
+
+## Workload Identities
+* https://www.cloud-architekt.net/entra-workload-id-introduction-and-delegation/
+
+## Best Practices / Governance
+* https://learn.microsoft.com/en-us/entra/architecture/secure-best-practices
+* https://learn.microsoft.com/en-us/entra/fundamentals/users-default-permissions#restrict-member-users-default-permissions
+* https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/tenant-restrictions
+* https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/design-area/resource-org-subscriptions#tenant-transfer-restriction-design-considerations
+* https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/manage-azure-subscription-policy#available-subscription-policy-settings
+
+### MFA Enforcement
+* https://learn.microsoft.com/en-us/azure/defender-for-cloud/multi-factor-authentication-enforcement
+
+Misc Items
+* [Microsoft Entra identity management and access management for AWS](https://learn.microsoft.com/en-us/azure/architecture/reference-architectures/aws/aws-azure-ad-security)
+
+## Entra ID Workbooks
+* https://emsroute.com/2023/07/06/ca-policy-gap-analyzer-workbook-01/
+
+# Conditional Access
+## Tools
+* https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-conditional-access-report-only
+* https://learn.microsoft.com/en-us/entra/identity/conditional-access/what-if-tool
+## Common Policies
+* https://learn.microsoft.com/en-us/entra/identity/conditional-access/howto-conditional-access-policy-compliant-device
+
+# RBAC
+## Roles
+[Azure RBAC documentation](https://learn.microsoft.com/en-us/azure/role-based-access-control/)
+* https://learn.microsoft.com/en-us/azure/role-based-access-control/rbac-and-directory-admin-roles
+## Emergency / Break Glass
+* https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access
+
+## Classic Administrators
+https://learn.microsoft.com/en-us/azure/role-based-access-control/classic-administrators?tabs=azure-resource-graph#list-classic-administrators
+
+# Cybersecurity 
+* [Hunting in Azure subscriptions](https://techcommunity.microsoft.com/t5/microsoft-security-experts-blog/hunting-in-azure-subscriptions/ba-p/4125875)
+* [Token tactics: How to prevent, detect, and respond to cloud token theft](https://www.microsoft.com/en-us/security/blog/2022/11/16/token-tactics-how-to-prevent-detect-and-respond-to-cloud-token-theft/)
