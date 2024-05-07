@@ -3,6 +3,9 @@
 * https://techcommunity.microsoft.com/t5/fasttrack-for-azure/working-with-unity-catalog-in-azure-databricks/ba-p/3693781
 * https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/best-practices
 
+## Workspace Organization
+* https://www.databricks.com/blog/2022/03/10/functional-workspace-organization-on-databricks.html
+
 ## Compute Instances & Sizing
 * https://azure.microsoft.com/en-us/pricing/details/databricks/#instances
 * https://learn.microsoft.com/en-us/azure/databricks/cheat-sheet/compute
@@ -33,6 +36,9 @@ https://learn.microsoft.com/en-us/azure/databricks/resources/supported-regions#-
 ## Security & Platform Administration
 * https://learn.microsoft.com/en-us/azure/databricks/cheat-sheet/administration
 * https://cms.databricks.com/sites/default/files/2023-03/Azure-Databricks-Security-Best-Practices-and-Threat-Model.pdf
+
+### User Management
+https://learn.microsoft.com/en-us/azure/databricks/admin/users-groups/users
 
 ## Automation
 ### Terraform
