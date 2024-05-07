@@ -215,11 +215,13 @@ Comprehensive management and robust operations are the backbones of Azure infras
 - [Azure Sentinel](Azure-Sentinel.md): Oversee enterprise-level security and log management.
 
 </details>
-
+</details>
 <details>
-<summary><b>Hybrid & Multi-cloud</b></summary>
+<summary><b>Hyrbrid & Multi-cloud</b></summary>
+<ul>
+  <li><a href="Azure Arc.md">Azure Arc</a></li>
+</ul>
 
-- [Azure Arc](Azure Arc.md)
 
 </details>
 
