@@ -34,3 +34,10 @@ Directly access Azure cost and usage data through these APIs:
 
 # Cost Optimization
 https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/mastering-azure-cost-optimization-a-comprehensive-guide/ba-p/4084926
+
+## Reservations 
+* [Virtual machine size flexibility with Reserved VM Instances](https://learn.microsoft.com/en-us/azure/virtual-machines/reserved-vm-instance-size-flexibility)
+* [Self-service exchanges and refunds for Azure Reservations](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/exchange-and-refund-azure-reservations)
+* [Self-service trade-in for Azure savings plans](https://learn.microsoft.com/en-us/azure/cost-management-billing/savings-plan/reservation-trade-in)
+* [Change optimize setting for Reserved VM Instances](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/manage-reserved-vm-instance#change-optimize-setting-for-reserved-vm-instances)
+* [Services that get VM reservation discounts](https://learn.microsoft.com/en-us/azure/virtual-machines/prepay-reserved-vm-instances#services-that-get-vm-reservation-discounts)
