@@ -1,6 +1,27 @@
 # Common Monitoring & Alerting Scenarios
 https://github.com/peterbax117/azure-sas-token-expiration-alert
 
+# Azure Monitor
+## Data Collection Rules
+* https://learn.microsoft.com/en-us/azure/azure-monitor/agents/data-collection-rule-azure-monitor-agent?tabs=portal
+
+## Monitoring Agent
+### General
+* https://learn.microsoft.com/en-us/azure/azure-monitor/agents/azure-monitor-agent-manage?tabs=azure-portal
+
+### MMA Retirement
+* https://learn.microsoft.com/en-us/azure/azure-monitor/agents/azure-monitor-agent-migration
+* https://learn.microsoft.com/en-us/azure/azure-monitor/agents/azure-monitor-agent-migration-tools
+* https://learn.microsoft.com/en-us/azure/azure-monitor/agents/azure-monitor-agent-mma-removal-tool?tabs=single-tenant%2Cdiscovery
+* https://www.youtube.com/watch?v=1_CnIolKAVY
+
+**Removal Utility**
+* https://github.com/azsk/AzTS-docs/tree/main/TemplateFiles 
+* https://github.com/azsk/AzTS-docs/tree/main/MMA%20Removal%20Utility#readme
+
+* https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/migrating-from-the-azure-mma-to-ama-agent/ba-p/4027227
+* https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/azure-mma-agent-bulk-removal/ba-p/3980631 (legacy agent)
+
 # OpenTelemetry
 - Overview of OpenTelemetry: https://opentelemetry.io/docs/what-is-opentelemetry/
 
@@ -14,16 +35,3 @@ https://github.com/peterbax117/azure-sas-token-expiration-alert
 
 - OpenTelemetry Distro (support for .NET, Node.js, Python, and Java): [Enable Azure Monitor OpenTelemetry for .NET, Java, Node.js, and Python applications - Azure Monitor | Microsoft Learn](https://learn.microsoft.com/en-us/azure/azure-monitor/app/opentelemetry-enable?tabs=aspnetcore)
 
-# Monitoring Agent
-## MMA Retirement
-* https://learn.microsoft.com/en-us/azure/azure-monitor/agents/azure-monitor-agent-migration
-* https://learn.microsoft.com/en-us/azure/azure-monitor/agents/azure-monitor-agent-migration-tools
-* https://learn.microsoft.com/en-us/azure/azure-monitor/agents/azure-monitor-agent-mma-removal-tool?tabs=single-tenant%2Cdiscovery
-* https://www.youtube.com/watch?v=1_CnIolKAVY
-
-**Removal Utility**
-* https://github.com/azsk/AzTS-docs/tree/main/TemplateFiles 
-* https://github.com/azsk/AzTS-docs/tree/main/MMA%20Removal%20Utility#readme
-
-* https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/migrating-from-the-azure-mma-to-ama-agent/ba-p/4027227
-* https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/azure-mma-agent-bulk-removal/ba-p/3980631 (legacy agent)
