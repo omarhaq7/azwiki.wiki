@@ -1,3 +1,7 @@
+# Core Concepts
+## Unity Catalog
+* https://techcommunity.microsoft.com/t5/fasttrack-for-azure/working-with-unity-catalog-in-azure-databricks/ba-p/3693781
+
 ## Compute Instances & Sizing
 * https://azure.microsoft.com/en-us/pricing/details/databricks/#instances
 * https://learn.microsoft.com/en-us/azure/databricks/cheat-sheet/compute
