@@ -1,5 +1,6 @@
 # Helpful Resources
-https://techcommunity.microsoft.com/t5/azure-governance-and-management/azure-monitor-availability-alerts-using-resource-graph-queries/ba-p/4096469
+* https://techcommunity.microsoft.com/t5/azure-governance-and-management/azure-monitor-availability-alerts-using-resource-graph-queries/ba-p/4096469
+* https://techcommunity.microsoft.com/t5/microsoft-entra-blog/microsoft-graph-activity-logs-is-now-generally-available/ba-p/4094535
 
 # Azure Resource Graph Queries - Compute
 
