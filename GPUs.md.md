@@ -1,5 +1,18 @@
 # Overview
 
-# Drivers
+## Drivers
 * https://learn.microsoft.com/en-us/azure/virtual-machines/windows/n-series-driver-setup
 * https://github.com/Azure/azhpc-extensions/blob/master/NvidiaGPU/resources.json
+
+## Benchmarking
+* [Connection graphics data](https://learn.microsoft.com/en-us/azure/virtual-desktop/connection-latency#connection-graphics-data-preview)
+   >  For Remote desktop scenarios with GPUs, one way we recommend looking at is the various aspects of connection graphics data for the RDP sessions
+* [Diagnose graphics performance issues in Remote Desktop](https://learn.microsoft.com/en-us/azure/virtual-desktop/remotefx-graphics-performance-counters)
+
+## Field Notes
+* The A10 solution provides a way to assign a partial GPU to the VM whereas the T4 utilizes the entire GPU via a passthrough assignment (DDA).  The largest A10 has 22GiB of VRAM with ECC enabled whereas the T4 has a total of 16GiB of VRAM without ECC.  
+
+* Recommend comparing NV36ads_A10_v5 (if needed with hyperthreading turned OFF on the VM which gives 18 physical cores) with the NV16as_T4_v3 (16 physical cores).  Run comparisons at different resolutions and FPS of the game benchmark, multiple streams if that is possible and compare the results. 
+
+* We do not recommend using RDP for testing viz heavy benchmarks like games and they can use PCoIP OR Parsec to remote in.  Some of the benchmarks that can be used for tests are Unigine Superposition, Unigine Heaven, 3DMark and SpecViewPerf (latest release).  
+
