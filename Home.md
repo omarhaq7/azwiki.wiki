@@ -146,10 +146,10 @@ Containers and microservices are foundational to modern application development 
 **Cost Management**
 - [Cost Management](Cost-Management.md)
 
-- **Operational Excellence**
-    - [Azure Resource Graph](Azure-Resource-Graph-Queries.md)
-    - [KQL Queries](KQL.md)
-    - [Disaster Recovery and Backup](Disaster-Recovery-and-Backup.md)
+**Operational Excellence**
+- [Azure Resource Graph](Azure-Resource-Graph-Queries.md)
+- [KQL Queries](KQL.md)
+- [Disaster Recovery and Backup](Disaster-Recovery-and-Backup.md)
 
 </details>
 
@@ -213,6 +213,13 @@ Comprehensive management and robust operations are the backbones of Azure infras
 
 - [Log Analytics](Log-Analytics.md): Aggregate and analyze log data.
 - [Azure Sentinel](Azure-Sentinel.md): Oversee enterprise-level security and log management.
+
+</details>
+
+<details>
+<summary><b>Hybrid & Multi-cloud</b></summary>
+
+- [Azure Arc](Azure Arc.md)
 
 </details>
 
