@@ -5,6 +5,11 @@
 
 ## Workspace Organization
 * https://www.databricks.com/blog/2022/03/10/functional-workspace-organization-on-databricks.html
+* https://learn.microsoft.com/en-us/azure/databricks/getting-started/concepts#accounts-and-workspaces
+* https://learn.microsoft.com/en-us/azure/databricks/admin/account-settings/no-isolation-shared
+* https://learn.microsoft.com/en-us/azure/databricks/admin/account-settings/
+* https://learn.microsoft.com/en-us/azure/databricks/admin/
+* https://community.databricks.com/t5/data-engineering/relationship-between-databricks-account-and-azure-resources/td-p/9068
 
 ## Compute Instances & Sizing
 * https://azure.microsoft.com/en-us/pricing/details/databricks/#instances
