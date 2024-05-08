@@ -24,6 +24,9 @@
 * [How to call a workload in AKS via Private Link, Application Gateway, and Application Gateway Ingress Controller](https://learn.microsoft.com/en-us/samples/azure-samples/aks-agic-private-link/aks-agic-private-link/)
 * [api-management-kubernetes](https://learn.microsoft.com/en-us/azure/api-management/api-management-kubernetes)
 
+## Terraform Examples
+* https://github.com/mohatb/TerraformSamples/tree/main
+
 ## Kubernetes focused Blogs
 * https://atouati.com/posts/
 
