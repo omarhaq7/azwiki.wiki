@@ -15,6 +15,10 @@ https://github.com/peterbax117/azure-sas-token-expiration-alert
 * https://learn.microsoft.com/en-us/azure/azure-monitor/agents/azure-monitor-agent-mma-removal-tool?tabs=single-tenant%2Cdiscovery
 * https://www.youtube.com/watch?v=1_CnIolKAVY
 
+**Services Hub On-demand Assessments**
+> Cases where you might using on-demand assessments through the services hub. 
+* https://learn.microsoft.com/en-us/services-hub/unified/health/migration
+
 **Removal Utility**
 * https://github.com/azsk/AzTS-docs/tree/main/TemplateFiles 
 * https://github.com/azsk/AzTS-docs/tree/main/MMA%20Removal%20Utility#readme
