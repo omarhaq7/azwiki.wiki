@@ -35,8 +35,10 @@ Misc Items
 * https://learn.microsoft.com/en-us/entra/identity/conditional-access/howto-conditional-access-policy-compliant-device
 
 # RBAC
+## Fundamentals
+[Azure Authorization – The Basics](https://journeyofthegeek.com/2024/05/10/azure-authorization-azure-rbac-delegation/)
 ## Roles
-[Azure RBAC documentation](https://learn.microsoft.com/en-us/azure/role-based-access-control/)
+* [Azure RBAC documentation](https://learn.microsoft.com/en-us/azure/role-based-access-control/)
 * https://learn.microsoft.com/en-us/azure/role-based-access-control/rbac-and-directory-admin-roles
 ## Emergency / Break Glass
 * https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access
