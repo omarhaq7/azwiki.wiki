@@ -40,6 +40,9 @@ Misc Items
 ## Roles
 * [Azure RBAC documentation](https://learn.microsoft.com/en-us/azure/role-based-access-control/)
 * https://learn.microsoft.com/en-us/azure/role-based-access-control/rbac-and-directory-admin-roles
+## RBAC Conditions
+* [Delegate Azure role assignment management to others with conditions](https://learn.microsoft.com/en-us/azure/role-based-access-control/delegate-role-assignments-portal?tabs=template)
+* [Azure Authorization – Azure RBAC Delegation](https://journeyofthegeek.com/2024/05/10/azure-authorization-azure-rbac-delegation/)
 ## Emergency / Break Glass
 * https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access
 
