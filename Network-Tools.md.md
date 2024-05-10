@@ -3,6 +3,8 @@
 * [Looking at Azure Network Watcher](https://www.georgeollis.com/network-watcher-become-a-great-troubleshooter/)
 * [Azure network monitoring with synthetic traffic](https://blog.cloudtrooper.net/2024/01/23/azure-network-monitoring-with-synthetic-traffic/)
 
+### VWAN Observability
+* [Monitoring, Metrics, and Alerts with Azure Virtual WAN - YouTube](https://www.youtube.com/watch?v=X1Zisq3Xt6Q)
 
 ## Latency tools
 https://learn.microsoft.com/en-us/azure/networking/azure-network-latency?tabs=Americas%2CWestUS
