@@ -63,7 +63,8 @@ Dive into the documentation and best practices for deploying and managing Azure 
 ## Core Concepts
 - [Understanding the core concept and routing of vWAN](https://techcommunity.microsoft.com/t5/azure-networking-blog/understanding-the-core-concept-and-routing-of-vwan-with-example/ba-p/4081473)
 - https://learn.microsoft.com/en-us/azure/virtual-wan/howto-connect-vnet-hub#add-a-connection
-[VWAN Limits](https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-subscription-service-limits#virtual-wan-limits)
+* [Azure VWAN routes, propagations and labels](https://www.georgeollis.com/exploring-azure-vwan-routes-propagations-and-labels/)
+* [VWAN Limits](https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-subscription-service-limits#virtual-wan-limits)
 
 ## Routing
 - [About virtual hub routing - Azure Virtual WAN](https://learn.microsoft.com/en-us/azure/virtual-wan/virtual-wan-about)
