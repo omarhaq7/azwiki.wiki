@@ -20,6 +20,7 @@ The FinOps Toolkit offers resources for managing financial operations in Azure, 
 Utilize these Power BI templates to visualize and manage Azure costs:
 - [Cost Management Power BI Templates](https://github.com/flanakin/cost-management-powerbi/tree/main)
 - [Azure Cost Management PBIT](https://github.com/rowilson/azure-cost-management-pbit/tree/main)
+* [Connect to a Microsoft Customer Agreement account for PowerBI Cost Management Connector](https://learn.microsoft.com/en-us/power-bi/connect-data/desktop-connect-azure-cost-management#connect-to-a-microsoft-customer-agreement-account)
 
 ## Cost Management APIs
 Directly access Azure cost and usage data through these APIs:
