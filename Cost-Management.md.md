@@ -33,6 +33,9 @@ Directly access Azure cost and usage data through these APIs:
 - [Reservations Summaries: List](https://docs.microsoft.com/en-us/rest/api/consumption/reservations-summaries/list)
 - [Usage Details: List (Amortized and Actual Cost)](https://docs.microsoft.com/en-us/rest/api/consumption/usage-details/list)
 
+## Cost Management RBAC
+* [Understand Microsoft Customer Agreement administrative roles in Azure](https://learn.microsoft.com/en-us/azure/cost-management-billing/manage/understand-mca-roles)
+
 # Cost Optimization
 https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/mastering-azure-cost-optimization-a-comprehensive-guide/ba-p/4084926
 
