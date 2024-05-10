@@ -2,6 +2,7 @@
 * [VNet Flow Logs recipes](https://blog.cloudtrooper.net/2024/05/08/vnet-flow-logs-recipes/)
 * [Looking at Azure Network Watcher](https://www.georgeollis.com/network-watcher-become-a-great-troubleshooter/)
 * [Azure network monitoring with synthetic traffic](https://blog.cloudtrooper.net/2024/01/23/azure-network-monitoring-with-synthetic-traffic/)
+* [Monitoring Azure Networks with Alerts](https://blog.cloudtrooper.net/2023/06/28/monitoring-azure-networks-with-alerts/)
 
 ### VWAN Observability
 * [Monitoring, Metrics, and Alerts with Azure Virtual WAN - YouTube](https://www.youtube.com/watch?v=X1Zisq3Xt6Q)
