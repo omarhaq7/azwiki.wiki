@@ -4,7 +4,10 @@
 * [Scale targets for standard storage accounts](https://learn.microsoft.com/en-us/azure/storage/common/scalability-targets-standard-account#scale-targets-for-standard-storage-accounts)
 
 # Blob Security
+## General
 * https://learn.microsoft.com/en-us/azure/storage/common/infrastructure-encryption-enable?tabs=portal
+## Immutable Blobs
+* [immutable-blobs](https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/immutable-blobs-inside-azure-storage-worm/ba-p/3843611)
 
 # Monitoring & Reporting
 * [blob-inventory-report-analytics](https://learn.microsoft.com/en-us/azure/storage/blobs/storage-blob-inventory-report-analytics)
