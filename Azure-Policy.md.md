@@ -38,7 +38,7 @@ https://github.com/marckean/AzurePolicyWorkshop
 
 ## Policy-as-Code / Terraform
 
-- **Manage Azure Policy with Terraform** - [Brendan Thompson](https://brendanthompson.com.au/articles/manage-azure-policy-with-terraform/)
+* [manage-azure-policy-with-terraform](https://brendanthompson.com/posts/2022/11/manage-azure-policy-with-terraform)
 
 ## Azure Policy for AKS
 * https://www.kristhecodingunicorn.com/post/aks-azure-policy/
