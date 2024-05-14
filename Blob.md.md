@@ -8,3 +8,4 @@
 
 # Monitoring & Reporting
 [blob-inventory-report-analytics](https://learn.microsoft.com/en-us/azure/storage/blobs/storage-blob-inventory-report-analytics)
+[blob-inventory](https://learn.microsoft.com/en-us/azure/storage/blobs/blob-inventory)
