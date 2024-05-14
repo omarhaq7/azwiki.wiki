@@ -5,3 +5,6 @@
 
 # Blob Security
 * https://learn.microsoft.com/en-us/azure/storage/common/infrastructure-encryption-enable?tabs=portal
+
+# Monitoring & Reporting
+[blob-inventory-report-analytics](https://learn.microsoft.com/en-us/azure/storage/blobs/storage-blob-inventory-report-analytics)
