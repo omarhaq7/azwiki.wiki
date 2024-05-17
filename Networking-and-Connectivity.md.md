@@ -16,6 +16,13 @@ These repositories offer a range of content from starting guides to advanced net
 - [Cross-Solution Network Designs - nehalineogi](https://github.com/nehalineogi/azure-cross-solution-network-architectures): Network designs involving Azure PaaS and on-premise connectivity.
 - [Azure Testbed Deployment - poomnupong](https://github.com/poomnupong/azure-cat01): Deploying common Azure testbeds using GitHub Actions.
 
+## Global Black Belt (GBB) Repositories
+Resources and examples provided by Azure's Global Black Belts, which are specialized in high-complexity scenarios.
+
+- [Adam Stuart - adstuart](https://github.com/adstuart)
+- [Daniele Gaiulli - Danieleg82](https://github.com/Danieleg82)
+- [Cynthia Treger - cynthiatreger](https://github.com/cynthiatreger)
+- [Marc de Droog - mddazure](https://github.com/mddazure)
 
 # Networking in Azure
 
@@ -130,15 +137,6 @@ For architectures that require secure site-to-site connectivity, these resources
 These repositories delve into the management of Azure Private Endpoints and DNS Zones, offering strategies for various network topologies.
 * [Private Endpoint DNS Integration Scenarios](https://github.com/dmauser/PrivateLink/tree/master/DNS-Integration-Scenarios#private-endpoint-dns-integration-scenarios)
 - [Private Endpoint Topologies - paolosalvatori](https://github.com/paolosalvatori/private-endpoints-topologies): Managing Azure Private Endpoints in complex network topologies.
-
-## Global Black Belt (GBB) Repositories
-Resources and examples provided by Azure's Global Black Belts, which are specialized in high-complexity scenarios.
-
-- [Adam Stuart - adstuart](https://github.com/adstuart)
-- [Daniele Gaiulli - Danieleg82](https://github.com/Danieleg82)
-- [Cynthia Treger - cynthiatreger](https://github.com/cynthiatreger)
-- [Marc de Droog - mddazure](https://github.com/mddazure)
-
 
 ## Network Automation with Terraform
 Utilize Terraform to automate the provisioning and management of your Azure networking resources.
