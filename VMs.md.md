@@ -1,6 +1,8 @@
 # Overview
 ## SKUs
-https://learn.microsoft.com/en-us/azure/virtual-machines/overview
+* [Sizes for virtual machines in Azure](https://learn.microsoft.com/en-us/azure/virtual-machines/sizes)
+* [Virtual Machine series](https://azure.microsoft.com/en-us/pricing/details/virtual-machines/series/)
+* [Virtual machines selector](https://azure.microsoft.com/en-us/pricing/vm-selector/)
 
 # Disks
 * https://learn.microsoft.com/en-us/azure/virtual-machines/disks-enable-performance?tabs=azure-cli
