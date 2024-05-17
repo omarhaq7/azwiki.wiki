@@ -28,7 +28,7 @@ Discover guidelines for setting up networking for workloads migrated to Azure an
 
 ## ExpressRoute
 Deep dive into Azure ExpressRoute features, pricing, and how to establish private connectivity to Azure services.
-
+* [AzureNetworking-ExRCheatSheet-v1-2.pdf](https://github.com/omarhaq7/azwiki/files/15343513/AzureNetworking-ExRCheatSheet-v1-2.pdf)
 - [FAQ - Azure ExpressRoute](https://learn.microsoft.com/en-us/azure/expressroute/expressroute-faqs)
 - [Configure ExpressRoute Direct: CLI](https://learn.microsoft.com/en-us/azure/expressroute/how-to-expressroute-direct-cli)
 - [ExpressRoute Demystified](https://marckean.com/2018/09/03/azure-expressroute-demystified/) 
