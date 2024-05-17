@@ -24,6 +24,9 @@ Resources and examples provided by Azure's Global Black Belts, which are special
 - [Cynthia Treger - cynthiatreger](https://github.com/cynthiatreger)
 - [Marc de Droog - mddazure](https://github.com/mddazure)
 
+## Quick Reference Articles (most commonly used)
+* [Private Endpoint DNS Integration Scenarios](https://github.com/dmauser/PrivateLink/tree/master/DNS-Integration-Scenarios#private-endpoint-dns-integration-scenarios)
+
 # Networking in Azure
 
 ## Foundational Concepts
@@ -31,6 +34,9 @@ Understand the basics of Azure network topology and best practices to get starte
 
 - [Define an Azure network topology - Cloud Adoption Framework](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/azure-setup-guide/network-topology-and-connectivity)
 - [Ten Azure networking tips that may simplify your life - Microsoft Community Hub](https://techcommunity.microsoft.com/t5/azure-networking-blog/bg-p/AzureNetworkingBlog)
+
+## DNS
+[Azure DNS Private resolver deep dive - Alexis Plantin Blog](https://alexisplantin.fr/dns-private-resolver/)
 
 ## Virtual Networks and Service Tags
 Learn about Azure Virtual Networks and how to use service tags to simplify network security group management.
