@@ -1,5 +1,7 @@
 # Repos
+* https://github.com/jakewalsh90/Terraform-Azure/tree/main
 * https://github.com/kumarvna
+* https://github.com/ned1313/Deep-Dive-Terraform/tree/main
 
 [building-a-secure-azure-reference-architecture-with-terraform](https://www.hashicorp.com/blog/building-a-secure-azure-reference-architecture-with-terraform)
 
