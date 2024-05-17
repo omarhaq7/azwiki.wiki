@@ -5,4 +5,4 @@
 
 # Issues
 **Azure Policy**
-* [https://github.com/hashicorp/terraform-provider-azurerm/issues/21048](Policy Resources Optional Parameters State Mismatch)
+[Policy Resources Optional Parameters State Mismatch](https://github.com/hashicorp/terraform-provider-azurerm/issues/21048)
