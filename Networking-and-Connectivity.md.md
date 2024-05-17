@@ -1,3 +1,22 @@
+# Azure Networking Resources on GitHub
+
+Below is a curated list of repositories related to Azure networking that could prove invaluable for cloud solutions architects.
+
+## General Networking Repositories
+These repositories offer a range of content from starting guides to advanced networking designs and implementations.
+
+- [Daniel Mauser - dmauser](https://github.com/dmauser): A collection of networking labs and examples, great as a starting point.
+- [Marc de Droog - mddazure](https://github.com/mddazure): Various Azure networking resources and tools.
+- [Azure Networking Design and Architectures - nehalineogi](https://github.com/nehalineogi/azure-networking): Designs and code for complex Azure networking scenarios.
+- [Collection of Terraform Codes - kaysalawu](https://github.com/kaysalawu/azure-network-terraform): Terraform codes for Azure network topologies like Virtual WAN, hub-and-spoke models, and more.
+- [Cynthia Treger](https://github.com/cynthiatreger)
+- [Azure Terraform Modules](https://github.com/Azure/terraform-azurerm-azuread): Official Terraform modules for Azure resources.
+- [Network Segmentation IaC Samples - erjosito](https://github.com/erjosito/segmentation-iac): Infrastructure as Code samples for Azure network segmentation.
+- [Azure Network Security Resources - Azure](https://github.com/Azure/Azure-Network-Security): Official resources for improving network security in Azure.
+- [Cross-Solution Network Designs - nehalineogi](https://github.com/nehalineogi/azure-cross-solution-network-architectures): Network designs involving Azure PaaS and on-premise connectivity.
+- [Azure Testbed Deployment - poomnupong](https://github.com/poomnupong/azure-cat01): Deploying common Azure testbeds using GitHub Actions.
+
+
 # Networking in Azure
 
 ## Foundational Concepts
@@ -93,23 +112,6 @@ Participate in workshops and demos to get hands-on experience with enterprise-cl
 
 - [Enterprise-class networking in Azure.md - Microsoft Cloud Workshop](https://github.com/microsoft/MCW-Enterprise-class-networking/blob/main/Hands-on%20lab/HOL%20step-by-step%20-%20Enterprise-class%20networking%20in%20Azure.md)
 
-# Azure Networking Resources on GitHub
-
-Below is a curated list of repositories related to Azure networking that could prove invaluable for cloud solutions architects.
-
-## General Networking Repositories
-These repositories offer a range of content from starting guides to advanced networking designs and implementations.
-
-- [Daniel Mauser - dmauser](https://github.com/dmauser): A collection of networking labs and examples, great as a starting point.
-- [Marc de Droog - mddazure](https://github.com/mddazure): Various Azure networking resources and tools.
-- [Azure Networking Design and Architectures - nehalineogi](https://github.com/nehalineogi/azure-networking): Designs and code for complex Azure networking scenarios.
-- [Collection of Terraform Codes - kaysalawu](https://github.com/kaysalawu/azure-network-terraform): Terraform codes for Azure network topologies like Virtual WAN, hub-and-spoke models, and more.
-- [Cynthia Treger](https://github.com/cynthiatreger)
-- [Azure Terraform Modules](https://github.com/Azure/terraform-azurerm-azuread): Official Terraform modules for Azure resources.
-- [Network Segmentation IaC Samples - erjosito](https://github.com/erjosito/segmentation-iac): Infrastructure as Code samples for Azure network segmentation.
-- [Azure Network Security Resources - Azure](https://github.com/Azure/Azure-Network-Security): Official resources for improving network security in Azure.
-- [Cross-Solution Network Designs - nehalineogi](https://github.com/nehalineogi/azure-cross-solution-network-architectures): Network designs involving Azure PaaS and on-premise connectivity.
-- [Azure Testbed Deployment - poomnupong](https://github.com/poomnupong/azure-cat01): Deploying common Azure testbeds using GitHub Actions.
 
 ## Virtual WAN and ExpressRoute
 Focused on Azure's Virtual WAN service and ExpressRoute connections, these repos provide detailed guidance and examples.
