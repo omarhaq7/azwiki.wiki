@@ -21,3 +21,6 @@ https://learn.microsoft.com/en-us/azure/well-architected/service-guides/azure-fr
 ## Billing
 https://learn.microsoft.com/en-us/azure/frontdoor/billing
 https://learn.microsoft.com/en-us/azure/frontdoor/understanding-pricing
+
+# Application Gateway
+[Azure Application Gateway v2 Basic SKU](https://azure.microsoft.com/en-gb/updates/public-preview-azure-application-gateway-v2-basic-sku/)
