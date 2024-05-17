@@ -1,5 +1,6 @@
 # Repos
 * https://github.com/jakewalsh90/Terraform-Azure/tree/main
+* https://github.com/jakewalsh90/Terraform-Tips/tree/main
 * https://github.com/kumarvna
 * https://github.com/ned1313/Deep-Dive-Terraform/tree/main
 
