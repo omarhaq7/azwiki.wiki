@@ -84,6 +84,10 @@ Azure Firewall is a managed, cloud-based network security service that protects 
 - [Azure Firewall NAT Behaviors](https://learn.microsoft.com/en-us/azure/firewall/firewall-multi-hub-spoke)
 - [Azure Firewall forced tunneling](https://learn.microsoft.com/en-us/azure/firewall/forced-tunneling)
 
+## Policies & Rules
+* [Azure Firewall Policy rule sets](https://learn.microsoft.com/en-us/azure/firewall/policy-rule-sets)
+* [Organizing rule collections and rule collection groups in Azure Firewall Policy](https://techcommunity.microsoft.com/t5/azure-network-security-blog/organizing-rule-collections-and-rule-collection-groups-in-azure/ba-p/4138881)
+
 ## Firewall Manager & Analytics
 https://www.microsoft.com/insidetrack/blog/enhancing-microsofts-security-posture-with-microsoft-azure-firewall-manager/
 
