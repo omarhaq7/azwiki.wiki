@@ -124,9 +124,9 @@ For architectures that require secure site-to-site connectivity, these resources
 
 - [Azure Site-to-Site VPN Overview - Danieleg82](https://github.com/Danieleg82/AzureS2SVPN-Overview): An overview of setting up site-to-site VPNs in Azure.
 
-## Private Endpoints and Service Topologies
+## Private Endpoints 
 These repositories delve into the management of Azure Private Endpoints and DNS Zones, offering strategies for various network topologies.
-
+* [Private Endpoint DNS Integration Scenarios](https://github.com/dmauser/PrivateLink/tree/master/DNS-Integration-Scenarios#private-endpoint-dns-integration-scenarios)
 - [Private Endpoint Topologies - paolosalvatori](https://github.com/paolosalvatori/private-endpoints-topologies): Managing Azure Private Endpoints in complex network topologies.
 
 ## Global Black Belt (GBB) Repositories
