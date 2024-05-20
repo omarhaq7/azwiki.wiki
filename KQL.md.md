@@ -1,9 +1,13 @@
 # Storage
 ## Blob
-`AzureMetrics
-| getschema`
+```kql
+AzureMetrics
+| getschema
+```
 
-`StorageBlobLogs
+
+```kql
+StorageBlobLogs
 | where TimeGenerated > ago(7d)
 | where Uri contains "test" and OperationName == "GetBlob"
 | extend ClientLatencyMs = DurationMs - ServerLatencyMs
@@ -15,7 +19,8 @@
     percentiles_array(ClientLatencyMs, 50, 90, 99),
     count(),
     sum(ResponseBodySize) by bin(TimeGenerated, 1m), TlsVersion, AccessTier, SourceAccessTier, RehydratePriority
-| order by TimeGenerated asc`
+| order by TimeGenerated asc
+```
 
 
 # Networking
