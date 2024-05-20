@@ -1,3 +1,23 @@
+# Storage
+## Blob
+`AzureMetrics
+| getschema`
+
+`StorageBlobLogs
+| where TimeGenerated > ago(7d)
+| where Uri contains "test" and OperationName == "GetBlob"
+| extend ClientLatencyMs = DurationMs - ServerLatencyMs
+| project TimeGenerated, OperationName, DurationMs, ServerLatencyMs, ClientLatencyMs, Uri, ResponseBodySize, TlsVersion, AccessTier, SourceAccessTier, RehydratePriority
+| summarize
+    percentiles_array(ServerLatencyMs, 50, 90, 99),
+    avg(ServerLatencyMs),
+    avg(ClientLatencyMs),
+    percentiles_array(ClientLatencyMs, 50, 90, 99),
+    count(),
+    sum(ResponseBodySize) by bin(TimeGenerated, 1m), TlsVersion, AccessTier, SourceAccessTier, RehydratePriority
+| order by TimeGenerated asc`
+
+
 # Networking
 ## Application Gateway
 `AzureDiagnostics
