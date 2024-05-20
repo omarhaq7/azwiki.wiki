@@ -108,11 +108,14 @@ https://assets-global.website-files.com/63e25fb5e66132e6387676dc/65271ca155775c3
 ## Azure Bastion
 - [Configure Bastion for native client connections - Azure Bastion](https://learn.microsoft.com/en-us/azure/bastion/bastion-connect-vm-rdp)
 
-## Azure Virtual Network Manager
+# Azure Virtual Network Manager
 - [Securing Your Virtual Networks with Azure Virtual Network Manager - Microsoft Community Hub](https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/securing-your-virtual-networks-with-azure-virtual-network/ba-p/2241581)
 - [Quickstart: Create a mesh network topology with Azure Virtual Network Manager using Terraform](https://learn.microsoft.com/en-us/azure/virtual-network-manager/quickstart-create-mesh-with-terraform)
 
-### Security Admin Rules Overview
+## Connectivity & Routing
+[Azure Virtual Network Manager – Routing Configuration](https://aidanfinn.com/?p=23613&amp)
+
+## Security Admin Rules Overview
 
 Security admin rules offer a flexible way to manage network traffic across your Azure environment, providing mechanisms not only to block risky traffic but also to ensure essential services continue running smoothly.
 
