@@ -80,6 +80,7 @@ Welcome to the Azure Cloud Architecture Wiki. This wiki aims to provide insights
   <li><a href="Storage.md">Storage Overview</a></li>
   <li><a href="Blob.md">Azure Blob Storage</a></li>
   <li><a href="Files.md">File Share based Storage</a></li>
+  <li><a href="Disks.md">Disks</a></li>
 </ul>
 
 </details>
