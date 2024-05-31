@@ -84,6 +84,8 @@ Azure Firewall is a managed, cloud-based network security service that protects 
 - [Azure Firewall NAT Behaviors](https://learn.microsoft.com/en-us/azure/firewall/firewall-multi-hub-spoke)
 - [Azure Firewall forced tunneling](https://learn.microsoft.com/en-us/azure/firewall/forced-tunneling)
 * [Azure Firewall FAQ](https://learn.microsoft.com/en-us/azure/firewall/firewall-faq)
+**Region Availability**
+* [Azure Firewall Region Availability](https://azure.microsoft.com/en-us/explore/global-infrastructure/products-by-region/?products=azure-firewall&regions=all)
 
 ## Architectural Solutions
 [Firewall and Application Gateway for virtual networks](https://learn.microsoft.com/en-us/azure/architecture/example-scenario/gateway/firewall-application-gateway)
@@ -93,15 +95,23 @@ Azure Firewall is a managed, cloud-based network security service that protects 
 * [Organizing rule collections and rule collection groups in Azure Firewall Policy](https://techcommunity.microsoft.com/t5/azure-network-security-blog/organizing-rule-collections-and-rule-collection-groups-in-azure/ba-p/4138881)
 
 ## NAT/SNAT
-[Azure Firewall NAT Behaviors](https://techcommunity.microsoft.com/t5/azure-network-security-blog/azure-firewall-nat-behaviors/ba-p/3825834)
+* [Azure Firewall NAT Behaviors](https://techcommunity.microsoft.com/t5/azure-network-security-blog/azure-firewall-nat-behaviors/ba-p/3825834)
+* [Azure Firewall's Auto Learn SNAT Routes: A Guide to Dynamic Routing and SNAT Configuration](https://techcommunity.microsoft.com/t5/azure-network-security-blog/azure-firewall-s-auto-learn-snat-routes-a-guide-to-dynamic/ba-p/4014744)
+* [Scale SNAT ports with Azure NAT Gateway](https://learn.microsoft.com/en-us/azure/firewall/integrate-with-nat-gateway)
+
 
 ## Optimizations & Best Practices
 * [Best practices for Azure Firewall performance](https://learn.microsoft.com/en-us/azure/firewall/firewall-best-practices)
 * [Azure Firewall performance](https://learn.microsoft.com/en-us/azure/firewall/firewall-performance)
 
-## Firewall Manager & Analytics
+## Firewall Manager
 https://www.microsoft.com/insidetrack/blog/enhancing-microsofts-security-posture-with-microsoft-azure-firewall-manager/
 [Azure Firewall central management](https://learn.microsoft.com/en-us/azure/firewall/central-management)
+
+## Monitoring, Scaling & Analytics
+* [Using Azure Firewall Workbooks](https://learn.microsoft.com/en-us/azure/firewall/firewall-workbook)
+* [Azure Firewall Policy Analytics](https://learn.microsoft.com/en-us/azure/firewall/policy-analytics)
+* [New Monitoring and Scaling Updates in Azure Firewall](https://techcommunity.microsoft.com/t5/azure-network-security-blog/announcing-new-monitoring-and-scaling-updates-in-azure-firewall/ba-p/4055166)
 
 ## Tag based policy
 ### Illumio
@@ -115,6 +125,7 @@ https://assets-global.website-files.com/63e25fb5e66132e6387676dc/65271ca155775c3
 [Azure Firewall IDPS signature rule categories](https://learn.microsoft.com/en-us/azure/firewall/idps-signature-categories)
 [Exploring Azure Firewall's Threat Protection](https://techcommunity.microsoft.com/t5/azure-network-security-blog/exploring-azure-firewall-s-threat-protection/ba-p/3869571)
 [Azure Firewall threat intelligence-based filtering](https://learn.microsoft.com/en-us/azure/firewall/threat-intel)
+* [Building a POC for TLS inspection in Azure Firewall](https://techcommunity.microsoft.com/t5/azure-network-security-blog/building-a-poc-for-tls-inspection-in-azure-firewall/ba-p/3676723)
 
 ## Integrations
 [Azure Firewall with Microsoft Sentinel](https://learn.microsoft.com/en-us/azure/firewall/firewall-sentinel-overview)
