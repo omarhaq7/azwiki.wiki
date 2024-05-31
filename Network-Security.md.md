@@ -83,16 +83,25 @@ Azure Firewall is a managed, cloud-based network security service that protects 
 - [Azure Firewall Tips from the Field - Microsoft Community Hub](https://techcommunity.microsoft.com/t5/azure-networking-blog/bg-p/AzureNetworkingBlog)
 - [Azure Firewall NAT Behaviors](https://learn.microsoft.com/en-us/azure/firewall/firewall-multi-hub-spoke)
 - [Azure Firewall forced tunneling](https://learn.microsoft.com/en-us/azure/firewall/forced-tunneling)
+* [Azure Firewall FAQ](https://learn.microsoft.com/en-us/azure/firewall/firewall-faq)
+
+## Architectural Solutions
+[Firewall and Application Gateway for virtual networks](https://learn.microsoft.com/en-us/azure/architecture/example-scenario/gateway/firewall-application-gateway)
 
 ## Policies & Rules
 * [Azure Firewall Policy rule sets](https://learn.microsoft.com/en-us/azure/firewall/policy-rule-sets)
 * [Organizing rule collections and rule collection groups in Azure Firewall Policy](https://techcommunity.microsoft.com/t5/azure-network-security-blog/organizing-rule-collections-and-rule-collection-groups-in-azure/ba-p/4138881)
 
+## NAT/SNAT
+[Azure Firewall NAT Behaviors](https://techcommunity.microsoft.com/t5/azure-network-security-blog/azure-firewall-nat-behaviors/ba-p/3825834)
+
 ## Optimizations & Best Practices
 * [Best practices for Azure Firewall performance](https://learn.microsoft.com/en-us/azure/firewall/firewall-best-practices)
+* [Azure Firewall performance](https://learn.microsoft.com/en-us/azure/firewall/firewall-performance)
 
 ## Firewall Manager & Analytics
 https://www.microsoft.com/insidetrack/blog/enhancing-microsofts-security-posture-with-microsoft-azure-firewall-manager/
+[Azure Firewall central management](https://learn.microsoft.com/en-us/azure/firewall/central-management)
 
 ## Tag based policy
 ### Illumio
@@ -102,6 +111,13 @@ https://www.illumio.com/products/illumio-for-azure-firewall
 https://azuremarketplace.microsoft.com/en-us/marketplace/apps/illumioinc1629822633689.illumio_for_azure_firewall?tab=Overview
 https://assets-global.website-files.com/63e25fb5e66132e6387676dc/65271ca155775c3e9acd15cf_illumio%20for%20microsoft%20azure%20firewall%20pricing%20examples.pdf
 
+## IDPS & Threat Protection
+[Azure Firewall IDPS signature rule categories](https://learn.microsoft.com/en-us/azure/firewall/idps-signature-categories)
+[Exploring Azure Firewall's Threat Protection](https://techcommunity.microsoft.com/t5/azure-network-security-blog/exploring-azure-firewall-s-threat-protection/ba-p/3869571)
+[Azure Firewall threat intelligence-based filtering](https://learn.microsoft.com/en-us/azure/firewall/threat-intel)
+
+## Integrations
+[Azure Firewall with Microsoft Sentinel](https://learn.microsoft.com/en-us/azure/firewall/firewall-sentinel-overview)
 
 ## Network Virtual Appliances (NVAs)
 - [Routing via NVA Scenario: Route traffic through a Network Virtual Appliance (NVA) - Azure Virtual WAN](https://learn.microsoft.com/en-us/azure/virtual-wan/virtual-wan-route-traffic-through-nva)
