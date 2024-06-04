@@ -104,6 +104,8 @@ Azure Firewall is a managed, cloud-based network security service that protects 
 * [Firewall and Application Gateway for virtual networks](https://learn.microsoft.com/en-us/azure/architecture/example-scenario/gateway/firewall-application-gateway)
 * [Deploy Azure Firewall to inspect traffic to a private endpoint](https://techcommunity.microsoft.com/t5/azure-network-security-blog/deploy-azure-firewall-to-inspect-traffic-to-a-private-endpoint/ba-p/3714575)
 * [How to Architect an Azure Firewall with a VPN Gateway](https://petri.com/how-to-architect-an-azure-firewall-with-a-vpn-gateway/)
+**Azure-to-AWS**
+[Using Firewalls in a Landing Zone for Azure-to-AWS Connectivity](https://medium.com/@marouan.belghith/using-firewalls-in-a-landing-zone-for-azure-to-aws-connectivity-dc24aad988bd)
 
 ## Automation
 * [python-azure-mgmt-network](https://pypi.org/project/azure-mgmt-network/)
