@@ -217,7 +217,7 @@ Comprehensive management and robust operations are the backbones of Azure infras
 <details>
 <summary><b>Logging & Analysis</b></summary>
 
-- [Log Analytics](Log-Analytics.md): Aggregate and analyze log data.
+- [Logging](Logging.md): Log Analytics, Diagnostic Settings, Resource Logs
 - [Azure Sentinel](Azure-Sentinel.md): Oversee enterprise-level security and log management.
 
 </details>
