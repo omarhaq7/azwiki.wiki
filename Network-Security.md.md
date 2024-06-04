@@ -97,11 +97,11 @@ Azure Firewall is a managed, cloud-based network security service that protects 
 * [Azure Firewall Region Availability](https://azure.microsoft.com/en-us/explore/global-infrastructure/products-by-region/?products=azure-firewall&regions=all)
 
 **GeoLocation Filtering**
-[GeoLocation Filtering with Azure Firewall](https://techcommunity.microsoft.com/t5/azure-network-security-blog/geolocation-filtering-with-azure-firewall/ba-p/3255078)
+* [GeoLocation Filtering with Azure Firewall](https://techcommunity.microsoft.com/t5/azure-network-security-blog/geolocation-filtering-with-azure-firewall/ba-p/3255078)
 * [geoip2-ipv4](https://raw.githubusercontent.com/datasets/geoip2-ipv4/master/data/geoip2-ipv4.csv)
 
 ## Architectural Solutions
-[Firewall and Application Gateway for virtual networks](https://learn.microsoft.com/en-us/azure/architecture/example-scenario/gateway/firewall-application-gateway)
+* [Firewall and Application Gateway for virtual networks](https://learn.microsoft.com/en-us/azure/architecture/example-scenario/gateway/firewall-application-gateway)
 * [Deploy Azure Firewall to inspect traffic to a private endpoint](https://techcommunity.microsoft.com/t5/azure-network-security-blog/deploy-azure-firewall-to-inspect-traffic-to-a-private-endpoint/ba-p/3714575)
 * [How to Architect an Azure Firewall with a VPN Gateway](https://petri.com/how-to-architect-an-azure-firewall-with-a-vpn-gateway/)
 
@@ -147,9 +147,10 @@ https://azuremarketplace.microsoft.com/en-us/marketplace/apps/illumioinc16298226
 https://assets-global.website-files.com/63e25fb5e66132e6387676dc/65271ca155775c3e9acd15cf_illumio%20for%20microsoft%20azure%20firewall%20pricing%20examples.pdf
 
 ## IDPS & Threat Protection
-[Azure Firewall IDPS signature rule categories](https://learn.microsoft.com/en-us/azure/firewall/idps-signature-categories)
-[Exploring Azure Firewall's Threat Protection](https://techcommunity.microsoft.com/t5/azure-network-security-blog/exploring-azure-firewall-s-threat-protection/ba-p/3869571)
-[Azure Firewall threat intelligence-based filtering](https://learn.microsoft.com/en-us/azure/firewall/threat-intel)
+* [Azure Firewall IDPS signature rule categories](https://learn.microsoft.com/en-us/azure/firewall/idps-signature-categories)
+* [Exploring Azure Firewall's Threat Protection](https://techcommunity.microsoft.com/t5/azure-network-security-blog/exploring-azure-firewall-s-threat-protection/ba-p/3869571)
+* [Intrusion Detection and Prevention System (IDPS) Based on Signatures](https://techcommunity.microsoft.com/t5/azure-network-security-blog/intrusion-detection-and-prevention-system-idps-based-on/ba-p/3921330)
+* [Azure Firewall threat intelligence-based filtering](https://learn.microsoft.com/en-us/azure/firewall/threat-intel)
 * [Building a POC for TLS inspection in Azure Firewall](https://techcommunity.microsoft.com/t5/azure-network-security-blog/building-a-poc-for-tls-inspection-in-azure-firewall/ba-p/3676723)
 
 ## Integrations
