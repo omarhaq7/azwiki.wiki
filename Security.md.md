@@ -11,6 +11,10 @@
 * https://learn.microsoft.com/en-us/security/engineering/solving-tls1-problem
 * http://netsekure.org/2010/03/tls-overhead/ (TLS Overhead explanation)
 
+## Trusted Signing
+* [What is Trusted Signing?](https://learn.microsoft.com/en-us/azure/trusted-signing/overview)
+* [Trusted Signing is in Public Preview](https://techcommunity.microsoft.com/t5/security-compliance-and-identity/trusted-signing-is-in-public-preview/ba-p/4103457)
+
 ## Threat Modeling
 https://threatsmanager.com/
 https://github.com/simonec73/threatsmanager/tree/master/Samples
