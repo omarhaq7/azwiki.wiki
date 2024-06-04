@@ -80,21 +80,41 @@ NSGs help you filter network traffic to and from Azure resources in an Azure Vir
 # Azure Firewall
 Azure Firewall is a managed, cloud-based network security service that protects your Azure Virtual Network resources.
 
+**General Docs**
+* [Azure Firewall documentation](https://learn.microsoft.com/en-us/azure/firewall/)
 - [Azure Firewall Tips from the Field - Microsoft Community Hub](https://techcommunity.microsoft.com/t5/azure-networking-blog/bg-p/AzureNetworkingBlog)
 - [Azure Firewall NAT Behaviors](https://learn.microsoft.com/en-us/azure/firewall/firewall-multi-hub-spoke)
-- [Azure Firewall forced tunneling](https://learn.microsoft.com/en-us/azure/firewall/forced-tunneling)
 * [Azure Firewall FAQ](https://learn.microsoft.com/en-us/azure/firewall/firewall-faq)
+
+**Public IPs**
+[Manage a public IP address by using Azure Firewall](https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/configure-public-ip-firewall)
+
+**Forced Tunneling Mode**
+- [Azure Firewall forced tunneling](https://learn.microsoft.com/en-us/azure/firewall/forced-tunneling)
+* [Configuring Azure Firewall in Forced Tunneling mode](https://techcommunity.microsoft.com/t5/azure-network-security-blog/configuring-azure-firewall-in-forced-tunneling-mode/ba-p/3581955)
+
 **Region Availability**
 * [Azure Firewall Region Availability](https://azure.microsoft.com/en-us/explore/global-infrastructure/products-by-region/?products=azure-firewall&regions=all)
 
+**GeoLocation Filtering**
+[GeoLocation Filtering with Azure Firewall](https://techcommunity.microsoft.com/t5/azure-network-security-blog/geolocation-filtering-with-azure-firewall/ba-p/3255078)
+* [geoip2-ipv4](https://raw.githubusercontent.com/datasets/geoip2-ipv4/master/data/geoip2-ipv4.csv)
+
 ## Architectural Solutions
 [Firewall and Application Gateway for virtual networks](https://learn.microsoft.com/en-us/azure/architecture/example-scenario/gateway/firewall-application-gateway)
+* [Deploy Azure Firewall to inspect traffic to a private endpoint](https://techcommunity.microsoft.com/t5/azure-network-security-blog/deploy-azure-firewall-to-inspect-traffic-to-a-private-endpoint/ba-p/3714575)
+* [How to Architect an Azure Firewall with a VPN Gateway](https://petri.com/how-to-architect-an-azure-firewall-with-a-vpn-gateway/)
+
+## Automation
+* [python-azure-mgmt-network](https://pypi.org/project/azure-mgmt-network/)
+* [REST API for Azure Firewall](https://learn.microsoft.com/en-us/rest/api/firewall/operation-groups?view=rest-firewall-2023-09-01)
 
 ## Policies & Rules
 * [Azure Firewall Policy rule sets](https://learn.microsoft.com/en-us/azure/firewall/policy-rule-sets)
 * [Organizing rule collections and rule collection groups in Azure Firewall Policy](https://techcommunity.microsoft.com/t5/azure-network-security-blog/organizing-rule-collections-and-rule-collection-groups-in-azure/ba-p/4138881)
 
 ## NAT/SNAT
+* [Azure Firewall SNAT private IP address ranges](https://learn.microsoft.com/en-us/azure/firewall/snat-private-range)
 * [Azure Firewall NAT Behaviors](https://techcommunity.microsoft.com/t5/azure-network-security-blog/azure-firewall-nat-behaviors/ba-p/3825834)
 * [Azure Firewall's Auto Learn SNAT Routes: A Guide to Dynamic Routing and SNAT Configuration](https://techcommunity.microsoft.com/t5/azure-network-security-blog/azure-firewall-s-auto-learn-snat-routes-a-guide-to-dynamic/ba-p/4014744)
 * [Scale SNAT ports with Azure NAT Gateway](https://learn.microsoft.com/en-us/azure/firewall/integrate-with-nat-gateway)
@@ -110,8 +130,13 @@ https://www.microsoft.com/insidetrack/blog/enhancing-microsofts-security-posture
 
 ## Monitoring, Scaling & Analytics
 * [Using Azure Firewall Workbooks](https://learn.microsoft.com/en-us/azure/firewall/firewall-workbook)
-* [Azure Firewall Policy Analytics](https://learn.microsoft.com/en-us/azure/firewall/policy-analytics)
 * [New Monitoring and Scaling Updates in Azure Firewall](https://techcommunity.microsoft.com/t5/azure-network-security-blog/announcing-new-monitoring-and-scaling-updates-in-azure-firewall/ba-p/4055166)
+* [Azure Structured Firewall Logs](https://learn.microsoft.com/en-us/azure/firewall/firewall-structured-logs)
+* [Azure Firewall metrics and alerts Article 12/07/2023 1 contributor](https://learn.microsoft.com/en-us/azure/firewall/metrics)
+
+**Policy Analytics**
+* [Azure Firewall Policy Analytics](https://learn.microsoft.com/en-us/azure/firewall/policy-analytics)
+* [Exploring Azure Firewall Policy Analytics](https://techcommunity.microsoft.com/t5/azure-network-security-blog/exploring-azure-firewall-policy-analytics/ba-p/3615924)
 
 ## Tag based policy
 ### Illumio
