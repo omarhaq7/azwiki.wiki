@@ -45,3 +45,4 @@ https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/masterin
 * [Self-service trade-in for Azure savings plans](https://learn.microsoft.com/en-us/azure/cost-management-billing/savings-plan/reservation-trade-in)
 * [Change optimize setting for Reserved VM Instances](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/manage-reserved-vm-instance#change-optimize-setting-for-reserved-vm-instances)
 * [Services that get VM reservation discounts](https://learn.microsoft.com/en-us/azure/virtual-machines/prepay-reserved-vm-instances#services-that-get-vm-reservation-discounts)
+[change-the-reservation-scope](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/manage-reserved-vm-instance#change-the-reservation-scope)
