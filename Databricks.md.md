@@ -16,7 +16,7 @@
 * https://learn.microsoft.com/en-us/azure/databricks/cheat-sheet/compute
 * https://learn.microsoft.com/en-us/azure/databricks/compute/cluster-config-best-practices#--compute-sizing-examples
 
-Data Connectivity
+## Data Connectivity
 [Connect to Amazon S3](https://learn.microsoft.com/en-us/azure/databricks/connect/storage/amazon-s3)
 
 # Networking
@@ -54,3 +54,6 @@ https://techcommunity.microsoft.com/t5/fasttrack-for-azure/integrating-terraform
 
 ## Usage & Analytics
 https://docs.databricks.com/en/_extras/notebooks/source/usage-delivery-analysis-dashboard.html
+
+# Reference Architectures
+* [Machine Learning at Scale with Databricks and Kubernetes](https://techcommunity.microsoft.com/t5/ai-machine-learning-blog/machine-learning-at-scale-with-databricks-and-kubernetes/ba-p/3056539)
