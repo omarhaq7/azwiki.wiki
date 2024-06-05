@@ -3,6 +3,8 @@
 
 ## Logging & Monitoring
 [Live Metrics: Monitor and diagnose with 1-second latency](https://learn.microsoft.com/en-us/azure/azure-monitor/app/live-stream?tabs=dotnet6)
+* [Hubble — Observability with Cilium CNI— Kubernetes](https://pankajtechblogs.dev/hubble-observability-with-cilium-kubernetes-6723a3056dfc)
+* [Hubble Introduction](https://docs.cilium.io/en/latest/gettingstarted/hubble_intro/)
 
 ## Maintenance
 ### Maintenance window and node termination grace period - Configurable up to 1440 minutes (24 hours)
