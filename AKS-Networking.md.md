@@ -2,6 +2,9 @@
 * https://techcommunity.microsoft.com/t5/fasttrack-for-azure/aks-review-1-1-networking-ingress-egress/bc-p/3712263
 * https://techcommunity.microsoft.com/t5/fasttrack-for-azure/aks-review-1-2-networking-aks-networking-amp-private/ba-p/3712278
 * https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/private-aks-and-acr-using-private-endpoint-part-2-2/ba-p/3122281
+**Advanced Networking**
+* [Advanced Container Networking Services](https://learn.microsoft.com/en-us/azure/aks/advanced-container-networking-services-overview)
+
 ### Best Practices
 * https://learn.microsoft.com/en-us/azure/aks/operator-best-practices-network
 
