@@ -35,6 +35,12 @@ Understand the basics of Azure network topology and best practices to get starte
 - [Define an Azure network topology - Cloud Adoption Framework](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/azure-setup-guide/network-topology-and-connectivity)
 - [Ten Azure networking tips that may simplify your life - Microsoft Community Hub](https://techcommunity.microsoft.com/t5/azure-networking-blog/bg-p/AzureNetworkingBlog)
 
+## IP Management
+Handle IP management tasks like secondary CIDR additions and overlapping IP scenarios.
+
+- [Tip 224 - How to add a new CIDR to an existing Virtual Network](https://azure.microsoft.com/en-us/blog/azure-tips-and-tricks224/)
+* [Create, change, or delete a virtual network](https://learn.microsoft.com/en-us/azure/virtual-network/manage-virtual-network#add-or-remove-an-address-range)
+
 ## DNS
 [Azure DNS Private resolver deep dive - Alexis Plantin Blog](https://alexisplantin.fr/dns-private-resolver/)
 
@@ -114,12 +120,6 @@ Dive into the documentation and best practices for deploying and managing Azure 
 
 ## Resiliency
 - [Resilency in VWAN](https://learn.microsoft.com/en-us/azure/virtual-wan/virtual-wan-faq#how-are-availability-zones-and-resiliency-handled-in-virtual-wan) 
-
-## IP Management
-Handle IP management tasks like secondary CIDR additions and overlapping IP scenarios.
-
-- [Tip 224 - How to add a new CIDR to an existing Virtual Network](https://azure.microsoft.com/en-us/blog/azure-tips-and-tricks224/)
-[Create, change, or delete a virtual network](https://learn.microsoft.com/en-us/azure/virtual-network/manage-virtual-network#add-or-remove-an-address-range)
 
 ## Workshops / Demos
 Participate in workshops and demos to get hands-on experience with enterprise-class networking in Azure.
