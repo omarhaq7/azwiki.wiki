@@ -38,6 +38,7 @@ Understand the basics of Azure network topology and best practices to get starte
 ## IP Management
 * [How to add a new CIDR to an existing Virtual Network](https://microsoft.github.io/AzureTipsAndTricks/blog/blog/tip224.html)
 * [Create, change, or delete a virtual network](https://learn.microsoft.com/en-us/azure/virtual-network/manage-virtual-network#add-or-remove-an-address-range)
+* [Configuring Azure virtual network subnets with CIDR notation](https://techcommunity.microsoft.com/t5/itops-talk-blog/configuring-azure-virtual-network-subnets-with-cidr-notation/ba-p/2047809)
 
 ## DNS
 [Azure DNS Private resolver deep dive - Alexis Plantin Blog](https://alexisplantin.fr/dns-private-resolver/)
