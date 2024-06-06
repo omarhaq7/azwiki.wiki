@@ -37,8 +37,7 @@ Understand the basics of Azure network topology and best practices to get starte
 
 ## IP Management
 Handle IP management tasks like secondary CIDR additions and overlapping IP scenarios.
-
-- [Tip 224 - How to add a new CIDR to an existing Virtual Network](https://azure.microsoft.com/en-us/blog/azure-tips-and-tricks224/)
+[How to add a new CIDR to an existing Virtual Network](https://microsoft.github.io/AzureTipsAndTricks/blog/blog/tip224.html)
 * [Create, change, or delete a virtual network](https://learn.microsoft.com/en-us/azure/virtual-network/manage-virtual-network#add-or-remove-an-address-range)
 
 ## DNS
