@@ -36,8 +36,7 @@ Understand the basics of Azure network topology and best practices to get starte
 - [Ten Azure networking tips that may simplify your life - Microsoft Community Hub](https://techcommunity.microsoft.com/t5/azure-networking-blog/bg-p/AzureNetworkingBlog)
 
 ## IP Management
-Handle IP management tasks like secondary CIDR additions and overlapping IP scenarios.
-[How to add a new CIDR to an existing Virtual Network](https://microsoft.github.io/AzureTipsAndTricks/blog/blog/tip224.html)
+* [How to add a new CIDR to an existing Virtual Network](https://microsoft.github.io/AzureTipsAndTricks/blog/blog/tip224.html)
 * [Create, change, or delete a virtual network](https://learn.microsoft.com/en-us/azure/virtual-network/manage-virtual-network#add-or-remove-an-address-range)
 
 ## DNS
