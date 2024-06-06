@@ -114,8 +114,9 @@ Dive into the documentation and best practices for deploying and managing Azure 
 [Comparison: Hub vs Secure Virtual Hub](https://learn.microsoft.com/en-us/azure/firewall-manager/vhubs-and-vnets)
 [Best practices to secure your Azure Virtual WAN](https://techcommunity.microsoft.com/t5/marketplace-blog/best-practices-to-secure-your-azure-virtual-wan/ba-p/3695803)
 
-## Scenarios
+## Scenarios & Reference Architectures
 - [Route traffic through an NVA](https://learn.microsoft.com/en-us/azure/virtual-wan/scenario-route-through-nva)
+[Massive-scale VWAN architecture design](https://learn.microsoft.com/en-us/azure/architecture/networking/architecture/massive-scale-azure-architecture)
 
 ## Resiliency
 - [Resilency in VWAN](https://learn.microsoft.com/en-us/azure/virtual-wan/virtual-wan-faq#how-are-availability-zones-and-resiliency-handled-in-virtual-wan) 
