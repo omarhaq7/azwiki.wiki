@@ -1,7 +1,9 @@
 ## Use cases
-** Azure Monitor**
+**Azure Monitor**
 * [Query data in Azure Monitor using Azure Data Explorer](https://learn.microsoft.com/en-us/azure/data-explorer/query-monitor-data)
 * [Retrieving more than 30,000 records from Log Analytics Workspace using Azure Data Explorer](https://techcommunity.microsoft.com/t5/azure-observability-blog/retrieving-more-than-30-000-records-from-log-analytics-workspace/ba-p/4134946)
+[Tutorial: Ingest and query monitoring data in Azure Data Explorer](https://learn.microsoft.com/en-us/azure/data-explorer/ingest-data-no-code?tabs=diagnostic-metrics)
+[Observability using ADX](https://techcommunity.microsoft.com/t5/azure-data-explorer-blog/observability-using-adx/ba-p/3710805)
 
 
 ## Queries
