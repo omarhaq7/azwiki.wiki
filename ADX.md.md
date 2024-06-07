@@ -1,0 +1,12 @@
+## Use cases
+** Azure Monitor**
+* [Query data in Azure Monitor using Azure Data Explorer](https://learn.microsoft.com/en-us/azure/data-explorer/query-monitor-data)
+* [Retrieving more than 30,000 records from Log Analytics Workspace using Azure Data Explorer](https://techcommunity.microsoft.com/t5/azure-observability-blog/retrieving-more-than-30-000-records-from-log-analytics-workspace/ba-p/4134946)
+
+
+## Queries
+* [Best practices for Kusto Query Language queries](https://learn.microsoft.com/en-us/azure/data-explorer/kusto/query/best-practices)
+* [Query sample data](https://learn.microsoft.com/en-us/azure/data-explorer/web-query-data)
+
+## Misc
+* [Azure Data Explorer Sink for Serilog](https://www.saguiitay.com/projects/projects-serilog-sinks-azuredataexplorer/)
