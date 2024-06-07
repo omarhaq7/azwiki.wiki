@@ -1,7 +1,8 @@
 # 
 # GitHub
 ## Authentication
-[Azure access from GitHub and GitLab pipelines - without secrets](https://techcommunity.microsoft.com/t5/fasttrack-for-azure/azure-access-from-github-and-gitlab-pipelines-without-secrets/ba-p/3858885)
+* [Azure access from GitHub and GitLab pipelines - without secrets](https://techcommunity.microsoft.com/t5/fasttrack-for-azure/azure-access-from-github-and-gitlab-pipelines-without-secrets/ba-p/3858885)
+* [Passwordless deployments to the cloud](https://github.blog/2023-01-11-passwordless-deployments-to-the-cloud/)
 
 # SDKs & REST APIs
 ## REST API Specifications
