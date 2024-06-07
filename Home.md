@@ -251,6 +251,7 @@ Comprehensive management and robust operations are the backbones of Azure infras
 - [AI](AI.md)
 - [Databricks](Databricks.md)
 - [SQL](SQL.md)
+- [ADX](ADX.md)
 
 </details>
 
