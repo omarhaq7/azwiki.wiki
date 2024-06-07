@@ -1,3 +1,9 @@
+# 
+# GitHub
+## Authentication
+[Azure access from GitHub and GitLab pipelines - without secrets](https://techcommunity.microsoft.com/t5/fasttrack-for-azure/azure-access-from-github-and-gitlab-pipelines-without-secrets/ba-p/3858885)
+
+# SDKs & REST APIs
 ## REST API Specifications
 * https://github.com/Azure/azure-rest-api-specs/tree/2405b7ed0c5c9170995121e0b436504657688b7c/specification
 * [AKS Example for Maintenance](https://nam06.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgithub.com%2FAzure%2Fazure-rest-api-specs%2Fblob%2F2405b7ed0c5c9170995121e0b436504657688b7c%2Fspecification%2Fcontainerservice%2Fresource-manager%2FMicrosoft.ContainerService%2Faks%2Fpreview%2F2023-08-02-preview%2FmanagedClusters.json%23L4003&data=05%7C02%7Comarhaq%40microsoft.com%7Cd8e4a9f13f0c4678d7e408dc60023ce5%7C72f988bf86f141af91ab2d7cd011db47%7C1%7C0%7C638490809935810536%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&sdata=Phobq%2Bh1a8wRjbshdFdWlZAXtAw4KsXyD3%2FVZLjivKM%3D&reserved=0)
