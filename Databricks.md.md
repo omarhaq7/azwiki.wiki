@@ -47,7 +47,8 @@ https://learn.microsoft.com/en-us/azure/databricks/admin/users-groups/users
 
 ## Automation
 ### Terraform
-https://techcommunity.microsoft.com/t5/fasttrack-for-azure/integrating-terraform-and-azure-devops-to-manage-azure/ba-p/3295414
+* https://techcommunity.microsoft.com/t5/fasttrack-for-azure/integrating-terraform-and-azure-devops-to-manage-azure/ba-p/3295414
+* https://medium.com/@sanghaviguptaa/setting-up-azure-databricks-workspace-with-vnet-injection-using-terraform-53fd15f4efd7
 
 ## Labs
 - https://github.com/mddazure/databricks-lab
