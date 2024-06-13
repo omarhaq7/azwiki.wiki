@@ -19,5 +19,5 @@ General Notes
 * https://learn.microsoft.com/en-us/azure/virtual-desktop/language-packs
 
 ## VM Maintenance
-[User-initiated maintenance](https://learn.microsoft.com/en-us/azure/virtual-machines/windows/scheduled-events#user-initiated-maintenance)
+* [User-initiated maintenance](https://learn.microsoft.com/en-us/azure/virtual-machines/windows/scheduled-events#user-initiated-maintenance)
 * https://techcommunity.microsoft.com/t5/azure-architecture-blog/demystifying-azure-vm-maintenance-a-practical-guide-to/ba-p/4077523?WT.mc_id=DT-MVP-5001664
