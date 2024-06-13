@@ -23,6 +23,9 @@ Effective network segmentation is critical for minimizing the potential impact o
 Controlling inbound traffic is a fundamental aspect of network security, ensuring that only legitimate traffic can access your resources.
 ...Section in work
 
+## VNET Integration
+* https://learn.microsoft.com/en-us/samples/azure-samples/virtual-network-integration-recipes/virtual-network-integration-recipes/
+
 ## DDoS
 
 ### DDoS Resources
