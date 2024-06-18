@@ -3,6 +3,9 @@
 * https://techcommunity.microsoft.com/t5/fasttrack-for-azure/working-with-unity-catalog-in-azure-databricks/ba-p/3693781
 * https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/best-practices
 
+## Spark Fundementals
+[Understanding Apache Spark: The Simple Guide to SparkContext vs SparkSession](https://medium.com/@remisharoon/understanding-apache-spark-the-simple-guide-to-sparkcontext-vs-sparksession-d5c79439bd49)
+
 ## Workspace Organization
 * https://www.databricks.com/blog/2022/03/10/functional-workspace-organization-on-databricks.html
 * https://learn.microsoft.com/en-us/azure/databricks/getting-started/concepts#accounts-and-workspaces
