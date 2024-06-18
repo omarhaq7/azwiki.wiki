@@ -41,6 +41,7 @@ https://learn.microsoft.com/en-us/azure/databricks/resources/supported-regions#-
 ## Security & Platform Administration
 * https://learn.microsoft.com/en-us/azure/databricks/cheat-sheet/administration
 * https://cms.databricks.com/sites/default/files/2023-03/Azure-Databricks-Security-Best-Practices-and-Threat-Model.pdf
+* https://community.snowflake.com/s/article/How-to-turn-off-OCSP-checking-in-Snowflake-client-drivers
 
 ### User Management
 https://learn.microsoft.com/en-us/azure/databricks/admin/users-groups/users
