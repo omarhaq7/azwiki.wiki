@@ -6,10 +6,13 @@
 
 * [building-a-secure-azure-reference-architecture-with-terraform](https://www.hashicorp.com/blog/building-a-secure-azure-reference-architecture-with-terraform)
 
-**Terraform Overview / Fundamentals"
+**Terraform Overview / Fundamentals**
 * [azure-terraform-workshop-azure-terraform-workshop](https://github.com/abhisheksr01/azure-terraform-workshop/tree/main)
 * [KocSistem-aks-workshop-Dated](https://github.com/KocSistem/aks-workshop)
 * [CardinalNow-TerraformWorkshop-Dated](https://github.com/CardinalNow/TerraformWorkshop/tree/master)
+
+**Terraform Best Practices**
+* [antonbabenko-terraform-best-practices (older)](https://github.com/antonbabenko/terraform-best-practices/tree/master)
 
 **Slide Decks**
 * [Terraform Field Workshops Slides](https://hashicorp.github.io/field-workshops-terraform/#1)
