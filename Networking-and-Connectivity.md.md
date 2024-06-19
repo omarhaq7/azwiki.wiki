@@ -50,6 +50,7 @@ Learn about Azure Virtual Networks and how to use service tags to simplify netwo
 - **Internet**:
   - The IP address space that's outside the virtual network and reachable by the public internet.
   - The address range includes the Azure-owned public IP address space.
+* [Azure IP Ranges and Service Tags – Public Cloud](https://www.microsoft.com/en-us/download/details.aspx?id=56519)
 
 ## Best Practices Guides
 Discover guidelines for setting up networking for workloads migrated to Azure and securing your Azure Virtual WAN.
