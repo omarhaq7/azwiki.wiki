@@ -4,6 +4,8 @@
 ## Compute
 [Resolve errors for SKU not available](https://learn.microsoft.com/en-us/azure/azure-resource-manager/troubleshooting/error-sku-not-available?tabs=azure-cli#availability-zones)
 
+> Note: Also check the physical to logical availability zone mapping: [Physical and logical availability zones](https://learn.microsoft.com/en-us/azure/reliability/availability-zones-overview?tabs=azure-cli#physical-and-logical-availability-zones)
+
 ## Azure Storage
 
 ## Blob
