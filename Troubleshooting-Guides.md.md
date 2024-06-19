@@ -1,6 +1,9 @@
 # Troubleshooting Docs
 [Microsoft Azure troubleshooting documentation](https://learn.microsoft.com/en-us/troubleshoot/azure/?toc=%2Fazure%2Fstorage%2Fblobs%2Ftoc.json&bc=%2Fazure%2Fstorage%2Fblobs%2Fbreadcrumb%2Ftoc.json)
 
+## Compute
+[Resolve errors for SKU not available](https://learn.microsoft.com/en-us/azure/azure-resource-manager/troubleshooting/error-sku-not-available?tabs=azure-cli#availability-zones)
+
 ## Azure Storage
 
 ## Blob
