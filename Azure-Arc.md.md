@@ -1,3 +1,7 @@
+Multicloud Connector
+* [What is Multicloud connector enabled by Azure Arc](https://learn.microsoft.com/en-us/azure/azure-arc/multicloud-connector/overview#pricing)
+
+
 ## Extensions
 [VM Extensions](https://learn.microsoft.com/en-us/azure/azure-arc/servers/manage-vm-extensions)
 
