@@ -128,15 +128,18 @@ Containers and microservices are foundational to modern application development 
 <details>
 <summary><b>Security & Compliance</b></summary>
 
-- **Security Foundations**
-    - [Security](Security.md)
-- **Governance and Compliance**
-    - [Governance and Compliance](Governance-and-Compliance.md)
-- **IAM & Entra ID**
-    - [IAM](IAM.md)
-- **Entra**
-    - [Entra](Entra.md)
+**Security Foundations**
+* [Security](Security.md)
+* [Keyvault](keyvault.md)
 
+**Governance and Compliance**
+* [Governance and Compliance](Governance-and-Compliance.md)
+
+**IAM & Entra ID**
+* [IAM](IAM.md)
+
+**Entra**
+* [Entra](Entra.md)
 
 </details>
 
