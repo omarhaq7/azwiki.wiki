@@ -1,1 +1,1 @@
-https://github.com/shibayan/keyvault-acmebot
+https://github.com/shibayan/keyvault-acmebot (cert generator & manager)
