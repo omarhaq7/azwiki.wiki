@@ -22,3 +22,11 @@
 
 ## Postman
 - [Postman Configuration Example on Azure](https://github.com/microsoft/MTC_AzurePolicySamples/tree/master/Lab1#lab-1--configure-services-and-use-postman)
+
+# Azure DevOps
+## Variable Groups
+https://learn.microsoft.com/en-us/azure/devops/pipelines/library/variable-groups?view=azure-devops&tabs=yaml#link-secrets-from-an-azure-key-vault
+
+## Tasks
+https://github.com/microsoft/azure-pipelines-terraform/tree/main/Tasks/TerraformTask/TerraformTaskV4
+https://github.com/microsoft/azure-pipelines-terraform/tree/main/Tasks/TerraformInstaller/TerraformInstallerV1
