@@ -45,3 +45,7 @@ This page serves as a quick reference for the most frequently used Azure CLI com
 
 ## Additional Resources
 For a comprehensive guide and additional commands, refer to the [Azure CLI documentation](https://docs.microsoft.com/cli/azure/).
+
+# Random CLI stuff
+to verify environment paths are correct: $env:PATH -split ';'
+
