@@ -18,6 +18,8 @@
 * [Terraform Field Workshops Slides](https://hashicorp.github.io/field-workshops-terraform/#1)
 * https://hashicorp.github.io/field-workshops-terraform/slides/azure/terraform-community/#1
 
+**Terraform vs Bicep**
+* https://www.codemotion.com/magazine/devops/cloud/terraform-vs-bicep-the-differences-between-the-two-azure-tools-that-build-good-infrastructure-code-of-a-program/
 
 # Issues
 **Azure Policy**
