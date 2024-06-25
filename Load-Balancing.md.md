@@ -1,7 +1,9 @@
 # Azure Front Door
 
 ## General Info
-https://learn.microsoft.com/en-us/azure/frontdoor/scenarios
+* https://learn.microsoft.com/en-us/azure/frontdoor/scenarios
+* https://techcommunity.microsoft.com/t5/apps-on-azure-blog/a-b-testing-session-affinity-amp-regional-rules-for-multi-region/ba-p/4088901
+
 
 ## Rulesets & Routing
 https://learn.microsoft.com/en-us/azure/frontdoor/front-door-routing-architecture?pivots=front-door-standard-premium
