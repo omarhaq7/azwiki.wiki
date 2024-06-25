@@ -4,6 +4,7 @@
 * https://github.com/kumarvna
 * https://github.com/ned1313/Deep-Dive-Terraform/tree/main
 * https://github.com/terraform-azurerm-examples
+* [quickstart repo](https://github.com/Azure/terraform/tree/master/quickstart)
 
 * [building-a-secure-azure-reference-architecture-with-terraform](https://www.hashicorp.com/blog/building-a-secure-azure-reference-architecture-with-terraform)
 
