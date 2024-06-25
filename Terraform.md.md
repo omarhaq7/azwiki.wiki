@@ -13,6 +13,10 @@
 * [KocSistem-aks-workshop-Dated](https://github.com/KocSistem/aks-workshop)
 * [CardinalNow-TerraformWorkshop-Dated](https://github.com/CardinalNow/TerraformWorkshop/tree/master)
 
+## Scenarios & Patterns
+**AFD**
+* https://github.com/a-pavithraa/TerraformAzureFrontDoorVMSS/tree/main
+
 **Azure DevOps Terraform**
 * https://github.com/terraform-azurerm-examples/terraform-azuredevops-buildagent
 
