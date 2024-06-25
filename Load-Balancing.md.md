@@ -7,12 +7,12 @@
 
 
 ## Rulesets & Routing
-https://learn.microsoft.com/en-us/azure/frontdoor/front-door-routing-architecture?pivots=front-door-standard-premium
-https://learn.microsoft.com/en-us/azure/frontdoor/standard-premium/how-to-configure-rule-set
+* https://learn.microsoft.com/en-us/azure/frontdoor/front-door-routing-architecture?pivots=front-door-standard-premium
+* https://learn.microsoft.com/en-us/azure/frontdoor/standard-premium/how-to-configure-rule-set
 
 ## Metrics & Analytics
-https://learn.microsoft.com/en-us/azure/frontdoor/standard-premium/how-to-reports?tabs=traffic-by-domain#how-to-access-reports
-https://learn.microsoft.com/en-us/azure/frontdoor/standard-premium/how-to-reports?tabs=traffic-by-domain
+* https://learn.microsoft.com/en-us/azure/frontdoor/standard-premium/how-to-reports?tabs=traffic-by-domain#how-to-access-reports
+* https://learn.microsoft.com/en-us/azure/frontdoor/standard-premium/how-to-reports?tabs=traffic-by-domain
 
 ## AFD Security & WAF
 * https://learn.microsoft.com/en-us/azure/web-application-firewall/afds/waf-front-door-geo-filtering
