@@ -34,6 +34,9 @@ Misc Items
 ## Common Policies
 * https://learn.microsoft.com/en-us/entra/identity/conditional-access/howto-conditional-access-policy-compliant-device
 
+**Conditional access for workload identities**
+* https://learn.microsoft.com/en-us/entra/identity/conditional-access/workload-identity
+
 # RBAC
 ## Fundamentals
 [Azure Authorization – The Basics](https://journeyofthegeek.com/2024/05/10/azure-authorization-azure-rbac-delegation/)
