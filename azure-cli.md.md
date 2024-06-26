@@ -2,6 +2,9 @@
 
 This page serves as a quick reference for the most frequently used Azure CLI commands, essential for Azure administration tasks including resource management, network configuration, and Azure Policy administration.
 
+## Resources 
+* [Azure CLI Basics](https://techcommunity.microsoft.com/t5/microsoft-reactor/azure-cli-basics/m-p/3682226)
+
 ## Prerequisites
 - Azure CLI installed ([Installation guide](https://docs.microsoft.com/cli/azure/install-azure-cli))
 - Logged in to your Azure account (`az login`)
