@@ -30,3 +30,7 @@ https://learn.microsoft.com/en-us/azure/devops/pipelines/library/variable-groups
 ## Tasks
 https://github.com/microsoft/azure-pipelines-terraform/tree/main/Tasks/TerraformTask/TerraformTaskV4
 https://github.com/microsoft/azure-pipelines-terraform/tree/main/Tasks/TerraformInstaller/TerraformInstallerV1
+
+# DevBox & Dev Environments
+* https://devportal.microsoft.com/
+* [Accelerate developer onboarding with the configuration-as-code customization in Microsoft Dev Box](https://techcommunity.microsoft.com/t5/microsoft-developer-community/accelerate-developer-onboarding-with-the-configuration-as-code/ba-p/4062416)
