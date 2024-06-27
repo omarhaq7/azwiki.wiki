@@ -37,5 +37,6 @@ https://github.com/microsoft/azure-pipelines-terraform/tree/main/Tasks/Terraform
 * [Accelerate developer onboarding with the configuration-as-code customization in Microsoft Dev Box](https://techcommunity.microsoft.com/t5/microsoft-developer-community/accelerate-developer-onboarding-with-the-configuration-as-code/ba-p/4062416)
 
 **GitHub Repos**
+* [Dev Center Examples by Microsoft](https://github.com/microsoft/devcenter-examples/tree/main)
 * [Deploy a Dev Box service with customized image](https://github.com/luxu-ms/Devbox-ADE-Infra/tree/customized-image?tab=readme-ov-file)
 * https://github.com/ahelland/azure-dev-center
