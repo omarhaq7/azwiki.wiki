@@ -37,3 +37,6 @@
 # Issues
 **Azure Policy**
 * [Policy Resources Optional Parameters State Mismatch](https://github.com/hashicorp/terraform-provider-azurerm/issues/21048)
+
+# Azure Verified Modules
+* https://azure.github.io/Azure-Verified-Modules/
