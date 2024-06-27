@@ -31,6 +31,11 @@ https://learn.microsoft.com/en-us/azure/devops/pipelines/library/variable-groups
 https://github.com/microsoft/azure-pipelines-terraform/tree/main/Tasks/TerraformTask/TerraformTaskV4
 https://github.com/microsoft/azure-pipelines-terraform/tree/main/Tasks/TerraformInstaller/TerraformInstallerV1
 
+# Azure Developer CLI
+* [AZD Template Library](https://azure.github.io/awesome-azd/)
+* https://learn.microsoft.com/en-us/azure/developer/azure-developer-cli/
+* https://learn.microsoft.com/en-us/azure/developer/azure-developer-cli/make-azd-compatible
+
 # DevBox & Dev Environments
 * https://devportal.microsoft.com/
 [Why choose Microsoft Dev Box?](https://techcommunity.microsoft.com/t5/fasttrack-for-azure/why-choose-microsoft-dev-box/ba-p/3726909)
