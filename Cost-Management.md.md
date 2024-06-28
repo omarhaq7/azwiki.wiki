@@ -46,3 +46,7 @@ https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/masterin
 * [Change optimize setting for Reserved VM Instances](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/manage-reserved-vm-instance#change-optimize-setting-for-reserved-vm-instances)
 * [Services that get VM reservation discounts](https://learn.microsoft.com/en-us/azure/virtual-machines/prepay-reserved-vm-instances#services-that-get-vm-reservation-discounts)
 * [change-the-reservation-scope](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/manage-reserved-vm-instance#change-the-reservation-scope)
+
+**Permission to view Reservations**
+* * [Permissions to view and manage Azure reservations](https://learn.microsoft.com/en-us/azure/cost-management-billing/reservations/view-reservations#add-a-reservations-administrator-role-or-reservations-reader-role-at-the-tenant-level)
+* [Reservations Reader (RBAC)](https://learn.microsoft.com/en-us/azure/role-based-access-control/built-in-roles/management-and-governance#reservations-reader)
