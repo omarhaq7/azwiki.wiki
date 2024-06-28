@@ -5,6 +5,8 @@
 * [Passwordless deployments to the cloud](https://github.blog/2023-01-11-passwordless-deployments-to-the-cloud/)
 * [Avoid Static Credentials in Your GitHub Workflows](https://medium.com/kpmg-uk-engineering/avoid-static-credentials-in-your-github-workflows-880304d77c23)
 
+> Note: [Federated identity credentials support for wildcards - not supported](https://github.com/Azure/azure-workload-identity/issues/373)
+
 **Conditional Access**
 * [About support for your IdP's Conditional Access Policy](https://docs.github.com/en/enterprise-cloud@latest/admin/identity-and-access-management/configuring-authentication-for-enterprise-managed-users/about-support-for-your-idps-conditional-access-policy)
 
