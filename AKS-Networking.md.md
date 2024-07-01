@@ -8,11 +8,17 @@
 ### Best Practices
 * https://learn.microsoft.com/en-us/azure/aks/operator-best-practices-network
 
-## Load Balancing in AKS
+## Load Balancing & Ingress in AKS
+
 ### AFD
 https://techcommunity.microsoft.com/t5/fasttrack-for-azure/end-to-end-tls-with-aks-azure-front-door-azure-private-link/ba-p/4081775
+
 ### Kube Proxy
 https://learn.microsoft.com/en-us/azure/aks/configure-kube-proxy
+
+### Ingress Controllers
+* [Azure Application Gateway for Containers documentation (preferred solution)](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/)
+* [Deep dive into AKS ingress, load balancing algorithms and Azure Network Security Groups](https://techcommunity.microsoft.com/t5/azure-networking-blog/deep-dive-into-aks-ingress-load-balancing-algorithms-and-azure/ba-p/3697818)
 
 ## Network Security & Secure API Server Access in AKS
 * https://learn.microsoft.com/en-US/azure/aks/api-server-vnet-integration (in preview)
@@ -24,7 +30,6 @@ https://learn.microsoft.com/en-us/azure/aks/configure-kube-proxy
 ### CNI Flowchart 
 ![image](https://github.com/omarhaq7/azwiki/assets/116299060/438e347f-e8a6-4a2a-9943-fa1cf8013d89)
 Source: [how-to-choose-the-right-network-plugin-for-your-aks-cluster-a/ba-p/3969292](https://techcommunity.microsoft.com/t5/apps-on-azure-blog/how-to-choose-the-right-network-plugin-for-your-aks-cluster-a/ba-p/3969292)
-
 
 ### CNI Plugins
 https://learn.microsoft.com/en-us/azure/aks/configure-azure-cni?tabs=configure-networking-portal
