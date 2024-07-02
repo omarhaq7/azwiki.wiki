@@ -74,6 +74,8 @@ Deep dive into Azure ExpressRoute features, pricing, and how to establish privat
 
 ## ExpressRoute Resilency
 * https://techcommunity.microsoft.com/t5/azure-networking-blog/understanding-expressroute-private-peering-to-address/ba-p/4081850
+* [Benefits of ExpressRoute cross-connections (bow-tie) in standard Hub&Spoke vs. VirtualWAN-based environments](https://github.com/Danieleg82/Exr-Bowtie)
+* [Designing for disaster recovery with ExpressRoute private peering](https://learn.microsoft.com/en-us/azure/expressroute/designing-for-disaster-recovery-with-expressroute-privatepeering)
 
 ## ExpressRoute Design Patterns & Routing
 * https://techcommunity.microsoft.com/t5/azure-networking-blog/expressroute-msee-hairpin-design-considerations/ba-p/4101161
