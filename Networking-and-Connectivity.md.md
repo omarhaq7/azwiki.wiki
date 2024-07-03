@@ -64,7 +64,8 @@ Discover guidelines for setting up networking for workloads migrated to Azure an
 ## Routing
 - https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/routing-preference-overview
 
-## ExpressRoute
+# ExpressRoute
+## General
 Deep dive into Azure ExpressRoute features, pricing, and how to establish private connectivity to Azure services.
 * [Microsoft Azure ExpressRoute Overview Cheat Sheet](https://techcommunity.microsoft.com/t5/azure-networking-blog/microsoft-azure-expressroute-overview-cheat-sheet/ba-p/4110389) **[Downloadable Cheat Sheet](https://github.com/omarhaq7/azwiki/files/15343513/AzureNetworking-ExRCheatSheet-v1-2.pdf)**
 - [FAQ - Azure ExpressRoute](https://learn.microsoft.com/en-us/azure/expressroute/expressroute-faqs)
@@ -80,10 +81,14 @@ Deep dive into Azure ExpressRoute features, pricing, and how to establish privat
 ## ExpressRoute Design Patterns & Routing
 * https://techcommunity.microsoft.com/t5/azure-networking-blog/expressroute-msee-hairpin-design-considerations/ba-p/4101161
 
+## ExpressRoute Operations
+* [Modifying an ExpressRoute circuit](https://learn.microsoft.com/en-us/azure/expressroute/expressroute-howto-circuit-portal-resource-manager?pivots=expressroute-current#modify)
+> Going from premium to standard SKU is supported. However, before making the changes verify you are not using any of the premium features (e.g. global peering higher route table limits 4k vs 10k for premium) otherwise the operation will fail. 
+
 ## ExpressRoute Gateways
 - [ExpressRoute virtual network gateways](https://learn.microsoft.com/en-us/azure/expressroute/expressroute-about-virtual-network-gateways)
 
-## Firewall and Network Security
+# Firewall and Network Security
 Explore Azure Firewall features, NAT behaviors, and how to implement network security groups.
 
 - [Azure Firewall Tips from the Field - Microsoft Community Hub](https://techcommunity.microsoft.com/t5/azure-networking-blog/bg-p/AzureNetworkingBlog)
