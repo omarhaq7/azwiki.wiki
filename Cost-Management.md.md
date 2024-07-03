@@ -5,6 +5,10 @@ Understanding and optimizing your Azure spending is crucial for maintaining cost
 ## Exporting Cost Management Data
 Learn how to export Azure cost management data with this tutorial:
 - [Exporting Cost Management Data Tutorial](https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/tutorial-export-acm-data?tabs=azure-portal)
+* https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/tutorial-improved-exports
+> 
+<img width="1255" alt="image" src="https://github.com/omarhaq7/azwiki/assets/116299060/01851b2d-db09-4197-9ea1-fda00365444d">
+
 
 ## FinOps Toolkit
 The FinOps Toolkit offers resources for managing financial operations in Azure, including Power BI dashboards, governance workbooks, and deployment resources:
