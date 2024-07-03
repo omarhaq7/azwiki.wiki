@@ -28,6 +28,10 @@ References
 - [AzurePolicyAutomator](https://github.com/msdirtbag/AzurePolicyAutomator)
 - [Policy Testing](https://github.com/fawohlsc/azure-policy-testing)
 
+## Policy Examples
+* [Policy to block the creation of NSGs with rules that allow RDP or SSH access from the Internet](https://learn.microsoft.com/en-us/answers/questions/1374791/policy-to-block-the-creation-of-nsgs-with-rules-th?page=1)
+* [Create NSG Rule](https://www.azadvertizer.net/azpolicyadvertizer/b3c42011-a92e-467a-9fe7-cad14c218451.html)
+
 ## Workshops
 https://github.com/marckean/AzurePolicyWorkshop
 
@@ -35,6 +39,13 @@ https://github.com/marckean/AzurePolicyWorkshop
 
 - **Remediate non-compliant resources** - [Azure Policy](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/remediation)
 - **Details of the policy exemption structure** - [Microsoft Learn](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/exemption-structure)
+
+## Policy Aliases
+* [Azure Policy definition structure aliases](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/definition-structure-alias)
+* `Get-AzPolicyAlias -ListAvailable`
+* `(Get-AzPolicyAlias -NamespaceMatch 'compute').Aliases`
+* To find aliases that can be used with the modify effect:`Get-AzPolicyAlias | Select-Object -ExpandProperty 'Aliases' | Where-Object { $_.DefaultMetadata.Attributes -eq 'Modifiable' }`
+
 
 ## Policy-as-Code / Terraform
 * [Azure Policy as Code with Terraform Part 1](https://jloudon.com/cloud/Azure-Policy-as-Code-with-Terraform-Part-1/)
