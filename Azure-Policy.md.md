@@ -5,6 +5,7 @@ Azure Policy helps to enforce organizational standards and to assess compliance 
 ## Overview and Best Practices
 
 - **Azure Policy Index** - [Azure Policy Index & Samples](https://learn.microsoft.com/en-us/azure/governance/policy/samples/)
+* [Azure Policy Glossary](https://learn.microsoft.com/en-us/azure/governance/policy/policy-glossary?WT.mc_id=AZ-MVP-5004598)
 - **Overview of Microsoft cloud security benchmark** - https://learn.microsoft.com/en-us/security/benchmark/azure/overview
 - **Azure security baseline for Azure Policy** - https://learn.microsoft.com/en-us/security/benchmark/azure/baselines/azure-policy-security-baseline
 
