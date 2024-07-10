@@ -22,11 +22,6 @@ This page serves as a quick reference for the most frequently used Azure CLI com
 - **List policy assignments**: `az policy assignment list`
 - **Delete a policy assignment**: `az policy assignment delete --name <AssignmentName>`
 
-### Virtual Machines
-- **Create a VM**: `az vm create --resource-group <GroupName> --name <VMName> --image UbuntuLTS --generate-ssh-keys`
-- **Start a VM**: `az vm start --resource-group <GroupName> --name <VMName>`
-- **Stop a VM**: `az vm stop --resource-group <GroupName> --name <VMName>`
-
 ### Storage Accounts
 - **Create a storage account**: `az storage account create --name <AccountName> --resource-group <GroupName> --location <Location> --sku Standard_LRS`
 - **List storage accounts**: `az storage account list`
@@ -45,6 +40,15 @@ This page serves as a quick reference for the most frequently used Azure CLI com
 ### Deployment Stacks
 - **Create an Deployment stack and exclude a security principal (User, Group or SPN)**: `az stack group create --name teststack --resource-group stack-rg --template-file main.bicep --deny-settings-mode denyDelete --deny-settings-excluded-principals '<principalobjectid>'`
 
+## Virtual Machines
+- **Create a VM**: `az vm create --resource-group <GroupName> --name <VMName> --image UbuntuLTS --generate-ssh-keys`
+- **Start a VM**: `az vm start --resource-group <GroupName> --name <VMName>`
+- **Stop a VM**: `az vm stop --resource-group <GroupName> --name <VMName>`
+
+**Availability Zones & Viewing Restrictions**
+* az vm list-skus --location centralus --zone --all --output table
+* **To include SKUs with restrictions, use the --all parameter** az vm list-skus --location centralus --resource-type virtualMachines --zone --all --output table
+* [Resolve errors for SKU not available](https://learn.microsoft.com/en-us/azure/azure-resource-manager/troubleshooting/error-sku-not-available?tabs=azure-cli#availability-zones)
 
 ## Additional Resources
 For a comprehensive guide and additional commands, refer to the [Azure CLI documentation](https://docs.microsoft.com/cli/azure/).
