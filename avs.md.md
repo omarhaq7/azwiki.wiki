@@ -29,6 +29,9 @@
 * [Concept - Internet connectivity design considerations - Azure VMware Solution | Microsoft Learn](https://learn.microsoft.com/en-us/azure/azure-vmware/concepts-design-public-internet-access)
 * [Configure a site-to-site VPN in vWAN for Azure VMware Solution - Azure VMware Solution | Microsoft Learn](https://learn.microsoft.com/en-us/azure/azure-vmware/configure-site-to-site-vpn-gateway)
 
+**VWAN Scenarios**
+* [Dual-region deployments using Secure Virtual WAN Hub with Routing-Intent without Global Reach](https://techcommunity.microsoft.com/t5/itops-talk-blog/dual-region-deployments-using-secure-virtual-wan-hub-with/ba-p/4172591)
+
 ## Authentication
 * [Concepts - Identity and access - Azure VMware Solution | Microsoft Learn](https://learn.microsoft.com/en-us/azure/azure-vmware/concepts-identity)
 * [vSphere 8.0 Update 2: Federated Authentication with Azure Active Directory | VMware](https://core.vmware.com/resource/vCenterAzureADFederation?check_logged_in=1#Intro)
