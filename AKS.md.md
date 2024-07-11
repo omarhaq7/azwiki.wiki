@@ -11,6 +11,10 @@
 * [Get tags of a registry](https://learn.microsoft.com/en-us/rest/api/containerregistry/tag/get-list?view=rest-containerregistry-2019-08-15&tabs=HTTP#get-tags-of-a-repository)
 
 ## Karpenter & Node Auto Provisioning (autoscaling techniques)
+### AKS Cluster Autoscaling (native option)
+* [Cluster Autoscaler ](https://learn.microsoft.com/en-us/azure/aks/cluster-autoscaler-overview)
+* [Autoscale Profile](https://learn.microsoft.com/en-us/azure/aks/cluster-autoscaler-overview#cluster-autoscaler-profile)
+
 ### NAP
 > **Node autoprovisioning (NAP):**
 > 
