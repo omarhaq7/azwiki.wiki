@@ -89,6 +89,9 @@ Azure Firewall is a managed, cloud-based network security service that protects 
 - [Azure Firewall NAT Behaviors](https://learn.microsoft.com/en-us/azure/firewall/firewall-multi-hub-spoke)
 * [Azure Firewall FAQ](https://learn.microsoft.com/en-us/azure/firewall/firewall-faq)
 
+**Availability Zones**
+[How can I configure availability zones after deployment?](https://learn.microsoft.com/en-us/azure/firewall/firewall-faq#how-can-i-configure-availability-zones-after-deployment)
+
 **Public IPs**
 [Manage a public IP address by using Azure Firewall](https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/configure-public-ip-firewall)
 
