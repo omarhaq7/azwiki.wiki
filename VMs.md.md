@@ -4,6 +4,9 @@
 * [Virtual Machine series](https://azure.microsoft.com/en-us/pricing/details/virtual-machines/series/)
 * [Virtual machines selector](https://azure.microsoft.com/en-us/pricing/vm-selector/)
 
+## Zonal Considerations
+* [Create a Zonal Virtual Machine in an Azure-selected Zone](https://learn.microsoft.com/en-us/azure/virtual-machines/create-portal-availability-zone#create-a-zonal-virtual-machine-in-an-azure-selected-zone)
+
 # Disks
 * https://learn.microsoft.com/en-us/azure/virtual-machines/disks-enable-performance?tabs=azure-cli
 
