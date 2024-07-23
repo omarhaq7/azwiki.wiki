@@ -1,5 +1,13 @@
 # GitHub
 ## Authentication
+**General**
+* [Types of GitHub accounts](https://docs.github.com/en/enterprise-cloud@latest/get-started/learning-about-github/types-of-github-accounts#enterprise-managed-users)
+* [Preventing unauthorized access](https://docs.github.com/en/enterprise-cloud@latest/authentication/keeping-your-account-and-data-secure/preventing-unauthorized-access)
+* [About Enterprise Managed Users](https://docs.github.com/en/enterprise-cloud@latest/admin/managing-iam/understanding-iam-for-enterprises/about-enterprise-managed-users)
+
+**SAML & SSO**
+* [About authentication with SAML single sign-on](https://docs.github.com/en/enterprise-cloud@latest/authentication/authenticating-with-saml-single-sign-on/about-authentication-with-saml-single-sign-on)
+
 **OIDC**
 * [Azure access from GitHub and GitLab pipelines - without secrets](https://techcommunity.microsoft.com/t5/fasttrack-for-azure/azure-access-from-github-and-gitlab-pipelines-without-secrets/ba-p/3858885)
 * [Passwordless deployments to the cloud](https://github.blog/2023-01-11-passwordless-deployments-to-the-cloud/)
