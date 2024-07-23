@@ -41,16 +41,19 @@ https://learn.microsoft.com/en-us/azure/databricks/resources/supported-regions#-
 * https://techcommunity.microsoft.com/t5/analytics-on-azure-blog/how-to-capture-tcp-dump-from-azure-databricks-notebook/ba-p/3958590
 * https://techcommunity.microsoft.com/t5/azure-paas-blog/custom-dns-server-issues-while-connecting-from-databricks-to/ba-p/3762570
 
-## Security & Platform Administration
+# Security & Platform Administration
 * https://learn.microsoft.com/en-us/azure/databricks/cheat-sheet/administration
 * https://cms.databricks.com/sites/default/files/2023-03/Azure-Databricks-Security-Best-Practices-and-Threat-Model.pdf
 * https://community.snowflake.com/s/article/How-to-turn-off-OCSP-checking-in-Snowflake-client-drivers
 
-### User Management
+## User Management
 https://learn.microsoft.com/en-us/azure/databricks/admin/users-groups/users
 
-## Automation
-### Terraform
+## MSAL & Databricks SDK
+[Azure Databricks API Made Easy: Using Azure Service Principal](https://medium.com/datalex/azure-databricks-api-made-easy-using-azure-service-principal-886eafe8d645)
+
+# Automation
+## Terraform
 * https://techcommunity.microsoft.com/t5/fasttrack-for-azure/integrating-terraform-and-azure-devops-to-manage-azure/ba-p/3295414
 * https://medium.com/@sanghaviguptaa/setting-up-azure-databricks-workspace-with-vnet-injection-using-terraform-53fd15f4efd7
 
