@@ -14,7 +14,7 @@
 [az vmware | Microsoft Learn](https://learn.microsoft.com/en-us/cli/azure/vmware?view=azure-cli-latest)
 
 ## Region Availability / AZ Mapping / SKU by Region
-* [Azure Region Availability Zone (AZ) to SKU mapping table](https://learn.microsoft.com/en-us/azure/azure-vmware/architecture-private-clouds#azure-region-availability-zone-az-to-sku-mapping-table)
+* [Azure Region Availability Zone (AZ) to SKU mapping table](https://learn.microsoft.com/en-us/azure/azure-vmware/architecture-private-clouds#azure-region-availability-zone-az-to-sku-mapping-table) (Use this table to see AVS SKUs by region and AZ support by region)
 
 ## Pricing
 [Pricing - Azure VMware Solution | Microsoft Azure](https://azure.microsoft.com/en-us/pricing/details/azure-vmware/)
