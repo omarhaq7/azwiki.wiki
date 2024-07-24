@@ -13,6 +13,9 @@
 [Az.VMware Module | Microsoft Learn](https://learn.microsoft.com/en-us/powershell/module/az.vmware/?view=azps-11.3.0&viewFallbackFrom=azps-9.0.1)
 [az vmware | Microsoft Learn](https://learn.microsoft.com/en-us/cli/azure/vmware?view=azure-cli-latest)
 
+## Region Availability / AZ Mapping / SKU by Region
+* [Azure Region Availability Zone (AZ) to SKU mapping table](https://learn.microsoft.com/en-us/azure/azure-vmware/architecture-private-clouds#azure-region-availability-zone-az-to-sku-mapping-table)
+
 ## Pricing
 [Pricing - Azure VMware Solution | Microsoft Azure](https://azure.microsoft.com/en-us/pricing/details/azure-vmware/)
 
