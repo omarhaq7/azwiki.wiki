@@ -33,6 +33,9 @@
 ## Terraform Examples
 * https://github.com/mohatb/TerraformSamples/tree/main
 
+## CLI / Script Deployment Examples
+* [Deploy an AKS cluster with Zone-Redundant Node Pools using Azure CLI](https://techcommunity.microsoft.com/t5/fasttrack-for-azure/a-practical-guide-to-zone-redundant-aks-clusters-and-storage/ba-p/4036254)
+
 ## Kubernetes focused Blogs
 * https://atouati.com/posts/
 
