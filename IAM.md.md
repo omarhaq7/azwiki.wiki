@@ -49,6 +49,11 @@ Misc Items
 ## Emergency / Break Glass
 * https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access
 
+## PIM
+**PIM Automation**
+* [Microsoft.Authorization roleEligibilityScheduleRequests](https://learn.microsoft.com/en-us/azure/templates/microsoft.authorization/2020-10-01-preview/roleeligibilityschedulerequests?pivots=deployment-language-arm-template)
+* [Assigning PIM Azure RBAC permissions using Terraform and ARM template](https://goodworkaround.com/2021/10/14/assigning-pim-azure-rbac-permissions-using-terraform-and-arm-template/)
+
 ## Classic Administrators
 https://learn.microsoft.com/en-us/azure/role-based-access-control/classic-administrators?tabs=azure-resource-graph#list-classic-administrators
 
