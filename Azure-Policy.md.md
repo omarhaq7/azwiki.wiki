@@ -33,6 +33,9 @@ References
 * [Policy to block the creation of NSGs with rules that allow RDP or SSH access from the Internet](https://learn.microsoft.com/en-us/answers/questions/1374791/policy-to-block-the-creation-of-nsgs-with-rules-th?page=1)
 * [Create NSG Rule](https://www.azadvertizer.net/azpolicyadvertizer/b3c42011-a92e-467a-9fe7-cad14c218451.html)
 
+**Tagging Specific Policies**
+[Assign policy definitions for tag compliance](https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/tag-policies#policy-definitions)
+
 ## Workshops
 https://github.com/marckean/AzurePolicyWorkshop
 
