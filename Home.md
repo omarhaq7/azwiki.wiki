@@ -149,6 +149,9 @@ Containers and microservices are foundational to modern application development 
 **Azure Policy**
 - [Azure Policy](Azure-Policy.md)
 
+**Tagging**
+- [Tagging](Tagging.md)
+
 **Cost Management**
 - [Cost Management](Cost-Management.md)
 
