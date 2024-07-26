@@ -34,7 +34,7 @@ References
 * [Create NSG Rule](https://www.azadvertizer.net/azpolicyadvertizer/b3c42011-a92e-467a-9fe7-cad14c218451.html)
 
 **Tagging Specific Policies**
-[Assign policy definitions for tag compliance](https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/tag-policies#policy-definitions)
+* [Assign policy definitions for tag compliance](https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/tag-policies#policy-definitions)
 
 ## Workshops
 https://github.com/marckean/AzurePolicyWorkshop
