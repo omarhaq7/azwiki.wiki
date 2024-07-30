@@ -14,6 +14,9 @@
 ## Machine Learning
 * [Manage and increase quotas and limits for resources with Azure Machine Learning](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-manage-quotas?view=azureml-api-2)
 
+**Model Catalog**
+* https://learn.microsoft.com/en-us/azure/machine-learning/concept-model-catalog?view=azureml-api-2
+
 ## Tools & Resources
 * https://github.com/unit-mesh/auto-dev
 
