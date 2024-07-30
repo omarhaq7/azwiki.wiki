@@ -27,4 +27,7 @@ https://learn.microsoft.com/en-us/azure/frontdoor/billing
 https://learn.microsoft.com/en-us/azure/frontdoor/understanding-pricing
 
 # Application Gateway
-[Azure Application Gateway v2 Basic SKU](https://azure.microsoft.com/en-gb/updates/public-preview-azure-application-gateway-v2-basic-sku/)
+* [Azure Application Gateway v2 Basic SKU](https://azure.microsoft.com/en-gb/updates/public-preview-azure-application-gateway-v2-basic-sku/)
+
+**Private Connectivity**
+* [Private Application Gateway deployment](https://learn.microsoft.com/en-us/azure/application-gateway/application-gateway-private-deployment?tabs=portal)
