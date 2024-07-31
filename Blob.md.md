@@ -31,6 +31,15 @@
 * [blob-inventory-report-analytics](https://learn.microsoft.com/en-us/azure/storage/blobs/storage-blob-inventory-report-analytics)
 * [blob-inventory](https://learn.microsoft.com/en-us/azure/storage/blobs/blob-inventory)
 
+## REST API
+**Operations on Blobs**
+* [Operations on blobs](https://learn.microsoft.com/en-us/rest/api/storageservices/operations-on-blobs)
+
+## Cost Optimization
+* [Estimating Pricing for Azure Block Blob Deployments](https://azure.github.io/Storage/docs/application-and-user-data/code-samples/estimate-block-blob/)
+* [Estimate the cost of archiving data](https://learn.microsoft.com/en-us/azure/storage/blobs/archive-cost-estimation)
+* [Estimation scenario template](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fazure.github.io%2FStorage%2Fdocs%2Fbackup-and-archive%2Fazure-archive-storage-cost-estimation%2Fazure-archive-storage-cost-estimation.xlsx&wdOrigin=BROWSELINK)
+
 # ADLS
 ## Best Practices
 [Best practices for using Azure Data Lake Storage Gen2](https://learn.microsoft.com/en-us/azure/storage/blobs/data-lake-storage-best-practices)
