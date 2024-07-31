@@ -27,18 +27,32 @@
 ### Microsoft Managed Failover
 [Microsoft-managed failover](https://learn.microsoft.com/en-us/azure/storage/common/storage-disaster-recovery-guidance?toc=%2Fazure%2Fstorage%2Fblobs%2Ftoc.json&bc=%2Fazure%2Fstorage%2Fblobs%2Fbreadcrumb%2Ftoc.json#microsoft-managed-failover)
 
-## Monitoring & Reporting
+## Monitoring, Reporting, Status Messages, Operations
 * [blob-inventory-report-analytics](https://learn.microsoft.com/en-us/azure/storage/blobs/storage-blob-inventory-report-analytics)
 * [blob-inventory](https://learn.microsoft.com/en-us/azure/storage/blobs/blob-inventory)
+
+**Operations & Status Messages
+* [Storage Analytics logged operations and status messages](https://learn.microsoft.com/en-us/rest/api/storageservices/storage-analytics-logged-operations-and-status-messages)
 
 ## REST API
 **Operations on Blobs**
 * [Operations on blobs](https://learn.microsoft.com/en-us/rest/api/storageservices/operations-on-blobs)
 
+## Tiering & Lifecycle Policies
+* [Best practices for using blob access tiers](https://learn.microsoft.com/en-us/azure/storage/blobs/access-tiers-best-practices)
+* [Set Blob Tier](https://learn.microsoft.com/en-us/rest/api/storageservices/set-blob-tier?tabs=microsoft-entra-id)
+* [Archive blobs on upload](https://learn.microsoft.com/en-us/azure/storage/blobs/archive-blob?tabs=azure-portal#archive-blobs-on-upload)
+
+**Lifecycle Policies**
+* [Optimize costs by automatically managing the data lifecycle](https://learn.microsoft.com/en-us/azure/storage/blobs/lifecycle-management-overview)
+
 ## Cost Optimization
+* [Map each REST operation to a price](https://learn.microsoft.com/en-us/azure/storage/blobs/map-rest-apis-transaction-categories#operation-type-of-each-blob-storage-rest-operation)
 * [Estimating Pricing for Azure Block Blob Deployments](https://azure.github.io/Storage/docs/application-and-user-data/code-samples/estimate-block-blob/)
 * [Estimate the cost of archiving data](https://learn.microsoft.com/en-us/azure/storage/blobs/archive-cost-estimation)
 * [Estimation scenario template](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fazure.github.io%2FStorage%2Fdocs%2Fbackup-and-archive%2Fazure-archive-storage-cost-estimation%2Fazure-archive-storage-cost-estimation.xlsx&wdOrigin=BROWSELINK)
+
+
 
 # ADLS
 ## Best Practices
