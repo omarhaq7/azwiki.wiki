@@ -24,6 +24,7 @@
 * https://github.com/Azure/karpenter-provider-azure
 
 ## Repos, Reference Architectures & Quickstarts
+* https://github.com/sabbour?tab=repositories
 - https://github.com/fabferri/about-k8s/tree/main
 - [Quickstart: aks-application-gateway-ingress-controller](https://learn.microsoft.com/en-us/samples/azure/azure-quickstart-templates/aks-application-gateway-ingress-controller/)
 * [How to call a workload in AKS via Private Link, Application Gateway, and Application Gateway Ingress Controller](https://learn.microsoft.com/en-us/samples/azure-samples/aks-agic-private-link/aks-agic-private-link/)
