@@ -7,7 +7,7 @@
 * [Azure OpenAI Private Endpoints: Connecting Across VNET’s](https://techcommunity.microsoft.com/t5/azure-architecture-blog/azure-openai-private-endpoints-connecting-across-vnet-s/ba-p/3913325)
 * [Securely use Azure OpenAI On Your Data](https://learn.microsoft.com/en-us/azure/ai-services/openai/how-to/use-your-data-securely#disable-public-network-access-1)
 
-**Azure OpenAI & Azure AI Search**
+Azure OpenAI & Azure AI Search
 * [How do I make a secure connection from Azure OpenAI to an Azure Search instance?](https://stackoverflow.com/questions/77861840/how-do-i-make-a-secure-connection-from-azure-openai-to-an-azure-search-instance)
 * [Apply Azure AI Search Private Endpoint Request for Azure OpenAI on Your Data](https://forms.office.com/pages/responsepage.aspx?id=v4j5cvGGr0GRqy180BHbRw_T3EIZ1KNCuv_1duLJBgpUMUcwV1Y5QjI3UTVTMkhSVUo3R09NNVQxSyQlQCN0PWcu)
 
@@ -21,9 +21,9 @@
 * [Manage and increase quotas and limits for resources with Azure Machine Learning](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-manage-quotas?view=azureml-api-2)
 
 ## Networking in Machine Learning Studio
-** General Networking**
+**General Networking**
 * [Secure Azure Machine Learning workspace resources using virtual networks (VNets)](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-network-security-overview?view=azureml-api-2)
-** DNS & Private Endpoints**
+**DNS & Private Endpoints**
 * [How to use your workspace with a custom DNS server](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-custom-dns?view=azureml-api-2&tabs=azure-portal#dns-on-premises)
 * [Azure services DNS zone configuration for AI + Machine Learning](https://learn.microsoft.com/en-us/azure/private-link/private-endpoint-dns?view=azureml-api-2#ai--machine-learning)
 
