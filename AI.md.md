@@ -23,6 +23,7 @@ Azure OpenAI & Azure AI Search
 ## Networking in Machine Learning Studio
 **General Networking**
 * [Secure Azure Machine Learning workspace resources using virtual networks (VNets)](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-network-security-overview?view=azureml-api-2)
+
 **DNS & Private Endpoints**
 * [How to use your workspace with a custom DNS server](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-custom-dns?view=azureml-api-2&tabs=azure-portal#dns-on-premises)
 * [Azure services DNS zone configuration for AI + Machine Learning](https://learn.microsoft.com/en-us/azure/private-link/private-endpoint-dns?view=azureml-api-2#ai--machine-learning)
