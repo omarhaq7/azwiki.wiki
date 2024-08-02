@@ -40,8 +40,19 @@ Understand the basics of Azure network topology and best practices to get starte
 * [Create, change, or delete a virtual network](https://learn.microsoft.com/en-us/azure/virtual-network/manage-virtual-network#add-or-remove-an-address-range)
 * [Configuring Azure virtual network subnets with CIDR notation](https://techcommunity.microsoft.com/t5/itops-talk-blog/configuring-azure-virtual-network-subnets-with-cidr-notation/ba-p/2047809)
 
-## DNS
-[Azure DNS Private resolver deep dive - Alexis Plantin Blog](https://alexisplantin.fr/dns-private-resolver/)
+## DNS & Private Endpoints 
+* [Azure DNS Private resolver deep dive - Alexis Plantin Blog](https://alexisplantin.fr/dns-private-resolver/)
+
+**Private Endpoints**
+**Network Policies for Private Endpoints**
+* [Manage network policies for private endpoints](https://learn.microsoft.com/en-us/azure/private-link/disable-private-endpoint-network-policy?tabs=network-policy-portal)
+
+**Private DNS Zones**
+* [Azure Private Endpoint private DNS zone values](https://learn.microsoft.com/en-us/azure/private-link/private-endpoint-dns?view=azureml-api-2)
+
+These repositories delve into the management of Azure Private Endpoints and DNS Zones, offering strategies for various network topologies.
+* [Private Endpoint DNS Integration Scenarios](https://github.com/dmauser/PrivateLink/tree/master/DNS-Integration-Scenarios#private-endpoint-dns-integration-scenarios)
+- [Private Endpoint Topologies - paolosalvatori](https://github.com/paolosalvatori/private-endpoints-topologies): Managing Azure Private Endpoints in complex network topologies.
 
 ## Virtual Networks and Service Tags
 Learn about Azure Virtual Networks and how to use service tags to simplify network security group management.
@@ -147,11 +158,6 @@ Focused on Azure's Virtual WAN service and ExpressRoute connections, these repos
 For architectures that require secure site-to-site connectivity, these resources provide guidance and code.
 
 - [Azure Site-to-Site VPN Overview - Danieleg82](https://github.com/Danieleg82/AzureS2SVPN-Overview): An overview of setting up site-to-site VPNs in Azure.
-
-## Private Endpoints 
-These repositories delve into the management of Azure Private Endpoints and DNS Zones, offering strategies for various network topologies.
-* [Private Endpoint DNS Integration Scenarios](https://github.com/dmauser/PrivateLink/tree/master/DNS-Integration-Scenarios#private-endpoint-dns-integration-scenarios)
-- [Private Endpoint Topologies - paolosalvatori](https://github.com/paolosalvatori/private-endpoints-topologies): Managing Azure Private Endpoints in complex network topologies.
 
 ## Network Automation with Terraform
 Utilize Terraform to automate the provisioning and management of your Azure networking resources.
