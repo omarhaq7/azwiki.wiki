@@ -19,6 +19,7 @@ https://learn.microsoft.com/en-us/azure/aks/configure-kube-proxy
 ### Ingress Controllers
 * [Azure Application Gateway for Containers documentation (preferred solution)](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/)
 * [Deep dive into AKS ingress, load balancing algorithms and Azure Network Security Groups](https://techcommunity.microsoft.com/t5/azure-networking-blog/deep-dive-into-aks-ingress-load-balancing-algorithms-and-azure/ba-p/3697818)
+* [app-routing-tutorial](https://github.com/sabbour/app-routing-tutorial)
 
 ## Network Security & Secure API Server Access in AKS
 * https://learn.microsoft.com/en-US/azure/aks/api-server-vnet-integration (in preview)
