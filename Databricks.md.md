@@ -70,6 +70,7 @@ https://learn.microsoft.com/en-us/azure/databricks/admin/users-groups/users
 * https://medium.com/@sanghaviguptaa/setting-up-azure-databricks-workspace-with-vnet-injection-using-terraform-53fd15f4efd7
 
 ## Labs
+* https://github.com/mahes-a/Azure-Databricks-Data-Engineering-and-Governance/tree/main
 - https://github.com/mddazure/databricks-lab
 
 ## Usage & Analytics
