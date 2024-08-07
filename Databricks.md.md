@@ -53,9 +53,13 @@ https://learn.microsoft.com/en-us/azure/databricks/admin/users-groups/users
 [Azure Databricks API Made Easy: Using Azure Service Principal](https://medium.com/datalex/azure-databricks-api-made-easy-using-azure-service-principal-886eafe8d645)
 
 # Storage & Tiering
-* https://kb.databricks.com/delta/vacuum-best-practices-on-delta-lake
+
 * https://learn.microsoft.com/en-us/azure/databricks/delta/history#--configure-data-retention-for-time-travel
 * https://www.databricks.com/blog/announcing-general-availability-predictive-optimization
+
+**Vacuum**
+* https://learn.microsoft.com/en-us/azure/databricks/delta/vacuum
+* https://kb.databricks.com/delta/vacuum-best-practices-on-delta-lake
 
 **Tiering**
 * https://learn.microsoft.com/en-us/azure/databricks/optimizations/archive-delta
