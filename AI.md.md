@@ -14,6 +14,9 @@ Azure OpenAI & Azure AI Search
 ## Tools & Resources
 * https://github.com/unit-mesh/auto-dev
 
+**General Repos for Data & AI use cases**
+* https://github.com/mahes-a?tab=repositories
+
 ## Whitepapers
 * https://arxiv.org/pdf/2403.08299.pdf
 
