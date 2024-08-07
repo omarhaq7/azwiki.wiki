@@ -52,6 +52,11 @@ https://learn.microsoft.com/en-us/azure/databricks/admin/users-groups/users
 ## MSAL & Databricks SDK
 [Azure Databricks API Made Easy: Using Azure Service Principal](https://medium.com/datalex/azure-databricks-api-made-easy-using-azure-service-principal-886eafe8d645)
 
+# Storage & Tiering
+* https://kb.databricks.com/delta/vacuum-best-practices-on-delta-lake
+* https://learn.microsoft.com/en-us/azure/databricks/delta/history#--configure-data-retention-for-time-travel
+* https://learn.microsoft.com/en-us/azure/databricks/optimizations/archive-delta
+
 # Automation
 ## Terraform
 * https://techcommunity.microsoft.com/t5/fasttrack-for-azure/integrating-terraform-and-azure-devops-to-manage-azure/ba-p/3295414
