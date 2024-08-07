@@ -55,6 +55,9 @@ https://learn.microsoft.com/en-us/azure/databricks/admin/users-groups/users
 # Storage & Tiering
 * https://kb.databricks.com/delta/vacuum-best-practices-on-delta-lake
 * https://learn.microsoft.com/en-us/azure/databricks/delta/history#--configure-data-retention-for-time-travel
+* https://www.databricks.com/blog/announcing-general-availability-predictive-optimization
+
+**Tiering**
 * https://learn.microsoft.com/en-us/azure/databricks/optimizations/archive-delta
 
 # Automation
