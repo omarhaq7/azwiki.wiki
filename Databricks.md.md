@@ -66,14 +66,14 @@ https://learn.microsoft.com/en-us/azure/databricks/admin/users-groups/users
 
 **ADLS & Managed Identity**
 Steps to how to set up manage identity to authenticate to ADLS:
-Create an ADLS account to be use only for metastore in one region. Create a conatiner, call it metadata.
-Create Access Connector for Databricks through portal. Use same region as ADLS. [Use Azure managed identities in Unity Catalog to access storage - Azure Databricks | Microsoft Learn](https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/azure-managed-identities)
-Give access connector Storage Data Contributor access to ADLS. If ADLS is through a firewall, add Microsoft.Databricks/accessConnectors in Resource instances to connect through the network.
-Create the metastore in Unity Catalog through the Databricks Account: [Create a Unity Catalog metastore - Azure Databricks | Microsoft Learn](https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/create-metastore)
-Create credential through Catalog explorer, you need a name and connector id.
-Create external location through Catalog explorer, you need credential name, [Create an external location - Azure Databricks | Microsoft Learn](https://learn.microsoft.com/en-us/azure/databricks/connect/unity-catalog/external-locations)
-Make sure ADF managed identity is a contributor in Databricks workspace. Then, give read/write files priviledges to external location.
-To read/write just point to adls path, no need for spark config
+* Create an ADLS account to be use only for metastore in one region. Create a conatiner, call it metadata.
+* Create Access Connector for Databricks through portal. Use same region as ADLS. [Use Azure managed identities in Unity Catalog to access storage - Azure Databricks | Microsoft Learn](https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/azure-managed-identities)
+* Give access connector Storage Data Contributor access to ADLS. If ADLS is through a firewall, add Microsoft.Databricks/accessConnectors in Resource instances to connect through the network.
+* Create the metastore in Unity Catalog through the Databricks Account: [Create a Unity Catalog metastore - Azure Databricks | Microsoft Learn](https://learn.microsoft.com/en-us/azure/databricks/data-governance/unity-catalog/create-metastore)
+* Create credential through Catalog explorer, you need a name and connector id.
+* Create external location through Catalog explorer, you need credential name, [Create an external location - Azure Databricks | Microsoft Learn](https://learn.microsoft.com/en-us/azure/databricks/connect/unity-catalog/external-locations)
+* Make sure ADF managed identity is a contributor in Databricks workspace. Then, give read/write files priviledges to external location.
+* To read/write just point to adls path, no need for spark config
 
 # Automation
 ## Terraform
