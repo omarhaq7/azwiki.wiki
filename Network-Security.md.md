@@ -121,6 +121,9 @@ Azure Firewall is a managed, cloud-based network security service that protects 
 * [Azure Firewall Policy rule sets](https://learn.microsoft.com/en-us/azure/firewall/policy-rule-sets)
 * [Organizing rule collections and rule collection groups in Azure Firewall Policy](https://techcommunity.microsoft.com/t5/azure-network-security-blog/organizing-rule-collections-and-rule-collection-groups-in-azure/ba-p/4138881)
 
+**Policy Optimization**
+* https://github.com/erjosito/azure-firewall-rules-scripts/blob/master/Optimize/README.md
+
 ## NAT/SNAT
 * [Azure Firewall SNAT private IP address ranges](https://learn.microsoft.com/en-us/azure/firewall/snat-private-range)
 * [Azure Firewall NAT Behaviors](https://techcommunity.microsoft.com/t5/azure-network-security-blog/azure-firewall-nat-behaviors/ba-p/3825834)
