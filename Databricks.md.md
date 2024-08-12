@@ -52,6 +52,13 @@ https://learn.microsoft.com/en-us/azure/databricks/admin/users-groups/users
 ## MSAL & Databricks SDK
 [Azure Databricks API Made Easy: Using Azure Service Principal](https://medium.com/datalex/azure-databricks-api-made-easy-using-azure-service-principal-886eafe8d645)
 
+## KeyVault & Secrets Management
+* https://learn.microsoft.com/en-us/azure/databricks/security/secrets/secret-scopes
+
+**dbutils**
+* https://learn.microsoft.com/en-us/azure/databricks/dev-tools/databricks-utils#--secrets-utility-dbutilssecrets
+* https://docs.databricks.com/en/dev-tools/databricks-utils.html (what is used underneath for secret scopes)
+
 # Storage & Tiering
 
 * https://learn.microsoft.com/en-us/azure/databricks/delta/history#--configure-data-retention-for-time-travel
