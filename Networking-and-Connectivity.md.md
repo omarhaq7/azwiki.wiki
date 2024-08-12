@@ -123,6 +123,9 @@ Dive into the documentation and best practices for deploying and managing Azure 
 * [Azure VWAN routes, propagations and labels](https://www.georgeollis.com/exploring-azure-vwan-routes-propagations-and-labels/)
 * [VWAN Limits](https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-subscription-service-limits#virtual-wan-limits)
 
+**Route-Maps**
+* [Azure Virtual WAN Route-Maps ASN guidance](https://github.com/adstuart/azure-vwan-routemaps-asn)
+
 ## Routing
 - [About virtual hub routing - Azure Virtual WAN](https://learn.microsoft.com/en-us/azure/virtual-wan/virtual-wan-about)
 - [Routing Intent](https://learn.microsoft.com/en-us/azure/virtual-wan/how-to-routing-policies)
