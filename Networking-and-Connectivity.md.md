@@ -140,10 +140,14 @@ Dive into the documentation and best practices for deploying and managing Azure 
 ## Resiliency
 - [Resilency in VWAN](https://learn.microsoft.com/en-us/azure/virtual-wan/virtual-wan-faq#how-are-availability-zones-and-resiliency-handled-in-virtual-wan) 
 
-## Workshops / Demos
+## Workshops / Labs
 Participate in workshops and demos to get hands-on experience with enterprise-class networking in Azure.
 
-- [Enterprise-class networking in Azure.md - Microsoft Cloud Workshop](https://github.com/microsoft/MCW-Enterprise-class-networking/blob/main/Hands-on%20lab/HOL%20step-by-step%20-%20Enterprise-class%20networking%20in%20Azure.md)
+* [Security in Azure Virtual WAN MicroHack](https://github.com/mddazure/azure-vwan-security-microhack)
+* [Enterprise-class networking in Azure.md - Microsoft Cloud Workshop](https://github.com/microsoft/MCW-Enterprise-class-networking/blob/main/Hands-on%20lab/HOL%20step-by-step%20-%20Enterprise-class%20networking%20in%20Azure.md)
+
+## VWAN Utilites
+* [Dump all vHUB route tables](https://github.com/dmauser/azure-virtualwan/tree/main/misc-cheatsheet#misc-commands-and-useful-tips-when-working-with-virtual-wan)
 
 
 ## Virtual WAN and ExpressRoute
