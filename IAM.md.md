@@ -17,6 +17,7 @@ https://techcommunity.microsoft.com/t5/microsoft-security-experts-blog/welcome-t
 * [Unable to delete an application due to disabled Delete button](https://learn.microsoft.com/en-us/troubleshoot/azure/entra/entra-id/app-integration/unable-delete-app)
 * [Application and service principal objects in Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/identity-platform/app-objects-and-service-principals?tabs=browser)
 * [Plan your line of business application registration strategy](https://learn.microsoft.com/en-us/training/modules/implement-app-registration/2-plan-your-line-business-application-registration-strategy)
+* [App Registration vs Enterprise Applications](https://learn.microsoft.com/en-us/answers/questions/270680/app-registration-vs-enterprise-applications)
 
 
 ## Best Practices / Governance
