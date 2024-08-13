@@ -13,7 +13,8 @@ https://techcommunity.microsoft.com/t5/microsoft-security-experts-blog/welcome-t
 
 ## Service Principals and App Registrations
 * [Convert single-tenant app to multitenant on Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/identity-platform/howto-convert-app-to-be-multi-tenant)
-* 
+* [Troubleshoot common problems adding or removing an application to Microsoft Entra ID](https://learn.microsoft.com/en-us/troubleshoot/azure/entra/entra-id/app-integration/troubleshoot-adding-apps#i-want-to-delete-an-application-but-the-delete-button-is-disabled)
+* [Unable to delete an application due to disabled Delete button](https://learn.microsoft.com/en-us/troubleshoot/azure/entra/entra-id/app-integration/unable-delete-app)
 
 ## Best Practices / Governance
 * https://learn.microsoft.com/en-us/entra/architecture/secure-best-practices
