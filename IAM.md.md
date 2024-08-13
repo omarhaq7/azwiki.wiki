@@ -11,6 +11,10 @@ https://techcommunity.microsoft.com/t5/microsoft-security-experts-blog/welcome-t
 ## Workload Identities
 * https://www.cloud-architekt.net/entra-workload-id-introduction-and-delegation/
 
+## Service Principals and App Registrations
+* [Convert single-tenant app to multitenant on Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/identity-platform/howto-convert-app-to-be-multi-tenant)
+* 
+
 ## Best Practices / Governance
 * https://learn.microsoft.com/en-us/entra/architecture/secure-best-practices
 * https://learn.microsoft.com/en-us/entra/fundamentals/users-default-permissions#restrict-member-users-default-permissions
