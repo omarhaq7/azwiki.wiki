@@ -55,6 +55,7 @@ https://learn.microsoft.com/en-us/azure/databricks/admin/users-groups/users
 ## KeyVault & Secrets Management
 **General**
 * https://learn.microsoft.com/en-us/azure/databricks/security/secrets/secret-scopes
+[Setting up Databricks Secrets with Azure Key Vault](https://www.grahamhindle.com/post/setting-up-databricks-secrets-with-azure-key-vault)
 
 **Service Principals**
 * [Manage service principals](https://learn.microsoft.com/en-us/azure/databricks/admin/users-groups/service-principals)
