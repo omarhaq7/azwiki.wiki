@@ -63,6 +63,11 @@ https://learn.microsoft.com/en-us/azure/databricks/admin/users-groups/users
 * https://learn.microsoft.com/en-us/azure/databricks/dev-tools/databricks-utils#--secrets-utility-dbutilssecrets
 * https://docs.databricks.com/en/dev-tools/databricks-utils.html (what is used underneath for secret scopes)
 
+**Misc**
+* https://stackoverflow.com/questions/71414233/create-azure-key-vault-backed-secret-scope-in-databricks-with-aad-token
+* https://learn.microsoft.com/en-us/answers/questions/768885/cannot-create-azure-key-vault-backed-databricks-se
+* https://learn.microsoft.com/en-us/azure/databricks/release-notes/product/2023/april#create-an-azure-key-vault-backed-secret-scope-with-a-service-principal
+
 # Storage & Tiering
 
 * https://learn.microsoft.com/en-us/azure/databricks/delta/history#--configure-data-retention-for-time-travel
