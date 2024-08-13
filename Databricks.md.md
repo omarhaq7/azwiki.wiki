@@ -53,7 +53,11 @@ https://learn.microsoft.com/en-us/azure/databricks/admin/users-groups/users
 [Azure Databricks API Made Easy: Using Azure Service Principal](https://medium.com/datalex/azure-databricks-api-made-easy-using-azure-service-principal-886eafe8d645)
 
 ## KeyVault & Secrets Management
+**General**
 * https://learn.microsoft.com/en-us/azure/databricks/security/secrets/secret-scopes
+
+**Service Principals**
+* [Manage service principals](https://learn.microsoft.com/en-us/azure/databricks/admin/users-groups/service-principals)
 
 **dbutils**
 * https://learn.microsoft.com/en-us/azure/databricks/dev-tools/databricks-utils#--secrets-utility-dbutilssecrets
