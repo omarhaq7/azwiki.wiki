@@ -152,6 +152,9 @@ Participate in workshops and demos to get hands-on experience with enterprise-cl
 ## VWAN Utilites
 * [Dump all vHUB route tables](https://github.com/dmauser/azure-virtualwan/tree/main/misc-cheatsheet#misc-commands-and-useful-tips-when-working-with-virtual-wan)
 
+## Known Issues
+* [vWAN vHub address space update issue](https://github.com/Azure/azure-powershell/issues/19568)
+
 
 ## Virtual WAN and ExpressRoute
 Focused on Azure's Virtual WAN service and ExpressRoute connections, these repos provide detailed guidance and examples.
