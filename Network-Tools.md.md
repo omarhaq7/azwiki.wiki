@@ -8,8 +8,15 @@
 ### VWAN Observability
 * [Monitoring, Metrics, and Alerts with Azure Virtual WAN - YouTube](https://www.youtube.com/watch?v=X1Zisq3Xt6Q)
 
-## Latency tools
-https://learn.microsoft.com/en-us/azure/networking/azure-network-latency?tabs=Americas%2CWestUS
+## Latency & performance tools
+> Network testing doing file transfers is not reccomended because that has dependency on storage and cannot tell if it is a network issue or a storage issue, not to mention most built-in copy tools (think Windows File Explorer drag and drop, Linux scp, rsync) use a single TCP stream, which won't get much throughput. Recommended approach is to test network throughput is to use at least 2 endpoints on each side and use a tool like
+[iPerf](https://iperf.fr/)
+or
+[NTTTCP](https://learn.microsoft.com/en-us/azure/virtual-network/virtual-network-bandwidth-testing?tabs=linux)
+(with NTTTCP preferred because iPerf has challenges hashing the multiple streams to different cores) with at least 100 threads/streams per client
+
+**Microsoft Latency Tool**
+* https://learn.microsoft.com/en-us/azure/networking/azure-network-latency?tabs=Americas%2CWestUS
 
 ## Subnetting tools
 * https://azure-subnet-copilot.vercel.app/ (subnet calculator)
