@@ -9,6 +9,11 @@ Learn how to export Azure cost management data with this tutorial:
 > 
 <img width="1255" alt="image" src="https://github.com/omarhaq7/azwiki/assets/116299060/01851b2d-db09-4197-9ea1-fda00365444d">
 
+## Budget Alerts
+* [Create a budget in the Azure portal](https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/tutorial-acm-create-budgets?tabs=psbudget#create-a-budget-in-the-azure-portal)
+
+**Creating Alerts at a Resource Group Scope**
+> If you want to create a budget for a resource group, ensure that you navigate to one first. You can navigate to a resource group by searching for Resource groups in the Azure portal search box. Then, select a resource group from the list. Afterward, the Budgets option is available in the menu.[Create a budget in the Azure portal](https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/tutorial-acm-create-budgets?tabs=psbudget#create-a-budget-in-the-azure-portal)
 
 ## FinOps Toolkit
 The FinOps Toolkit offers resources for managing financial operations in Azure, including Power BI dashboards, governance workbooks, and deployment resources:
