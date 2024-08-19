@@ -21,6 +21,8 @@ Azure OpenAI & Azure AI Search
 * https://arxiv.org/pdf/2403.08299.pdf
 
 # Machine Learning
+* [What are compute targets in Azure Machine Learning?](https://learn.microsoft.com/en-us/azure/machine-learning/concept-compute-target?view=azureml-api-1)
+* [Computes](https://learn.microsoft.com/en-us/azure/machine-learning/concept-azure-machine-learning-architecture?view=azureml-api-1#compute-targets)
 * [Manage and increase quotas and limits for resources with Azure Machine Learning](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-manage-quotas?view=azureml-api-2)
 
 ## Networking in Machine Learning Studio
