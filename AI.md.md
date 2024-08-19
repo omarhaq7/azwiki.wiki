@@ -57,5 +57,8 @@ https://learn.microsoft.com/en-us/azure/virtual-network/create-vm-accelerated-ne
 > When the Azure Container Registry for your workspace is behind a virtual network, it can't be used to directly build Docker images. Instead, configure your workspace to use a compute cluster or compute instance to build images. Currently there isn't a way to set the image build compute from the Azure portal. Use the Azure CLI or Python SDK. [Configure image builds](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-managed-network?view=azureml-api-2&tabs=portal#configure-image-builds)
 
 ## Automation / CLI
+**Github Repos**
+* [azureml-examples](https://github.com/Azure/azureml-examples/tree/main/cli/jobs)
+**CLI**
 * [az ml compute](https://learn.microsoft.com/en-us/cli/azure/ml/compute?view=azure-cli-latest)
 
