@@ -30,6 +30,9 @@ Azure OpenAI & Azure AI Search
 * https://learn.microsoft.com/en-us/azure/machine-learning/how-to-managed-network?view=azureml-api-2&tabs=azure-cli#managed-virtual-network-architecture
 * [Managed Virtual Network Architecture](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-managed-network?view=azureml-api-2&tabs=azure-cli#managed-virtual-network-architecture)
 
+> Note: The managed VNet is automatically provisioned when you create a compute instance. To reduce the wait time and avoid potential timeout errors, we recommend manually provisioning the managed network.
+[Manually provision a managed VNet](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-managed-network?view=azureml-api-2&tabs=azure-cli#manually-provision-a-managed-vnet)
+
 **General Networking**
 * [Secure Azure Machine Learning workspace resources using virtual networks (VNets)](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-network-security-overview?view=azureml-api-2)
 
