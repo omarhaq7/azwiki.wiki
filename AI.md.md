@@ -35,6 +35,7 @@ Azure OpenAI & Azure AI Search
 
 **General Networking**
 * [Secure Azure Machine Learning workspace resources using virtual networks (VNets)](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-network-security-overview?view=azureml-api-2)
+[Private endpoints that are currently supported](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-managed-network?view=azureml-api-2&tabs=portal#private-endpoints)
 
 **Accelerated Networking**
 * You can SSH/RDP into the VM from ML Studio and verify if accelerated networking is enabled: 
@@ -51,4 +52,7 @@ https://learn.microsoft.com/en-us/azure/virtual-network/create-vm-accelerated-ne
 
 ## Compute Targets
 * [Create or attach a compute target](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-train-with-custom-image?view=azureml-api-1#create-or-attach-a-compute-target)
+
+Image Builds
+> When the Azure Container Registry for your workspace is behind a virtual network, it can't be used to directly build Docker images. Instead, configure your workspace to use a compute cluster or compute instance to build images. Currently there isn't a way to set the image build compute from the Azure portal. Use the Azure CLI or Python SDK. [Configure image builds](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-managed-network?view=azureml-api-2&tabs=portal#configure-image-builds)
 
