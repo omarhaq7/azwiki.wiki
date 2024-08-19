@@ -35,17 +35,16 @@ Azure OpenAI & Azure AI Search
 
 **General Networking**
 * [Secure Azure Machine Learning workspace resources using virtual networks (VNets)](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-network-security-overview?view=azureml-api-2)
-[Private endpoints that are currently supported](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-managed-network?view=azureml-api-2&tabs=portal#private-endpoints)
+
+**DNS & Private Endpoints**
+* [Private endpoints that are currently supported](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-managed-network?view=azureml-api-2&tabs=portal#private-endpoints)
+* [How to use your workspace with a custom DNS server](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-custom-dns?view=azureml-api-2&tabs=azure-portal#dns-on-premises)
+* [Azure services DNS zone configuration for AI + Machine Learning](https://learn.microsoft.com/en-us/azure/private-link/private-endpoint-dns?view=azureml-api-2#ai--machine-learning)
 
 **Accelerated Networking**
 * You can SSH/RDP into the VM from ML Studio and verify if accelerated networking is enabled: 
 https://learn.microsoft.com/en-us/azure/virtual-network/create-vm-accelerated-networking-cli?tabs=linux#confirm-that-accelerated-networking-is-enabled
 <img width="507" alt="image" src="https://github.com/user-attachments/assets/2ef15b6a-ed53-4dae-ab0b-5dbc211f3773">
-
-
-**DNS & Private Endpoints**
-* [How to use your workspace with a custom DNS server](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-custom-dns?view=azureml-api-2&tabs=azure-portal#dns-on-premises)
-* [Azure services DNS zone configuration for AI + Machine Learning](https://learn.microsoft.com/en-us/azure/private-link/private-endpoint-dns?view=azureml-api-2#ai--machine-learning)
 
 ## Model Catalog
 * https://learn.microsoft.com/en-us/azure/machine-learning/concept-model-catalog?view=azureml-api-2
