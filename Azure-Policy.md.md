@@ -36,6 +36,10 @@ References
 **Tagging Specific Policies**
 * [Assign policy definitions for tag compliance](https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/tag-policies#policy-definitions)
 
+# Azure Policy & RBAC
+* [allowed-role-definitions](https://github.com/Azure/azure-policy/blob/master/samples/Authorization/allowed-role-definitions/azurepolicy.json)
+* [Restrict azure role assignment only to group by azure policy](https://stackoverflow.com/questions/74731506/restrict-azure-role-assignment-only-to-group-by-azure-policy)
+
 ## Workshops
 https://github.com/marckean/AzurePolicyWorkshop
 
