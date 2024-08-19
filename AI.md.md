@@ -36,6 +36,7 @@ Azure OpenAI & Azure AI Search
 **General Networking**
 * [Secure Azure Machine Learning workspace resources using virtual networks (VNets)](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-network-security-overview?view=azureml-api-2)
 * [Limitations](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-managed-network?view=azureml-api-2&tabs=portal#limitations)
+[Secure Your Machine Learning Workspace with Virtual Network](https://techcommunity.microsoft.com/t5/azure-networking-blog/secure-your-machine-learning-workspace-with-virtual-network/ba-p/4041901)
 
 **DNS & Private Endpoints**
 * [Private endpoints that are currently supported](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-managed-network?view=azureml-api-2&tabs=portal#private-endpoints)
