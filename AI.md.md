@@ -26,6 +26,10 @@ Azure OpenAI & Azure AI Search
 * [Manage and increase quotas and limits for resources with Azure Machine Learning](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-manage-quotas?view=azureml-api-2)
 
 ## Networking in Machine Learning Studio
+**Managed VNet**
+* https://learn.microsoft.com/en-us/azure/machine-learning/how-to-managed-network?view=azureml-api-2&tabs=azure-cli#managed-virtual-network-architecture
+* [Managed Virtual Network Architecture](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-managed-network?view=azureml-api-2&tabs=azure-cli#managed-virtual-network-architecture)
+
 **General Networking**
 * [Secure Azure Machine Learning workspace resources using virtual networks (VNets)](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-network-security-overview?view=azureml-api-2)
 
