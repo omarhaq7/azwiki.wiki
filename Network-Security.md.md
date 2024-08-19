@@ -149,6 +149,11 @@ https://www.microsoft.com/insidetrack/blog/enhancing-microsofts-security-posture
 * [Azure Firewall Policy Analytics](https://learn.microsoft.com/en-us/azure/firewall/policy-analytics)
 * [Exploring Azure Firewall Policy Analytics](https://techcommunity.microsoft.com/t5/azure-network-security-blog/exploring-azure-firewall-policy-analytics/ba-p/3615924)
 
+**Packet Captures**
+* [Invoke-AzFirewallPacketCapture](https://learn.microsoft.com/en-us/powershell/module/az.network/invoke-azfirewallpacketcapture?view=azps-12.2.0)
+* [Azure Firewalls - Packet Capture - REST API](https://learn.microsoft.com/en-us/rest/api/firewall/azure-firewalls/packet-capture?view=rest-firewall-2024-01-01&tabs=HTTP)
+* [AzureFirewallPacketCapture - Example](https://learn.microsoft.com/en-us/rest/api/firewall/azure-firewalls/packet-capture?view=rest-firewall-2024-01-01&tabs=HTTP#examples)
+
 ## Tag based policy
 ### Illumio
 https://techcommunity.microsoft.com/t5/azure-network-security-blog/part-1-managing-network-rules-by-using-azure-tags-with-illumio/ba-p/3940905
