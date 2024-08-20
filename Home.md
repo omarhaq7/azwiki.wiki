@@ -14,9 +14,17 @@ Welcome to the Azure Cloud Architecture Wiki. This wiki aims to provide insights
 
 <details>
 <summary><b>Compute</b></summary>
-<p>In this section, we explore Azure services related to computing resources.</p>
+<p>In this section, we explore Azure services related to computing resources.
 
 <blockquote>
+
+<details>
+<summary>Virtualization Summary</summary>
+<ul>
+  <li><a href="Virtualization.md">Virtualization Summary</a></li>
+</ul>
+</details>
+
 <details>
 <summary>Virtual Machines (VMs)</summary>
 <ul>
