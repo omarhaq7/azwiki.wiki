@@ -8,6 +8,8 @@
 
 > Example: $ az vmss show --resource-group <rgname> --name <name> --query "singlePlacementGroup"
 false
+> To change via CLI: az vmss update --set {propertyPath}={value}
+> Also be sure to enable overprovisioning
 
 **Converting an existing scale set to span multiple placement groups**
 * [Converting an existing scale set to span multiple placement groups](https://learn.microsoft.com/en-us/azure/virtual-machine-scale-sets/virtual-machine-scale-sets-placement-groups#converting-an-existing-scale-set-to-span-multiple-placement-groups)
