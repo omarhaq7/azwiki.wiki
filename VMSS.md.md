@@ -10,4 +10,4 @@
 false
 
 **Converting an existing scale set to span multiple placement groups**
-* [Converting an existing scale set to span multiple placement groups](Converting an existing scale set to span multiple placement groups)
+* [Converting an existing scale set to span multiple placement groups](https://learn.microsoft.com/en-us/azure/virtual-machine-scale-sets/virtual-machine-scale-sets-placement-groups#converting-an-existing-scale-set-to-span-multiple-placement-groups)
