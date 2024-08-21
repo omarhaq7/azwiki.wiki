@@ -8,3 +8,6 @@
 
 > Example: $ az vmss show --resource-group <rgname> --name <name> --query "singlePlacementGroup"
 false
+
+**Converting an existing scale set to span multiple placement groups**
+* [Converting an existing scale set to span multiple placement groups](Converting an existing scale set to span multiple placement groups)
