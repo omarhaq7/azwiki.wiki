@@ -32,9 +32,14 @@
 **Agent Security**
 * [agent-security-and-permissions](https://learn.microsoft.com/en-us/azure/azure-arc/servers/security-overview#agent-security-and-permissions)
 
-## Patch Management
+## Governance & Patch Management
+**Patching**
 * [Automate your patching using Azure Arc and Azure Automation](https://techcommunity.microsoft.com/t5/manufacturing/automate-your-patching-using-azure-arc-and-azure-automation/ba-p/3214141)
 * [Patch management for your hybrid resources](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/scenarios/hybrid/arc-enabled-servers/eslz-management-and-monitoring-arc-server#patch-management-for-your-hybrid-resources)
+
+**Azure Machine Configuration**
+* [Understanding Azure Machine Configuration](https://learn.microsoft.com/en-us/azure/governance/machine-configuration/overview)
+[How to develop a custom machine configuration package](https://learn.microsoft.com/en-us/azure/governance/machine-configuration/how-to/develop-custom-package/overview)
 
 **SQL Specific**
 * [Automated Patching for SQL Server on Azure virtual machines](https://learn.microsoft.com/en-us/azure/azure-sql/virtual-machines/windows/automated-patching?view=azuresql)
