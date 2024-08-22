@@ -5,10 +5,12 @@
 [Tutorial: Ingest and query monitoring data in Azure Data Explorer](https://learn.microsoft.com/en-us/azure/data-explorer/ingest-data-no-code?tabs=diagnostic-metrics)
 [Observability using ADX](https://techcommunity.microsoft.com/t5/azure-data-explorer-blog/observability-using-adx/ba-p/3710805)
 
-
 ## Queries
 * [Best practices for Kusto Query Language queries](https://learn.microsoft.com/en-us/azure/data-explorer/kusto/query/best-practices)
 * [Query sample data](https://learn.microsoft.com/en-us/azure/data-explorer/web-query-data)
+
+## Alerting
+* [Azure Data Explorer: Condition-based Alerting Framework](https://github.com/olafwrieden/azure-data-explorer-condition-based-alerting)
 
 ## Misc
 * [Azure Data Explorer Sink for Serilog](https://www.saguiitay.com/projects/projects-serilog-sinks-azuredataexplorer/)
