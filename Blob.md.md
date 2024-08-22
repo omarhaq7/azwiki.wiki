@@ -42,8 +42,8 @@
 * [immutable-blobs](https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/immutable-blobs-inside-azure-storage-worm/ba-p/3843611)
 
 # Archiving Lifecycle & Access Tiers
-## General Best Practices for Archiving & Tiering
-[olafwrieden-azure-data-archiving-practices](https://github.com/olafwrieden/azure-data-archiving-practices)
+## General Best Practices
+* [olafwrieden-azure-data-archiving-practices](https://github.com/olafwrieden/azure-data-archiving-practices)
 
 ## Lifecycle Policies
 * [Configure a lifecycle management policy](https://learn.microsoft.com/en-us/azure/storage/blobs/lifecycle-management-policy-configure?tabs=azure-portal)
