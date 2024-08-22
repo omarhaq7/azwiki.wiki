@@ -36,24 +36,26 @@
 * [Estimate the cost of archiving data](https://learn.microsoft.com/en-us/azure/storage/blobs/archive-cost-estimation)
 * [Estimation scenario template](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fazure.github.io%2FStorage%2Fdocs%2Fbackup-and-archive%2Fazure-archive-storage-cost-estimation%2Fazure-archive-storage-cost-estimation.xlsx&wdOrigin=BROWSELINK)
 
-# Archiving Lifecycle & Access Tiers
-[Configure a lifecycle management policy](https://learn.microsoft.com/en-us/azure/storage/blobs/lifecycle-management-policy-configure?tabs=azure-portal)
-[Best practices for using blob access tiers](https://learn.microsoft.com/en-us/azure/storage/blobs/access-tiers-best-practices)
 ## Blob Security
 * https://learn.microsoft.com/en-us/azure/storage/common/infrastructure-encryption-enable?tabs=portal
 **Immutable Blobs**
 * [immutable-blobs](https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/immutable-blobs-inside-azure-storage-worm/ba-p/3843611)
 
-**Best Practices**
+# Archiving Lifecycle & Access Tiers
+## General Best Practices for Archiving & Tiering
 [olafwrieden-azure-data-archiving-practices](https://github.com/olafwrieden/azure-data-archiving-practices)
+
+## Lifecycle Policies
+* [Configure a lifecycle management policy](https://learn.microsoft.com/en-us/azure/storage/blobs/lifecycle-management-policy-configure?tabs=azure-portal)
+* [Optimize costs by automatically managing the data lifecycle](https://learn.microsoft.com/en-us/azure/storage/blobs/lifecycle-management-overview)
 
 ## Tiering & Lifecycle Policies
 * [Best practices for using blob access tiers](https://learn.microsoft.com/en-us/azure/storage/blobs/access-tiers-best-practices)
 * [Set Blob Tier](https://learn.microsoft.com/en-us/rest/api/storageservices/set-blob-tier?tabs=microsoft-entra-id)
 * [Archive blobs on upload](https://learn.microsoft.com/en-us/azure/storage/blobs/archive-blob?tabs=azure-portal#archive-blobs-on-upload)
+* * [Best practices for using blob access tiers](https://learn.microsoft.com/en-us/azure/storage/blobs/access-tiers-best-practices)
 
-**Lifecycle Policies**
-* [Optimize costs by automatically managing the data lifecycle](https://learn.microsoft.com/en-us/azure/storage/blobs/lifecycle-management-overview)
+
 
 # ADLS
 ## Best Practices
