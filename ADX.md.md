@@ -12,5 +12,10 @@
 ## Alerting
 * [Azure Data Explorer: Condition-based Alerting Framework](https://github.com/olafwrieden/azure-data-explorer-condition-based-alerting)
 
+## Microhacks & Labs
+* [azure-kusto-microhack1](https://github.com/Azure/azure-kusto-microhack1)
+* [azure-kusto-microhack2](https://github.com/Azure/azure-kusto-microhack2)
+* [azure-kusto-microhack3](https://github.com/Azure/azure-kusto-microhack3)
+
 ## Misc
 * [Azure Data Explorer Sink for Serilog](https://www.saguiitay.com/projects/projects-serilog-sinks-azuredataexplorer/)
