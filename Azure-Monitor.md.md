@@ -8,6 +8,7 @@ https://github.com/peterbax117/azure-sas-token-expiration-alert
 ## Monitoring Agent
 ### General
 * https://learn.microsoft.com/en-us/azure/azure-monitor/agents/azure-monitor-agent-manage?tabs=azure-portal
+* [Revolutionizing log collection with Azure Monitor Agent](https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/revolutionizing-log-collection-with-azure-monitor-agent/ba-p/4218129)
 
 ### MMA Retirement
 * https://learn.microsoft.com/en-us/azure/azure-monitor/agents/azure-monitor-agent-migration
