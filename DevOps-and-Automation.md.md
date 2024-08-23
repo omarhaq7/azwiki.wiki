@@ -30,9 +30,14 @@
 
 ## SDKs & Code Samples
 * [Azure developer documentation](https://learn.microsoft.com/en-us/azure/developer/)
+
+**Python**
 * [python-azure-sdk-overview](https://learn.microsoft.com/en-us/azure/developer/python/sdk/azure-sdk-overview)
 * [python code samples](https://github.com/Azure-Samples/azure-samples-python-management/tree/main/samples)
 - https://github.com/manicminer/hamilton (light weight package for GO / GraphAPI)
+
+**JavaScript**
+* [Azure SDK for JavaScript](https://azure.github.io/azure-sdk-for-js/)
 
 ## Postman
 - [Postman Configuration Example on Azure](https://github.com/microsoft/MTC_AzurePolicySamples/tree/master/Lab1#lab-1--configure-services-and-use-postman)
