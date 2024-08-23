@@ -23,13 +23,28 @@
 **Metrics in AFD**
 * [Metrics](https://learn.microsoft.com/en-us/azure/frontdoor/front-door-diagnostics?pivot=front-door-standard-premium&pivots=front-door-standard-premium#metrics)
 
-## AFD Security & WAF
+## WAF
+**General Docs**
+* [Web Application Firewall documentation](https://learn.microsoft.com/en-us/azure/web-application-firewall/)
 * https://learn.microsoft.com/en-us/azure/web-application-firewall/afds/waf-front-door-geo-filtering
 * https://techcommunity.microsoft.com/t5/azure-network-security-blog/a-closer-look-at-azure-waf-s-data-masking-capabilities-for-azure/ba-p/4167558
 * [Configure web application firewall exclusion lists](https://learn.microsoft.com/en-us/azure/web-application-firewall/afds/waf-front-door-exclusion-configure?pivots=portal)
 
 **WAF Logs**
 * [WAF logs](https://learn.microsoft.com/en-us/azure/web-application-firewall/afds/waf-front-door-monitor?pivots=front-door-standard-premium#waf-logs)
+
+**Tuning Guide**
+* [Tune Azure Web Application Firewall for Azure Front Door](https://learn.microsoft.com/en-us/azure/web-application-firewall/afds/waf-front-door-tuning?pivots=front-door-standard-premium)
+
+**Anomaly Scoring**
+* [Anomaly scoring](https://learn.microsoft.com/en-us/azure/web-application-firewall/afds/waf-front-door-drs?tabs=drs21#anomaly-scoring-mode)
+* [Managed Rule Set on Azure WAF for Front Door Premium & Anomaly Scoring Deep Dive](https://techcommunity.microsoft.com/t5/azure-network-security-blog/new-managed-rule-set-on-azure-waf-for-front-door-premium/ba-p/2628959#:~:text=Anomaly%20Scoring%20Mode%20Previous%20versions%20of%20the%20managed,or%20redirect%29%20and%20no%20further%20rules%20are%20processed.)
+
+**WAF FAQs**
+* [Frequently asked questions for Azure Web Application Firewall on Azure Front Door Service](https://learn.microsoft.com/en-us/azure/web-application-firewall/afds/waf-faq#what-content-types-does-waf-support-)
+
+**Core Ruleset Source Code**
+* [Core Ruleset](https://github.com/coreruleset/coreruleset/tree/main/rules)
 
 ## Well-Architected & Best practices
 https://learn.microsoft.com/en-us/azure/frontdoor/best-practices
