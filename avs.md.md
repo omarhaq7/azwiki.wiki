@@ -25,12 +25,20 @@
 
 # Architecture
 ## Networking
+
+**General**
 * [Azure VMware Solution landing zone accelerator network design guide](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/scenarios/azure-vmware/network-design-guide-intro)
 * https://github.com/Azure/Enterprise-Scale-for-AVS/tree/main/BrownField/Networking
 * https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/scenarios/azure-vmware/network-design-guide-intro
 * [Azure VMware Solution networking - Azure Solution Ideas | Microsoft Learn](https://learn.microsoft.com/en-us/azure/architecture/solution-ideas/articles/azure-vmware-solution-foundation-networking#architecture)
 * [Concept - Internet connectivity design considerations - Azure VMware Solution | Microsoft Learn](https://learn.microsoft.com/en-us/azure/azure-vmware/concepts-design-public-internet-access)
 * [Configure a site-to-site VPN in vWAN for Azure VMware Solution - Azure VMware Solution | Microsoft Learn](https://learn.microsoft.com/en-us/azure/azure-vmware/configure-site-to-site-vpn-gateway)
+
+**Internet Connectivity**
+* [Internet connectivity design considerations](https://learn.microsoft.com/en-us/azure/azure-vmware/architecture-design-public-internet-access)
+
+**Checklist**
+* [Networking planning checklist for Azure VMware Solution](https://learn.microsoft.com/en-us/azure/azure-vmware/tutorial-network-checklist)
 
 **VWAN Scenarios**
 * [Dual-region deployments using Secure Virtual WAN Hub with Routing-Intent without Global Reach](https://techcommunity.microsoft.com/t5/itops-talk-blog/dual-region-deployments-using-secure-virtual-wan-hub-with/ba-p/4172591)
