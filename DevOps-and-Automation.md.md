@@ -23,7 +23,10 @@
 ## REST API Specifications
 * https://github.com/Azure/azure-rest-api-specs/tree/2405b7ed0c5c9170995121e0b436504657688b7c/specification
 * [azure-rest-api-specs](https://github.com/Azure/azure-rest-api-specs)
-* [AKS Example for Maintenance](https://nam06.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgithub.com%2FAzure%2Fazure-rest-api-specs%2Fblob%2F2405b7ed0c5c9170995121e0b436504657688b7c%2Fspecification%2Fcontainerservice%2Fresource-manager%2FMicrosoft.ContainerService%2Faks%2Fpreview%2F2023-08-02-preview%2FmanagedClusters.json%23L4003&data=05%7C02%7Comarhaq%40microsoft.com%7Cd8e4a9f13f0c4678d7e408dc60023ce5%7C72f988bf86f141af91ab2d7cd011db47%7C1%7C0%7C638490809935810536%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&sdata=Phobq%2Bh1a8wRjbshdFdWlZAXtAw4KsXyD3%2FVZLjivKM%3D&reserved=0)
+* [specifications](https://github.com/Azure/azure-rest-api-specs/tree/2405b7ed0c5c9170995121e0b436504657688b7c/specification)
+
+**AKS Example**
+* [AKS Example for Maintenance](https://github.com/Azure/azure-rest-api-specs/blob/2405b7ed0c5c9170995121e0b436504657688b7c/specification/containerservice/resource-manager/Microsoft.ContainerService/aks/preview/2023-08-02-preview/managedClusters.json#L4003)
 
 ## SDKs & Code Samples
 * [Azure developer documentation](https://learn.microsoft.com/en-us/azure/developer/)
