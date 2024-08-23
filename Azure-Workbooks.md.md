@@ -1,5 +1,5 @@
 ## General Workbook Repos
-https://github.com/Azure/Microsoft-Defender-for-Cloud/tree/main/Workbooks#contributing
+* https://github.com/Azure/Microsoft-Defender-for-Cloud/tree/main/Workbooks#contributing
 
 ## Use-case specific
 ### Network Security
@@ -9,3 +9,6 @@ https://github.com/Azure/Microsoft-Defender-for-Cloud/tree/main/Workbooks#contri
 ### Security
 * https://github.com/Azure/Microsoft-Defender-for-Cloud/tree/main/Workbooks/WellArchitected%20Framework%20Security
 * https://github.com/Azure/Microsoft-Defender-for-Cloud/tree/main/Workbooks/Azure%20Security%20Benchmark%20v3
+
+## Automation with Logic Apps
+* [Automating Azure Workbook Queries with Azure Logic Apps](https://techcommunity.microsoft.com/t5/fasttrack-for-azure/automating-azure-workbook-queries-with-azure-logic-apps/ba-p/3728513)
