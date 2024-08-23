@@ -17,6 +17,9 @@
 * https://learn.microsoft.com/en-us/azure/frontdoor/standard-premium/how-to-reports?tabs=traffic-by-domain#how-to-access-reports
 * https://learn.microsoft.com/en-us/azure/frontdoor/standard-premium/how-to-reports?tabs=traffic-by-domain
 
+**Useful Kusto Queries for AFD**
+* [Useful Kusto Queries for Azure Frontdoor WAF Logs](https://mikestephenson.me/2021/11/26/useful-kusto-queries-for-azure-frontdoor-waf-logs/)
+
 **Metrics in AFD**
 * [Metrics](https://learn.microsoft.com/en-us/azure/frontdoor/front-door-diagnostics?pivot=front-door-standard-premium&pivots=front-door-standard-premium#metrics)
 
