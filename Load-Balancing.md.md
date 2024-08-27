@@ -47,8 +47,8 @@
 * [Core Ruleset](https://github.com/coreruleset/coreruleset/tree/main/rules)
 
 ## Well-Architected & Best practices
-https://learn.microsoft.com/en-us/azure/frontdoor/best-practices
-https://learn.microsoft.com/en-us/azure/well-architected/service-guides/azure-front-door
+* https://learn.microsoft.com/en-us/azure/frontdoor/best-practices
+* https://learn.microsoft.com/en-us/azure/well-architected/service-guides/azure-front-door
 
 ## Billing
 https://learn.microsoft.com/en-us/azure/frontdoor/billing
