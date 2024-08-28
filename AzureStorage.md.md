@@ -75,6 +75,9 @@
 * [Choose an Azure solution for data transfer](https://learn.microsoft.com/en-us/azure/storage/common/storage-choose-data-transfer-solution?toc=%2Fazure%2Fstorage%2Fblobs%2Ftoc.json&bc=%2Fazure%2Fstorage%2Fblobs%2Fbreadcrumb%2Ftoc.json)
 [Azure Storage Mover](https://learn.microsoft.com/en-us/azure/storage-mover/)
 
+**Express Route Local**
+* [ExpressRoute Local](https://learn.microsoft.com/en-us/azure/expressroute/expressroute-faqs#what-is-expressroute-local)
+
 **Azure Databox**
 * [Azure Data Box for data transfer](https://azure.microsoft.com/en-us/products/databox/data/)
 
