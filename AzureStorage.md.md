@@ -55,8 +55,28 @@
 * [Archive blobs on upload](https://learn.microsoft.com/en-us/azure/storage/blobs/archive-blob?tabs=azure-portal#archive-blobs-on-upload)
 * * [Best practices for using blob access tiers](https://learn.microsoft.com/en-us/azure/storage/blobs/access-tiers-best-practices)
 
-
-
 # ADLS
 ## Best Practices
 [Best practices for using Azure Data Lake Storage Gen2](https://learn.microsoft.com/en-us/azure/storage/blobs/data-lake-storage-best-practices)
+
+# Storage Migration
+## General
+* [Azure Storage migration overview](https://learn.microsoft.com/en-us/azure/storage/common/storage-migration-overview?toc=%2Fazure%2Fstorage%2Fblobs%2Ftoc.json&bc=%2Fazure%2Fstorage%2Fblobs%2Fbreadcrumb%2Ftoc.json)
+
+**Migration Tools**
+* [Migration tools comparison](https://learn.microsoft.com/en-us/azure/storage/solution-integration/validated-partners/data-management/migration-tools-comparison#overview-comparison)
+
+**Storage Solution Decision Tree**
+* https://learn.microsoft.com/en-us/azure/storage/common/storage-migration-overview?toc=%2Fazure%2Fstorage%2Fblobs%2Ftoc.json&bc=%2Fazure%2Fstorage%2Fblobs%2Fbreadcrumb%2Ftoc.json#choose-a-target-storage-service
+
+![image](https://github.com/user-attachments/assets/a43b8e69-989a-4048-84cc-80522b09cfa9)
+
+## Data Transfer Tools
+* [Choose an Azure solution for data transfer](https://learn.microsoft.com/en-us/azure/storage/common/storage-choose-data-transfer-solution?toc=%2Fazure%2Fstorage%2Fblobs%2Ftoc.json&bc=%2Fazure%2Fstorage%2Fblobs%2Fbreadcrumb%2Ftoc.json)
+[Azure Storage Mover](https://learn.microsoft.com/en-us/azure/storage-mover/)
+
+**Storage Mover & Data Box**
+* [Using Azure Storage Mover and Azure Data Box](https://learn.microsoft.com/en-us/azure/storage-mover/service-overview#using-azure-storage-mover-and-azure-data-box)
+
+
+# Azure Files & Azure NetApp Files
