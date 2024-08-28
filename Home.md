@@ -85,7 +85,7 @@ Welcome to the Azure Cloud Architecture Wiki. This wiki aims to provide insights
 <summary><b>Storage</b></summary>
 <p>In this section, we explore Azure services related to storage solutions on Azure</p>
 <ul>
-  <li><a href="Storage.md">Storage Overview</a></li>
+  <li><a href="AzureStorage.md">Azure Storage</a></li>
   <li><a href="Blob.md">Azure Blob Storage</a></li>
   <li><a href="Disks.md">Disks</a></li>
 </ul>
