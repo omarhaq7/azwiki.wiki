@@ -35,7 +35,7 @@
 **Required Roles & Permissions**
 * [Azure Connected Machine Onboarding](https://learn.microsoft.com/en-us/azure/role-based-access-control/built-in-roles/management-and-governance#azure-connected-machine-onboarding)
 * [Azure Connected Machine Resource Administrator](https://learn.microsoft.com/en-us/azure/role-based-access-control/built-in-roles/management-and-governance#azure-connected-machine-resource-administrator)
-**Patching Specific** [Scheduled Patching Contributor](https://learn.microsoft.com/en-us/azure/role-based-access-control/built-in-roles/management-and-governance#scheduled-patching-contributor)
+* **Patching Specific** [Scheduled Patching Contributor](https://learn.microsoft.com/en-us/azure/role-based-access-control/built-in-roles/management-and-governance#scheduled-patching-contributor)
 
 * [Roles and permissions in Azure Update Manager](https://learn.microsoft.com/en-us/azure/update-manager/roles-permissions#scheduled-patching-maintenance-configuration-related-permissions)
 
