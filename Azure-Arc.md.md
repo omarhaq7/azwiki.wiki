@@ -23,14 +23,21 @@
 **General**
 * [Onboard to Azure Arc with Security in Mind](https://techcommunity.microsoft.com/t5/security-compliance-and-identity/onboard-to-azure-arc-with-security-in-mind/ba-p/4114267)
 
-**IAM**
-* [Identity and access management for Azure Arc-enabled servers](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/scenarios/hybrid/arc-enabled-servers/eslz-identity-and-access-management)
-
 **Remote Access**
 * [Configuration and remote access](https://learn.microsoft.com/en-us/azure/azure-arc/servers/security-machine-configuration#windows-admin-center)
 
 **Agent Security**
 * [agent-security-and-permissions](https://learn.microsoft.com/en-us/azure/azure-arc/servers/security-overview#agent-security-and-permissions)
+
+## IAM
+* [Identity and access management for Azure Arc-enabled servers](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/scenarios/hybrid/arc-enabled-servers/eslz-identity-and-access-management)
+
+**Required Roles & Permissions**
+* [Azure Connected Machine Onboarding](https://learn.microsoft.com/en-us/azure/role-based-access-control/built-in-roles/management-and-governance#azure-connected-machine-onboarding)
+* [Azure Connected Machine Resource Administrator](https://learn.microsoft.com/en-us/azure/role-based-access-control/built-in-roles/management-and-governance#azure-connected-machine-resource-administrator)
+**Patching Specific** [Scheduled Patching Contributor](https://learn.microsoft.com/en-us/azure/role-based-access-control/built-in-roles/management-and-governance#scheduled-patching-contributor)
+
+* [Roles and permissions in Azure Update Manager](https://learn.microsoft.com/en-us/azure/update-manager/roles-permissions#scheduled-patching-maintenance-configuration-related-permissions)
 
 ## Governance & Patch Management
 **Patching**
