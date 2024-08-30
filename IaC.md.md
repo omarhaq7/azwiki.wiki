@@ -1,3 +1,10 @@
+# Templates (ARM & BICEP)
+* https://learn.microsoft.com/en-us/azure/templates/
+
+**ARM Template References**
+* [microsoft.authorization](https://learn.microsoft.com/en-us/azure/templates/microsoft.authorization/roleassignments?pivots=deployment-language-arm-template)
+
+# Terraform
 ## Repos
 * https://github.com/jakewalsh90/Terraform-Azure/tree/main
 * https://github.com/jakewalsh90/Terraform-Tips/tree/main
