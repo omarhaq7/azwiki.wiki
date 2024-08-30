@@ -1,3 +1,10 @@
+# Azure Security Fundementals
+## Key & Secret Rotation Best Practices
+* [Automate the rotation of a secret for resources that have two sets of authentication credentials](https://learn.microsoft.com/en-us/azure/key-vault/secrets/tutorial-rotation-dual?tabs=azure-cli)
+
+# KeyVault
+* https://github.com/shibayan/keyvault-acmebot (cert generator & manager)
+
 # Defender for Cloud
 ## Overview
 * https://learn.microsoft.com/en-us/azure/defender-for-cloud/critical-assets-protection
