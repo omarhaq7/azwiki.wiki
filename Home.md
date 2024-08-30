@@ -10,6 +10,10 @@ Welcome to the Azure Cloud Architecture Wiki. This wiki aims to provide insights
     - [Tenant and Subscription Management](Tenant-and-Subscription-Management.md)
     - [Identity and Access Management (IAM)](Identity-and-Access-Management.md)
 
+** Resource Providers**
+* [ARM](https://learn.microsoft.com/en-us/azure/azure-resource-manager/)
+* [Resource providers for Azure services](https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/azure-services-resource-providers)
+
 </details>
 
 <details>
