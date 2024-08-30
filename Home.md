@@ -162,7 +162,7 @@ Containers and microservices are foundational to modern application development 
 - [Cost Management](Cost-Management.md)
 
 **Resource Management (Management Groups & Subscriptions)**
-* [Subscription Management](ResourceManagement.md.md)
+* [Resource Management](ResourceManagement.md)
 
 **Operational Excellence**
 - [Azure Resource Graph](Azure-Resource-Graph-Queries.md)
