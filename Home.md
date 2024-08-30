@@ -137,7 +137,6 @@ Containers and microservices are foundational to modern application development 
 
 **Security Foundations**
 * [Security](Security.md)
-* [Keyvault](keyvault.md)
 
 **Governance and Compliance**
 * [Governance and Compliance](Governance-and-Compliance.md)
