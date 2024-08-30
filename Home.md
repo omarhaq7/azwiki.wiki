@@ -191,7 +191,7 @@ Containers and microservices are foundational to modern application development 
 - [DevOps and Automation](DevOps-and-Automation.md)
 - [Azure CLI](azure-cli.md)
 * [REST API Examples](API-Examples.md)
-- [Terraform](Terraform.md)
+- [IaC](IaC.md)
 
 </details>
 
