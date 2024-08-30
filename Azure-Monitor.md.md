@@ -2,6 +2,9 @@
 https://github.com/peterbax117/azure-sas-token-expiration-alert
 
 # Azure Monitor
+## Supported Metrics
+* [Supported metrics and log categories by resource type](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/supported-metrics/metrics-index#supported-metrics-and-log-categories-by-resource-type)
+
 ## Data Collection Rules
 * https://learn.microsoft.com/en-us/azure/azure-monitor/agents/data-collection-rule-azure-monitor-agent?tabs=portal
 
