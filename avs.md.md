@@ -43,6 +43,11 @@
 **VWAN Scenarios**
 * [Dual-region deployments using Secure Virtual WAN Hub with Routing-Intent without Global Reach](https://techcommunity.microsoft.com/t5/itops-talk-blog/dual-region-deployments-using-secure-virtual-wan-hub-with/ba-p/4172591)
 
+**VWAN with Routing Intent**
+* [Transit connectivity between ExpressRoute circuits with routing intent](https://learn.microsoft.com/en-us/azure/virtual-wan/how-to-routing-policies#expressroute)
+> 
+![image](https://github.com/user-attachments/assets/8debeba3-a273-4f4d-aa58-dab50fbb8247)
+
 ## Authentication
 * [Concepts - Identity and access - Azure VMware Solution | Microsoft Learn](https://learn.microsoft.com/en-us/azure/azure-vmware/concepts-identity)
 * [vSphere 8.0 Update 2: Federated Authentication with Azure Active Directory | VMware](https://core.vmware.com/resource/vCenterAzureADFederation?check_logged_in=1#Intro)
