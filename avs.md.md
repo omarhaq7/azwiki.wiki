@@ -45,8 +45,10 @@
 
 **VWAN with Routing Intent**
 * [Transit connectivity between ExpressRoute circuits with routing intent](https://learn.microsoft.com/en-us/azure/virtual-wan/how-to-routing-policies#expressroute)
-> 
-![image](https://github.com/user-attachments/assets/8debeba3-a273-4f4d-aa58-dab50fbb8247)
+
+> ⚠️ **Important:** 
+>
+> ![image](https://github.com/user-attachments/assets/8debeba3-a273-4f4d-aa58-dab50fbb8247)
 
 ## Authentication
 * [Concepts - Identity and access - Azure VMware Solution | Microsoft Learn](https://learn.microsoft.com/en-us/azure/azure-vmware/concepts-identity)
