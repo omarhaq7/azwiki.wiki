@@ -67,7 +67,10 @@ Unsupported resources include:
 * NAT Gateway.
 
 ## WAF
+
+**General Resources**
 - [WAF Post Deployment Practices](https://techcommunity.microsoft.com/t5/azure-network-security-blog/azure-waf-post-deployment-check-best-practices/ba-p/3932724)
+* [WAF Resources](https://github.com/Azure/Azure-Network-Security/tree/master/Azure%20WAF)
 
 ## Network Security Groups (NSGs)
 NSGs help you filter network traffic to and from Azure resources in an Azure Virtual Network (VNet).
