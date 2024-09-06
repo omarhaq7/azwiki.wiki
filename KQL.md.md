@@ -3,7 +3,7 @@
 * [Azure Monitor Log Analytics tables ](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/aacaudit)
 
 # Compute
-**Log Analytics Tables**
+**Log Analytics Tables for VMs**
 * [VMComputer](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/VMComputer)
 
 # Storage
