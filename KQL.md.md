@@ -1,3 +1,7 @@
+# Compute
+**Log Analytics Tables**
+[VMComputer](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/VMComputer)
+
 # Storage
 ## Blob
 ```kql
