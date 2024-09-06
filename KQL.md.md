@@ -4,7 +4,7 @@
 
 # Compute
 **Log Analytics Tables for VMs**
-* [VMComputer](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/VMComputer)
+* [VMComputer](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/VMComputer) **Note: requires dependency map to be enabled when turning on VM insights**
 * [Compute Resource Type](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/microsoft-compute_virtualmachines)
 
 # Storage
