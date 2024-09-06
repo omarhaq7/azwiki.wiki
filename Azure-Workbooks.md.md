@@ -1,5 +1,13 @@
+## General Docs
+* [Query data across Log Analytics workspaces, applications, and resources in Azure Monitor](https://learn.microsoft.com/en-us/azure/azure-monitor/logs/cross-workspace-query)
+* [Correlate data in Azure Data Explorer and Azure Resource Graph with data in a Log Analytics workspace](https://learn.microsoft.com/en-us/azure/azure-monitor/logs/azure-monitor-data-explorer-proxy)
+
+**Compute Specific Workbooks**
+* * [Create interactive reports with VM insights workbooks](https://learn.microsoft.com/en-us/azure/azure-monitor/vm/vminsights-workbooks)
+
 ## General Workbook Repos
 * https://github.com/Azure/Microsoft-Defender-for-Cloud/tree/main/Workbooks#contributing
+* https://github.com/microsoft/Application-Insights-Workbooks/tree/master/Workbooks
 
 ## Use-case specific
 ### Network Security
