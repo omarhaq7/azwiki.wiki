@@ -5,6 +5,7 @@
 # Compute
 **Log Analytics Tables for VMs**
 * [VMComputer](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/VMComputer)
+* [Compute Resource Type](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/microsoft-compute_virtualmachines)
 
 # Storage
 ## Blob
