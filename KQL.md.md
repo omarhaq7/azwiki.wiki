@@ -1,6 +1,10 @@
+# General 
+**Log Analytics tables**
+* [Azure Monitor Log Analytics tables ](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/aacaudit)
+
 # Compute
 **Log Analytics Tables**
-[VMComputer](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/VMComputer)
+* [VMComputer](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/VMComputer)
 
 # Storage
 ## Blob
