@@ -29,3 +29,7 @@ StorageBlobLogs
 AzureDiagnostics
 | where ResourceProvider == "MICROSOFT.NETWORK" and Category == "ApplicationGatewayFirewallLog"
 ```
+
+# RBAC
+`authorizationresources
+| where type == "microsoft.authorization/roleassignments" and properties.principalId == <GUID>`
