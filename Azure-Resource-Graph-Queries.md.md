@@ -128,6 +128,23 @@ Resources
 | project vnetName, vnetId, resourceGroupName, location, subnetName, subnetId, nsgId
 ```
 
+## Identify VMs without accelerated networking enabled
+
+```kql
+Resources
+| where type =~ 'microsoft.compute/virtualmachines'
+| where properties.extended.instanceView.powerState.code == 'PowerState/running'
+| extend nicIds = properties.networkProfile.networkInterfaces
+| mv-expand nicIds
+| join kind=inner (
+    Resources
+    | where type =~ 'microsoft.network/networkinterfaces'
+    | extend vmId = tostring(properties.virtualMachine.id)
+    | project id, vmId, acceleratedNetworking = tostring(properties.enableAcceleratedNetworking)
+) on $left.id == $right.vmId
+| project vmName = name, location, acceleratedNetworking
+```
+
 # Azure Resource Graph Queries - Storage
 
 ## List properties of Azure Storage Accounts
