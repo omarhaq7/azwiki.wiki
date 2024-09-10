@@ -10,6 +10,9 @@
 # Disks
 * https://learn.microsoft.com/en-us/azure/virtual-machines/disks-enable-performance?tabs=azure-cli
 
+# VM Networking
+* [Microsoft Azure Network Adapter overview](https://learn.microsoft.com/en-us/azure/virtual-network/accelerated-networking-mana-overview)
+
 # Operations
 ## Image Management
 https://learn.microsoft.com/en-us/azure/virtual-machines/windows/prepare-for-upload-vhd-image
