@@ -3,6 +3,9 @@
 * [Azure Monitor Log Analytics tables ](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/aacaudit)
 
 # Compute
+**Leveraging VM Insights**
+* [Azure VM Insights and Performance using KQL](https://charbelnemnom.com/get-azure-vm-insights-performance-using-kql/#Introduction)
+
 **Log Analytics Tables for VMs**
 * [VMComputer](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/VMComputer) **Note: requires dependency map to be enabled when turning on VM insights [vminsights-maps](https://learn.microsoft.com/en-us/azure/azure-monitor/vm/vminsights-maps)**
 * [Compute Resource Type](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/microsoft-compute_virtualmachines)
