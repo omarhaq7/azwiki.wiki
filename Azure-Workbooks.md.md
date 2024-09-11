@@ -6,7 +6,8 @@
 * [Workbook visualizations](https://learn.microsoft.com/en-us/azure/azure-monitor/visualize/workbooks-visualizations)
 
 **Azure Inventory**
-* [Azure Inventory Dashboard](https://www.cloudsma.com/2020/10/ultimate-azure-inventory-dashboard/)](* [Azure Inventory Dashboard](https://www.cloudsma.com/2020/10/ultimate-azure-inventory-dashboard/) ([GitHub Repo](https://github.com/scautomation/Azure-Inventory-Workbook)
+* [Azure Inventory Workbook]([Azure Inventory Dashboard](https://www.cloudsma.com/2020/10/ultimate-azure-inventory-dashboard/)](* [Azure Inventory Dashboard](https://www.cloudsma.com/2020/10/ultimate-azure-inventory-dashboard/) )
+* [GitHub Repo](https://github.com/scautomation/Azure-Inventory-Workbook)
 
 **Compute Specific Workbooks**
 * [Create interactive reports with VM insights workbooks](https://learn.microsoft.com/en-us/azure/azure-monitor/vm/vminsights-workbooks)
