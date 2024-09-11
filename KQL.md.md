@@ -1,11 +1,17 @@
 # General 
+
 **Log Analytics tables**
 * [Azure Monitor Log Analytics tables ](https://learn.microsoft.com/en-us/azure/azure-monitor/reference/tables/aacaudit)
 
 **Deep Dive Content**
 * [Extracting Nested Fields in Kusto 2.0](https://www.cloudsma.com/2024/01/extracting-nested-fields-in-kusto-2-0/)
 
-# Compute
+# Queries
+## General Examples
+**General Resources**
+* [awesome-kql](https://github.com/globalbao/awesome-kql/blob/master/README.md)
+
+## Compute
 **Leveraging VM Insights**
 * [Azure VM Insights and Performance using KQL](https://charbelnemnom.com/get-azure-vm-insights-performance-using-kql/#Introduction)
 
