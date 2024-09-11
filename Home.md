@@ -204,6 +204,7 @@ Comprehensive management and robust operations are the backbones of Azure infras
 <summary><b>Monitoring, Alerting & Insights</b></summary>
 
 - [Azure Monitor](Azure-Monitor.md): Use Azure Monitor to collect, analyze, and act on telemetry data.
+- [Logging](Logging.md): Log Analytics, Diagnostic Settings, Resource Logs
 - [Application Insights](Application-Insights.md): Integrate Application Insights for application performance management.
 - [Azure Workbooks](Azure-Workbooks.md): Aure Workbooks provide a flexible canvas for data analysis and the creation of rich visual reports within the Azure portal.
 - [Azure Managed Grafana](Azure-Grafana.md)
@@ -234,13 +235,6 @@ Comprehensive management and robust operations are the backbones of Azure infras
 
 </details>
 
-<details>
-<summary><b>Logging & Analysis</b></summary>
-
-- [Logging](Logging.md): Log Analytics, Diagnostic Settings, Resource Logs
-- [Azure Sentinel](Azure-Sentinel.md): Oversee enterprise-level security and log management.
-
-</details>
 </details>
 <details>
 <summary><b>Hyrbrid & Multi-cloud</b></summary>
