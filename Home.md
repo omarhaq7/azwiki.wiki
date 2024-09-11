@@ -227,14 +227,6 @@ Comprehensive management and robust operations are the backbones of Azure infras
 </details>
 
 <details>
-<summary><b>Operations Management</b></summary>
-
-- [Service Health](Service-Health.md): Stay informed on Azure service health issues.
-- [Automation & Scaling](Automation-and-Scaling.md): Tools for automation and effectively scaling your resources.
-
-</details>
-
-<details>
 <summary><b>Troubleshooting & Diagnostics</b></summary>
 
 - [Troubleshooting Guides](Troubleshooting-Guides.md): Resolve common Azure issues with these resources.
