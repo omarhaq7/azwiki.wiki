@@ -5,9 +5,49 @@
 
 **Change Management**
 * [View resource changes in the Azure portal](https://learn.microsoft.com/en-us/azure/governance/resource-graph/changes/view-resource-changes)
+* [Change Actor](https://techcommunity.microsoft.com/t5/azure-governance-and-management/announcing-the-general-availability-of-change-actor/ba-p/4171801)
 
 **Sample Queries**
 * [Azure Resource Graph sample queries by category](https://learn.microsoft.com/en-us/azure/governance/resource-graph/samples/samples-by-category?tabs=azure-cli)
+
+# Azure Resource Graph Queries - Change Actor
+```kql
+resourcechanges  
+| extend changeTime = todatetime(properties.changeAttributes.timestamp),   
+changeType = tostring(properties.changeType), changedBy = tostring(properties.changeAttributes.changedBy),  
+changedByType = properties.changeAttributes.changedByType,  
+clientType = tostring(properties.changeAttributes.clientType)  
+| where changeTime > ago(7d)  
+| project changeType, changedBy, changedByType, clientType  
+| summarize count() by changedBy, changeType, clientType  
+| order by count_ desc  
+```
+
+**Summarize who and which client made resource changes in the last 7 days**
+```kql
+resourcechanges
+| extend changeTime = todatetime(properties.changeAttributes.timestamp), changeType = tostring(properties.changeType), changedBy = tostring(properties.changeAttributes.changedBy), changedByType = properties.changeAttributes.changedByType, clientType = tostring(properties.changeAttributes.clientType)
+| where changeTime > ago(7 d)
+| project changeType, changedBy, changedByType, clientType
+| summarize count() by changedBy, changeType, clientType
+| order by count_ desc
+```
+
+**List resource container changes with details on who, what, and when**
+```kql
+resourcechanges
+| extend operation = tostring(properties.changeAttributes.operation), changeType = tostring(properties.changeType), changedBy = tostring(properties.changeAttributes.changedBy)
+| project changeType, changedBy, operation
+| summarize count() by changedBy, operation
+| order by count_ desc
+```
+**List resource container changes with details on who, what, and when**
+```kql
+resourcecontainerchanges
+| extend changeTime = todatetime(properties.changeAttributes.timestamp), targetResourceId = tostring(properties.targetResourceId), operation = tostring(properties.changeAttributes.operation), changeType = tostring(properties.changeType), changedBy = tostring(properties.changeAttributes.changedBy), changedByType = properties.changeAttributes.changedByType, clientType = tostring(properties.changeAttributes.clientType)
+| project changeTime, changeType, changedBy, changedByType, clientType, operation, targetResourceId
+| order by changeTime desc
+```
 
 # Azure Resource Graph Queries - Compute
 
