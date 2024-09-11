@@ -75,6 +75,7 @@ https://github.com/marckean/AzurePolicyWorkshop
 ## Policy-as-Code / Terraform
 * [Azure Policy as Code with Terraform Part 1](https://jloudon.com/cloud/Azure-Policy-as-Code-with-Terraform-Part-1/)
 * [manage-azure-policy-with-terraform](https://brendanthompson.com/posts/2022/11/manage-azure-policy-with-terraform)
+* [Creating and Deploying Azure Policy via Terraform](https://blog.johnfolberth.com/creating-and-deploying-azure-policy-via-terraform/)
 * [terraform-azurerm-policy-initiative - BrendanThompson](https://github.com/BrendanThompson/terraform-azurerm-policy-initiative)
 * [gettek-terraform-azurerm-policy-as-code](https://github.com/gettek/terraform-azurerm-policy-as-code)
 * [globalbao/azure-policy-as-code](https://github.com/globalbao/azure-policy-as-code)
