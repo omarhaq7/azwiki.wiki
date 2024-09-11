@@ -94,3 +94,5 @@
 
 
 # Azure Files & Azure NetApp Files
+## Security
+* [secure-azure-file-shares-entra-private-access](https://charbelnemnom.com/secure-azure-file-shares-entra-private-access/)
