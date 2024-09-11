@@ -5,8 +5,11 @@
 **Visualizations**
 * [Workbook visualizations](https://learn.microsoft.com/en-us/azure/azure-monitor/visualize/workbooks-visualizations)
 
+**Azure Inventory**
+* [Azure Inventory Dashboard](https://www.cloudsma.com/2020/10/ultimate-azure-inventory-dashboard/)](* [Azure Inventory Dashboard](https://www.cloudsma.com/2020/10/ultimate-azure-inventory-dashboard/) ([GitHub Repo](https://github.com/scautomation/Azure-Inventory-Workbook)
+
 **Compute Specific Workbooks**
-* * [Create interactive reports with VM insights workbooks](https://learn.microsoft.com/en-us/azure/azure-monitor/vm/vminsights-workbooks)
+* [Create interactive reports with VM insights workbooks](https://learn.microsoft.com/en-us/azure/azure-monitor/vm/vminsights-workbooks)
 
 **Cost Management**
 * [Customize cost data visualizations with Azure Workbooks and Azure Cost Management](https://techcommunity.microsoft.com/t5/itops-talk-blog/customize-cost-data-visualizations-with-azure-workbooks-and/ba-p/2387779)
