@@ -231,7 +231,6 @@ Comprehensive management and robust operations are the backbones of Azure infras
 <summary><b>Troubleshooting & Diagnostics</b></summary>
 
 - [Troubleshooting Guides](Troubleshooting-Guides.md): Resolve common Azure issues with these resources.
-- [Diagnostic Tools](Diagnostic-Tools.md): Identify and resolve operational problems.
 
 </details>
 
