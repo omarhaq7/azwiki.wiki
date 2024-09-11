@@ -12,7 +12,7 @@ Azure Policy helps to enforce organizational standards and to assess compliance 
 
 ## Key Concepts
 **Overrides & Exemptions Explained**
-* [https://www.azuregovernanceguard.com/?p=323](Overrides & Exemptions Explained)
+* [Overrides & Exemptions Explained](https://www.azuregovernanceguard.com/?p=323)
 
 **Remediation and Exemption**
 - **Remediate non-compliant resources** - [Azure Policy](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/remediation)
