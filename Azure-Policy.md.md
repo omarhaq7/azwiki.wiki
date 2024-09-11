@@ -33,6 +33,10 @@ References
 - [AzurePolicyAutomator](https://github.com/msdirtbag/AzurePolicyAutomator)
 - [Policy Testing](https://github.com/fawohlsc/azure-policy-testing)
 
+**Learning Resources**
+* [Video: Global Azure - Notes from the field: Policy-driven Governance](https://www.youtube.com/watch?v=Ukqux_TN8uw)
+* [Video: John Savill Anatomy of Azure Policy](https://www.youtube.com/watch?v=4wGns611G4w)
+
 ## Policy Examples
 * [Policy to block the creation of NSGs with rules that allow RDP or SSH access from the Internet](https://learn.microsoft.com/en-us/answers/questions/1374791/policy-to-block-the-creation-of-nsgs-with-rules-th?page=1)
 * [Create NSG Rule](https://www.azadvertizer.net/azpolicyadvertizer/b3c42011-a92e-467a-9fe7-cad14c218451.html)
