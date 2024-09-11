@@ -69,8 +69,11 @@ Discover guidelines for setting up networking for workloads migrated to Azure an
 - [Best practices for network security - Microsoft Azure](https://learn.microsoft.com/en-us/azure/best-practices-network-security)
 - [Best practices to secure your Azure Virtual WAN - Microsoft Community Hub](https://techcommunity.microsoft.com/t5/azure-networking-blog/bg-p/AzureNetworkingBlog)
 
-## Public IPs
-[Domain-name-label-scope](https://review.learn.microsoft.com/en-us/azure/virtual-network/ip-services/public-ip-addresses?branch=main&branchFallbackFrom=pr-en-us-268827#domain-name-label-scope-preview)
+## Public IPs & Routing Preference
+* [Configure routing preference for a public IP address](https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/routing-preference-portal?tabs=azurecli)
+* [IpTag](https://learn.microsoft.com/en-us/azure/templates/microsoft.network/publicipaddresses?pivots=deployment-language-arm-template#iptag-1)
+> Note: Routing preference needs to be set in the IpTag property.
+* [Domain-name-label-scope](https://review.learn.microsoft.com/en-us/azure/virtual-network/ip-services/public-ip-addresses?branch=main&branchFallbackFrom=pr-en-us-268827#domain-name-label-scope-preview)
 
 ## Routing
 - https://learn.microsoft.com/en-us/azure/virtual-network/ip-services/routing-preference-overview
