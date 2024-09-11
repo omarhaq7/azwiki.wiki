@@ -13,6 +13,7 @@
   > Associated GitHub Repo: [Workbook-CostManagement-Example](https://github.com/scautomation/Workbook-CostManagement-Example/tree/master)
 
 ## General Workbook Repos
+* [scautomation ( AzureMonitor, LogAnalytics, Azure Automation, Azure Governance and PowerShell)](https://github.com/scautomation)
 * https://github.com/Azure/Microsoft-Defender-for-Cloud/tree/main/Workbooks#contributing
 * https://github.com/microsoft/Application-Insights-Workbooks/tree/master/Workbooks
 
