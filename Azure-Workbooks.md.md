@@ -8,6 +8,9 @@
 **Compute Specific Workbooks**
 * * [Create interactive reports with VM insights workbooks](https://learn.microsoft.com/en-us/azure/azure-monitor/vm/vminsights-workbooks)
 
+**Cost Management**
+* [Customize cost data visualizations with Azure Workbooks and Azure Cost Management](https://techcommunity.microsoft.com/t5/itops-talk-blog/customize-cost-data-visualizations-with-azure-workbooks-and/ba-p/2387779)
+
 ## General Workbook Repos
 * https://github.com/Azure/Microsoft-Defender-for-Cloud/tree/main/Workbooks#contributing
 * https://github.com/microsoft/Application-Insights-Workbooks/tree/master/Workbooks
