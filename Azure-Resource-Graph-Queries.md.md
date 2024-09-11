@@ -23,16 +23,6 @@ clientType = tostring(properties.changeAttributes.clientType) 
 | order by count_ desc  
 ```
 
-**Summarize who and which client made resource changes in the last 7 days**
-```kql
-resourcechanges
-| extend changeTime = todatetime(properties.changeAttributes.timestamp), changeType = tostring(properties.changeType), changedBy = tostring(properties.changeAttributes.changedBy), changedByType = properties.changeAttributes.changedByType, clientType = tostring(properties.changeAttributes.clientType)
-| where changeTime > ago(7 d)
-| project changeType, changedBy, changedByType, clientType
-| summarize count() by changedBy, changeType, clientType
-| order by count_ desc
-```
-
 **List resource container changes with details on who, what, and when**
 ```kql
 resourcechanges
