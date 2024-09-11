@@ -34,6 +34,7 @@
 * [How to call a workload in AKS via Private Link, Application Gateway, and Application Gateway Ingress Controller](https://learn.microsoft.com/en-us/samples/azure-samples/aks-agic-private-link/aks-agic-private-link/)
 * [api-management-kubernetes](https://learn.microsoft.com/en-us/azure/api-management/api-management-kubernetes)
 * [Create an Azure Kubernetes Service cluster with Azure NAT Gateway and Azure Application Gateway](https://learn.microsoft.com/en-us/samples/azure-samples/aks-nat-agic/aks-nat-agic/)
+* [Azure Kubernetes Service Baseline - The Hard Way](https://techcommunity.microsoft.com/t5/apps-on-azure-blog/azure-kubernetes-service-baseline-the-hard-way/ba-p/4130496)
 
 ## Terraform Examples
 * https://github.com/mohatb/TerraformSamples/tree/main
