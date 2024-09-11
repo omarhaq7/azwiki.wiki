@@ -4,10 +4,22 @@ Azure Policy helps to enforce organizational standards and to assess compliance 
 
 ## Overview and Best Practices
 
+**General**
 - **Azure Policy Index** - [Azure Policy Index & Samples](https://learn.microsoft.com/en-us/azure/governance/policy/samples/)
 * [Azure Policy Glossary](https://learn.microsoft.com/en-us/azure/governance/policy/policy-glossary?WT.mc_id=AZ-MVP-5004598)
 - **Overview of Microsoft cloud security benchmark** - https://learn.microsoft.com/en-us/security/benchmark/azure/overview
 - **Azure security baseline for Azure Policy** - https://learn.microsoft.com/en-us/security/benchmark/azure/baselines/azure-policy-security-baseline
+
+## Key Concepts
+**Overrides & Exemptions Explained**
+* [https://www.azuregovernanceguard.com/?p=323](Overrides & Exemptions Explained)
+
+**Remediation and Exemption**
+- **Remediate non-compliant resources** - [Azure Policy](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/remediation)
+- **Details of the policy exemption structure** - [Microsoft Learn](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/exemption-structure)
+
+**Governing Policies (Monitoring & Alerting for Policy Changes)**
+* [How do I govern my Governance (policies)](https://www.azuregovernanceguard.com/?p=412)
 
 ### Security policies in Defender for Cloud
 Security standards in Defender for Cloud come from these sources:
@@ -51,10 +63,7 @@ References
 ## Workshops
 https://github.com/marckean/AzurePolicyWorkshop
 
-## Remediation and Exemption
 
-- **Remediate non-compliant resources** - [Azure Policy](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/remediation)
-- **Details of the policy exemption structure** - [Microsoft Learn](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/exemption-structure)
 
 ## Policy Aliases
 * [Azure Policy definition structure aliases](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/definition-structure-alias)
