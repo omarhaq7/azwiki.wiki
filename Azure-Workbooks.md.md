@@ -2,6 +2,9 @@
 * [Query data across Log Analytics workspaces, applications, and resources in Azure Monitor](https://learn.microsoft.com/en-us/azure/azure-monitor/logs/cross-workspace-query)
 * [Correlate data in Azure Data Explorer and Azure Resource Graph with data in a Log Analytics workspace](https://learn.microsoft.com/en-us/azure/azure-monitor/logs/azure-monitor-data-explorer-proxy)
 
+**Visualizations**
+* [Workbook visualizations](https://learn.microsoft.com/en-us/azure/azure-monitor/visualize/workbooks-visualizations)
+
 **Compute Specific Workbooks**
 * * [Create interactive reports with VM insights workbooks](https://learn.microsoft.com/en-us/azure/azure-monitor/vm/vminsights-workbooks)
 
