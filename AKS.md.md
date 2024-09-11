@@ -2,6 +2,7 @@
 
 **General Overview Resources**
 * [AKS Learning Path - Mindmap](https://miro.com/app/board/uXjVKnmWkUs=/?fromEmbed=1)
+* [AKS Learning Path](https://aks-learning.github.io/learningpath/)
 * [Admission Controllers](https://kubernetes.io/docs/reference/access-authn-authz/admission-controllers/)
 
 ## Resiliency in AKS
