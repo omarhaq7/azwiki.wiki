@@ -5,6 +5,9 @@
 **Utils & Tools**
 * [A simple HTTP Request & Response Service](https://httpbin.org/)
 
+## Networking
+* [Troubleshoot Azure Microsoft.Network failed provisioning state](https://learn.microsoft.com/en-us/azure/networking/troubleshoot-failed-state#microsoftnetworkconnections)
+
 ## Compute
 [Resolve errors for SKU not available](https://learn.microsoft.com/en-us/azure/azure-resource-manager/troubleshooting/error-sku-not-available?tabs=azure-cli#availability-zones)
 
