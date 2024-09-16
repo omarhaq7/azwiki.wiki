@@ -5,6 +5,9 @@
 * [AKS Learning Path](https://aks-learning.github.io/learningpath/)
 * [Admission Controllers](https://kubernetes.io/docs/reference/access-authn-authz/admission-controllers/)
 
+**Add Ons & Long-term support**
+* [Long-term support for Azure Kubernetes Service (AKS) versions](https://learn.microsoft.com/en-us/azure/aks/long-term-support#unsupported-add-ons-and-features)
+
 ## Resiliency in AKS
 * https://techcommunity.microsoft.com/t5/fasttrack-for-azure/a-practical-guide-to-zone-redundant-aks-clusters-and-storage/ba-p/4036254
 * [AKS baseline for multiregion clusters](https://learn.microsoft.com/en-us/azure/architecture/reference-architectures/containers/aks-multi-region/aks-multi-cluster)
