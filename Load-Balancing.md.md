@@ -57,5 +57,8 @@ https://learn.microsoft.com/en-us/azure/frontdoor/understanding-pricing
 # Application Gateway
 * [Azure Application Gateway v2 Basic SKU](https://azure.microsoft.com/en-gb/updates/public-preview-azure-application-gateway-v2-basic-sku/)
 
+**Certficates**
+* [Generate an Azure Application Gateway self-signed certificate with a custom root CA](https://learn.microsoft.com/en-us/azure/application-gateway/self-signed-certificates)
+
 **Private Connectivity**
 * [Private Application Gateway deployment](https://learn.microsoft.com/en-us/azure/application-gateway/application-gateway-private-deployment?tabs=portal)
