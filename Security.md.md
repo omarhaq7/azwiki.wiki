@@ -26,3 +26,26 @@
 ## Threat Modeling
 https://threatsmanager.com/
 https://github.com/simonec73/threatsmanager/tree/master/Samples
+
+# Security Terms
+## Basic Security Terminology
+
+* Access Control: An essential element of security, access control determines who is allowed to access certain data, apps, and resources—and in what circumstances. In the same way that keys and preapproved guest lists protect physical spaces, access control policies protect digital spaces.  
+
+* Cloud-native application protection platform (CNAPP): A term first coined by Gartner in 2021 to describe an all-in-one platform that unifies security and compliance capabilities to prevent, detect, and respond to cloud security threats. A CNAPP integrates multiple cloud security solutions that have been traditionally siloed in a single user interface, making it easier for organizations to protect their entire cloud application footprint. 
+
+* Cybersecurity: A set of processes, best practices, and technology solutions that help protect your critical systems and network from digital attacks.   
+
+* Cyber threat intelligence: Information that helps organizations better protect against cyberattacks. It includes data and analysis that give security teams a comprehensive view of the threat landscape so they can make informed decisions about how to prepare for, detect, and respond to attacks.  
+
+* Endpoint: A physical device that connects to and exchanges information with a computer network. Some examples of endpoints are mobile devices, desktop computers, virtual machines, and servers.  
+
+* Identity and Access management (IAM): Gives secure access to company resources—like emails, databases, data, and applications—to verified entities, ideally with a bare minimum of interference. The goal is to manage access so that the right people can do their jobs and the wrong people, like hackers, are denied entry.
+
+* Security Information and Event Management (SIEM): A solution that helps organizations detect, analyze, and respond to security threats before they harm business operations.
+
+* Security Operations Center (SOC): a centralized function or team responsible for improving an organization’s cybersecurity posture and preventing, detecting, and responding to threats. The SOC team, which may be onsite or outsourced, monitors identities, endpoints, servers, databases, network applications, websites, and other systems to uncover potential cyberattacks in real time.
+
+* Extended detection and response (XDR): A unified security incident platform that uses AI and automation to provide organizations with a holistic, efficient way to protect against and respond to advanced cyberattacks.
+
+* Zero Trust: A security model that more effectively adapts to the complexity of the modern environment, embraces the hybrid workplace, and protects people, devices, apps, and data wherever they’re located.
