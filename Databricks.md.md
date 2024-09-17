@@ -92,6 +92,16 @@ Steps to how to set up manage identity to authenticate to ADLS:
 * Make sure ADF managed identity is a contributor in Databricks workspace. Then, give read/write files priviledges to external location.
 * To read/write just point to adls path, no need for spark config
 
+# Monitoring & Logging
+## Logging & Diagnostics
+
+**Diagnostic logs**
+* [Diagnostic log reference](https://learn.microsoft.com/en-us/azure/databricks/admin/account-settings/audit-logs)
+
+**DBFS events**
+* [DBFS events](https://learn.microsoft.com/en-us/azure/databricks/admin/account-settings/audit-logs#dbfs)
+* [Use audit logging to monitor activity](https://learn.microsoft.com/en-us/azure/databricks/dbfs/dbfs-root#use-audit-logging-to-monitor-activity)
+
 # Automation
 ## Terraform
 * https://techcommunity.microsoft.com/t5/fasttrack-for-azure/integrating-terraform-and-azure-devops-to-manage-azure/ba-p/3295414
