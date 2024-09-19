@@ -5,6 +5,16 @@
 * [microsoft.authorization](https://learn.microsoft.com/en-us/azure/templates/microsoft.authorization/roleassignments?pivots=deployment-language-arm-template)
 
 # Terraform
+## General
+**Terraform Overview / Fundamentals**
+* [Terraform Roadmap & Mindmap](https://roadmap.sh/terraform)
+* [azure-terraform-workshop-azure-terraform-workshop](https://github.com/abhisheksr01/azure-terraform-workshop/tree/main)
+* [KocSistem-aks-workshop-Dated](https://github.com/KocSistem/aks-workshop)
+* [CardinalNow-TerraformWorkshop-Dated](https://github.com/CardinalNow/TerraformWorkshop/tree/master)
+
+**If/Else & Conditional Statements**
+* [Terraform If/Else statements with Conditional and Null Coalesce Examples](https://build5nines.com/terraform-if-else-statements-with-conditional-and-null-coalesce-examples/)
+
 ## Repos
 * https://github.com/jakewalsh90/Terraform-Azure/tree/main
 * https://github.com/jakewalsh90/Terraform-Tips/tree/main
@@ -24,12 +34,6 @@
 
 ## Terraform Tools
 * https://github.com/Azure/aztfexport#readme
-
-## General
-**Terraform Overview / Fundamentals**
-* [azure-terraform-workshop-azure-terraform-workshop](https://github.com/abhisheksr01/azure-terraform-workshop/tree/main)
-* [KocSistem-aks-workshop-Dated](https://github.com/KocSistem/aks-workshop)
-* [CardinalNow-TerraformWorkshop-Dated](https://github.com/CardinalNow/TerraformWorkshop/tree/master)
 
 **Terraform Best Practices**
 * [antonbabenko-terraform-best-practices (older)](https://github.com/antonbabenko/terraform-best-practices/tree/master)
