@@ -39,6 +39,7 @@
 * [Estimating Pricing for Azure Block Blob Deployments](https://azure.github.io/Storage/docs/application-and-user-data/code-samples/estimate-block-blob/)
 * [Estimate the cost of archiving data](https://learn.microsoft.com/en-us/azure/storage/blobs/archive-cost-estimation)
 * [Estimation scenario template](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fazure.github.io%2FStorage%2Fdocs%2Fbackup-and-archive%2Fazure-archive-storage-cost-estimation%2Fazure-archive-storage-cost-estimation.xlsx&wdOrigin=BROWSELINK)
+* [Estimate the cost of using Azure Blob Storage](https://learn.microsoft.com/en-us/azure/storage/blobs/blob-storage-estimate-costs)
 
 ## Blob Security
 * https://learn.microsoft.com/en-us/azure/storage/common/infrastructure-encryption-enable?tabs=portal
