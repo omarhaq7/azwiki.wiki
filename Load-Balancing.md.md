@@ -63,6 +63,7 @@ https://learn.microsoft.com/en-us/azure/frontdoor/understanding-pricing
 
 **TLS/SSL**
 * [Overview of TLS termination and end to end TLS with Application Gateway](https://learn.microsoft.com/en-us/azure/application-gateway/ssl-overview#end-to-end-tls-encryption)
+* [Configure listener-specific SSL policies on Application Gateway through portal](https://learn.microsoft.com/en-us/azure/application-gateway/application-gateway-configure-listener-specific-ssl-policy)
 
 ## Networking
 **Private Connectivity**
