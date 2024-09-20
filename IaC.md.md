@@ -32,6 +32,9 @@
 **Azure DevOps Terraform**
 * https://github.com/terraform-azurerm-examples/terraform-azuredevops-buildagent
 
+**Compute Gallery**
+* [Terraform - Azure Compute Gallery Deployment and Image Management](https://www.jorgebernhardt.com/terraform-azure-computer-gallery/)
+
 ## Terraform Tools
 * https://github.com/Azure/aztfexport#readme
 
