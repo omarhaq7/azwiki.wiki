@@ -56,7 +56,9 @@
 * [Kubernetes instance calculator](https://learnk8s.io/kubernetes-instance-calculator)
 * [Using AKS with Copilot](https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/leveraging-azure-copilot-for-azure-kubernetes-services-aks/ba-p/4212457)
 
-
+# AKS Security
+## AKS & Entra Integration
+* [How AKS authentication integrates & works with Entra ID](https://matthiasguentert.net/how-aks-authentication-integrates-and-works-with-microsoft-entra-id/)
 
 ***
 
