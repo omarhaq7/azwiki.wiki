@@ -8,6 +8,10 @@ https://techcommunity.microsoft.com/t5/microsoft-security-experts-blog/welcome-t
 * https://learn.microsoft.com/en-us/entra/architecture/secure-fundamentals
 * https://charbelnemnom.com/mastering-microsoft-entra-id/#google_vignette
 
+## External Collaboration (External ID)
+**Security Best Practices**
+* [Allow or block B2B collaboration with organizations](https://learn.microsoft.com/en-us/entra/external-id/allow-deny-list#set-the-allow-or-blocklist-policy-in-the-portal)
+
 ## Workload Identities
 * https://www.cloud-architekt.net/entra-workload-id-introduction-and-delegation/
 
