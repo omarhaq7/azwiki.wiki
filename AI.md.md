@@ -1,13 +1,34 @@
 # Azure AI Services
 * [Available Azure AI services](https://learn.microsoft.com/en-us/azure/ai-services/what-are-ai-services#available-azure-ai-services)
 
-## Networking in Azure AI Services
+# Compute
+## Compute in AML
+**Compute Instances**
+* [Tutorial: Create resources you need to get started](https://learn.microsoft.com/en-us/azure/machine-learning/quickstart-create-resources?view=azureml-api-2#create-a-compute-instance)
+* [What is an Azure Machine Learning compute instance?](https://learn.microsoft.com/en-us/azure/machine-learning/concept-compute-instance?view=azureml-api-2)
+
+**Compute Targets**
+[What are compute targets in Azure Machine Learning?](https://learn.microsoft.com/en-us/azure/machine-learning/concept-compute-target?view=azureml-api-2#azure-machine-learning-compute-managed)
+
+**AML Compute**
+* [CLI (v2) compute cluster (AmlCompute) YAML schema](https://learn.microsoft.com/en-us/azure/machine-learning/reference-yaml-compute-aml?view=azureml-api-2)
+* [AmlCompute Class](https://learn.microsoft.com/en-us/python/api/azureml-core/azureml.core.compute.amlcompute%28class%29?view=azure-ml-py)
+* [az ml compute](https://learn.microsoft.com/en-us/cli/azure/ml/compute?view=azure-cli-latest#az-ml-compute-create)
+
+
+# Networking in Azure AI Services
+## General
 * [Configure Azure AI services virtual networks](https://learn.microsoft.com/en-us/azure/ai-services/cognitive-services-virtual-networks?tabs=portal)
-* [Configure an IP firewall for Azure AI Search](https://learn.microsoft.com/en-us/azure/search/service-configure-firewall)
+
+## OpenAI
 * [Azure OpenAI Private Endpoints: Connecting Across VNET’s](https://techcommunity.microsoft.com/t5/azure-architecture-blog/azure-openai-private-endpoints-connecting-across-vnet-s/ba-p/3913325)
 * [Securely use Azure OpenAI On Your Data](https://learn.microsoft.com/en-us/azure/ai-services/openai/how-to/use-your-data-securely#disable-public-network-access-1)
 
-### AML Workspace
+## Azure AI Search
+* [Configure an IP firewall for Azure AI Search](https://learn.microsoft.com/en-us/azure/search/service-configure-firewall)
+
+
+## AML Workspace
 * [Workspace Managed Virtual Network Isolation](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-managed-network?view=azureml-api-2&tabs=azure-cli)
 
 **Managing Outbound Rules**
@@ -16,7 +37,10 @@
 **Configure Image Builds**
 * https://learn.microsoft.com/en-us/azure/machine-learning/how-to-managed-network?view=azureml-api-2&tabs=azure-cli#configure-image-builds
 
-Azure OpenAI & Azure AI Search
+**Troubleshooting Connectivity Problems**
+* [Troubleshoot private endpoint connection problems](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-troubleshoot-secure-connection-workspace?view=azureml-api-2)
+
+## Azure OpenAI & Azure AI Search
 * [How do I make a secure connection from Azure OpenAI to an Azure Search instance?](https://stackoverflow.com/questions/77861840/how-do-i-make-a-secure-connection-from-azure-openai-to-an-azure-search-instance)
 * [Apply Azure AI Search Private Endpoint Request for Azure OpenAI on Your Data](https://forms.office.com/pages/responsepage.aspx?id=v4j5cvGGr0GRqy180BHbRw_T3EIZ1KNCuv_1duLJBgpUMUcwV1Y5QjI3UTVTMkhSVUo3R09NNVQxSyQlQCN0PWcu)
 
