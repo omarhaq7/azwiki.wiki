@@ -54,8 +54,16 @@
 https://learn.microsoft.com/en-us/azure/frontdoor/billing
 https://learn.microsoft.com/en-us/azure/frontdoor/understanding-pricing
 
+***
+
 # Application Gateway
+## General
 * [Azure Application Gateway v2 Basic SKU](https://azure.microsoft.com/en-gb/updates/public-preview-azure-application-gateway-v2-basic-sku/)
+
+**Infra Configuration**
+* [https://learn.microsoft.com/en-us/azure/application-gateway/configuration-infrastructure](Application Gateway infrastructure configuration)
+
+
 
 ## Security
 **Certficates**
@@ -68,3 +76,10 @@ https://learn.microsoft.com/en-us/azure/frontdoor/understanding-pricing
 ## Networking
 **Private Connectivity**
 * [Private Application Gateway deployment](https://learn.microsoft.com/en-us/azure/application-gateway/application-gateway-private-deployment?tabs=portal)
+
+##Routing
+* [Application Gateway multi-site hosting](https://learn.microsoft.com/en-us/azure/application-gateway/multiple-site-overview)
+* [URL Path Based Routing overview](https://learn.microsoft.com/en-us/azure/application-gateway/url-route-overview)
+
+**Advanced Routing Capabilities**
+* [Advanced routing capabilities using Application Gateway Rewrite Rules](https://techcommunity.microsoft.com/t5/azure-networking-blog/advanced-routing-capabilities-using-application-gateway-rewrite/ba-p/4098115)
