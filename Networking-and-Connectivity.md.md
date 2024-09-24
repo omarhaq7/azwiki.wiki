@@ -54,6 +54,9 @@ These repositories delve into the management of Azure Private Endpoints and DNS 
 * [Private Endpoint DNS Integration Scenarios](https://github.com/dmauser/PrivateLink/tree/master/DNS-Integration-Scenarios#private-endpoint-dns-integration-scenarios)
 - [Private Endpoint Topologies - paolosalvatori](https://github.com/paolosalvatori/private-endpoints-topologies): Managing Azure Private Endpoints in complex network topologies.
 
+## Scenarios
+* [Azure network patterns for beyond 500 Spokes Virtual Networks](https://github.com/adstuart/azure-vnet-beyond-500-spokes?tab=readme-ov-file#azure-network-patterns-for-beyond-500-spokes-virtual-networks)
+
 ## Virtual Networks and Service Tags
 Learn about Azure Virtual Networks and how to use service tags to simplify network security group management.
 
