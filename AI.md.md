@@ -1,6 +1,10 @@
 # Azure AI Services
 * [Available Azure AI services](https://learn.microsoft.com/en-us/azure/ai-services/what-are-ai-services#available-azure-ai-services)
 
+## SDKs
+**AML**
+* [MachineLearningWorkspaceData Class](https://learn.microsoft.com/en-us/dotnet/api/azure.resourcemanager.machinelearning.machinelearningworkspacedata?view=azure-dotnet)
+
 # Compute
 ## Compute in AML
 **Compute Instances**
