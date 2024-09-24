@@ -113,8 +113,7 @@ Containers and microservices are foundational to modern application development 
     - [Deploying Apps on ACA](Deploying-Apps-on-ACA.md): Step-by-step guide on deploying containerized applications on ACA, including configuration and scaling considerations.
 
 - **Azure Container Registry (ACR)**
-    - [Using Azure Container Registry](Using-ACR.md): Learn how to manage Docker containers in Azure Container Registry, including how to push, pull, and manage container images.
-    - [Security and Compliance in ACR](Security-and-Compliance-in-ACR.md): Best practices for securing your container images and ensuring compliance within your container registry.
+* [Using Azure Container Registry](ACR.md): Learn how to manage Docker containers in Azure Container Registry, including how to push, pull, and manage container images.
 
 - **API Gateway Manager (APIM)**
     - [API Manager](APIM.md): Various Use-cases for Azure API Manager
