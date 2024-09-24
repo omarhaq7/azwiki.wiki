@@ -17,7 +17,11 @@ https://techcommunity.microsoft.com/t5/fasttrack-for-azure/end-to-end-tls-with-a
 https://learn.microsoft.com/en-us/azure/aks/configure-kube-proxy
 
 ### Ingress Controllers
+**Application Gateway for Containers (Preferred Solution)**
 * [Azure Application Gateway for Containers documentation (preferred solution)](https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/)
+* [AIGC vs AppGw for Containers](https://techcommunity.microsoft.com/t5/apps-on-azure-blog/application-gateway-for-containers-vs-application-gateway/ba-p/3914901)
+
+**General**
 * [Deep dive into AKS ingress, load balancing algorithms and Azure Network Security Groups](https://techcommunity.microsoft.com/t5/azure-networking-blog/deep-dive-into-aks-ingress-load-balancing-algorithms-and-azure/ba-p/3697818)
 * [app-routing-tutorial](https://github.com/sabbour/app-routing-tutorial)
 
