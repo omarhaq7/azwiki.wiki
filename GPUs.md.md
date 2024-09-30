@@ -4,6 +4,10 @@
 * https://learn.microsoft.com/en-us/azure/virtual-machines/windows/n-series-driver-setup
 * https://github.com/Azure/azhpc-extensions/blob/master/NvidiaGPU/resources.json
 
+**Setting up GPU-accelerated frame encoding**
+[Configure GPU-accelerated frame encoding](https://learn.microsoft.com/en-us/azure/virtual-desktop/virtual-desktop-fall-2019/configure-vm-gpu-2019#configure-gpu-accelerated-frame-encoding)
+
+
 ## Benchmarking
 * [Connection graphics data](https://learn.microsoft.com/en-us/azure/virtual-desktop/connection-latency#connection-graphics-data-preview)
    >  For Remote desktop scenarios with GPUs, one way we recommend looking at is the various aspects of connection graphics data for the RDP sessions
