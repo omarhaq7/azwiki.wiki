@@ -153,6 +153,27 @@ Resources
 | project location, powerState, CountByRegion, TotalC
 ```
 
+## List running VMs with os disk cache setting and disk sku
+```kql
+Resources
+| where type == 'microsoft.compute/virtualmachines'
+| extend powerState = tostring(properties.extended.instanceView.powerState.code)
+| where tolower(powerState) == 'powerstate/running'
+| project vmName = name,
+          vmLocation = location,
+          vmResourceGroup = resourceGroup,
+          osDiskCaching = properties.storageProfile.osDisk.caching,
+          osDiskId = tostring(properties.storageProfile.osDisk.managedDisk.id),
+          powerState
+| join kind=leftouter (
+    Resources
+    | where type == 'microsoft.compute/disks'
+    | project osDiskId = id,
+              osDiskSku = sku.name
+) on osDiskId
+| project vmName, vmLocation, vmResourceGroup, osDiskCaching, osDiskSku, powerState
+```
+
 # Azure Resource Graph Queries - Networking
 
 ## List All VNets, Subnets and NSG Associations
