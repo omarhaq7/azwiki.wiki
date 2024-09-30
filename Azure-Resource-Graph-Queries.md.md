@@ -117,6 +117,25 @@ Resources
 | project vmSize, VMCounts, TotalVMCores
 ```
 
+## List total number of VMs and core counts by region
+```kql
+Resources
+| where type == 'microsoft.compute/virtualmachines' and subscriptionId == 'd34c87dd-a190-4047-b882-9303bbd901e6'
+| extend vmSize = tostring(properties.hardwareProfile.vmSize)
+| extend vmSizeNumber = toint(extract("\\d+", 0, vmSize))
+| summarize Count = count(), Cores = sum(vmSizeNumber) by vmSize, location
+| extend VMCounts = Count, TotalVMCores = Cores
+| union (
+    Resources
+    | where type == 'microsoft.compute/virtualmachines' and subscriptionId == 'd34c87dd-a190-4047-b882-9303bbd901e6'
+    | extend vmSizeNumber = toint(extract("\\d+", 0, tostring(properties.hardwareProfile.vmSize)))
+    | summarize VMCounts = count(), TotalVMCores = sum(vmSizeNumber) by location
+    | extend vmSize = "Total"
+)
+| project location, vmSize, VMCounts, TotalVMCores
+| order by location asc, vmSize asc
+```
+
 ## Summary of stopped/start VMs
 ```kql
 Resources
