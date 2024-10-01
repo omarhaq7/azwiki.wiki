@@ -26,6 +26,9 @@ https://learn.microsoft.com/en-us/azure/virtual-machines/windows/tutorial-custom
 
 **VHDs & Image Gallery Alternatives**
 * [Create a managed disk from a VHD file in a storage account in the same subscription with CLI (Linux)](https://learn.microsoft.com/en-us/azure/virtual-machines/scripts/create-managed-disk-from-vhd)
+* [Bringing and creating Linux images in Azure](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/imaging)
+* [az image copy](https://learn.microsoft.com/en-us/cli/azure/image?view=azure-cli-latest#az-image-copy)
+* [Copy an Azure Image from a subscription to another](https://www.starwindsoftware.com/blog/copy-an-azure-image-from-a-subscription-to-another/#:~:text=So,%20if%20you%20want%20to%20give%20an%20Azure%20access%20to)
 
 ### Windows Images with different languages
 General Notes
