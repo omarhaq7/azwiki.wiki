@@ -30,6 +30,9 @@
 * https://techcommunity.microsoft.com/t5/azure-network-security-blog/a-closer-look-at-azure-waf-s-data-masking-capabilities-for-azure/ba-p/4167558
 * [Configure web application firewall exclusion lists](https://learn.microsoft.com/en-us/azure/web-application-firewall/afds/waf-front-door-exclusion-configure?pivots=portal)
 
+**Deep dive into AFD WAF**
+* [Getting Started with Azure WAF REST API for Azure Front Door: A Step-by-Step Guide](https://techcommunity.microsoft.com/t5/azure-network-security-blog/getting-started-with-azure-waf-rest-api-for-azure-front-door-a/ba-p/4222832)
+
 **WAF Logs**
 * [WAF logs](https://learn.microsoft.com/en-us/azure/web-application-firewall/afds/waf-front-door-monitor?pivots=front-door-standard-premium#waf-logs)
 
