@@ -174,6 +174,38 @@ Resources
 | project vmName, vmLocation, vmResourceGroup, osDiskCaching, osDiskSku, powerState
 ```
 
+## Get all public IP addresses and try to find any association with a VM and an NSG
+**NOTE** Adjust location to identify for a particular region or remove all together.
+```kql
+// Get all public IP addresses and try to find any association with a VM and an NSG
+Resources
+| where type == "microsoft.network/publicipaddresses" and location == "canadacentral"
+| extend PublicIP = tostring(properties.ipAddress)
+| extend PublicIPAddressId = id
+| project PublicIPAddressId, PublicIPName = name, PublicIP, ipSku = tostring(sku.name), ipTier = tostring(sku.tier), location, PublicIPResourceGroup = resourceGroup
+| join kind=leftouter (
+    Resources
+    | where type == "microsoft.network/networkinterfaces"
+    | extend PublicIPAddressId = tostring(properties.ipConfigurations[0].properties.publicIPAddress.id)
+    | extend PrivateIPAddress = tostring(properties.ipConfigurations[0].properties.privateIPAddress)
+    | extend NetworkSecurityGroupId = tostring(properties.networkSecurityGroup.id)
+    | project NetworkInterfaceId = id, PublicIPAddressId, PrivateIPAddress, NetworkSecurityGroupId, VMId = tostring(properties.virtualMachine.id)
+    | join kind=leftouter (
+        Resources
+        | where type == "microsoft.compute/virtualmachines"
+        | project VMId = id, VMName = name
+    ) on $left.VMId == $right.VMId
+    | project PublicIPAddressId, PrivateIPAddress, NetworkSecurityGroupId, VMName
+) on $left.PublicIPAddressId == $right.PublicIPAddressId
+| join kind=leftouter (
+    Resources
+    | where type == "microsoft.network/networksecuritygroups"
+    | project NetworkSecurityGroupId = id, NSGName = name
+) on $left.NetworkSecurityGroupId == $right.NetworkSecurityGroupId
+| project PublicIPAddressId, PublicIPName, PublicIP, ipSku, ipTier, location, PublicIPResourceGroup, VMName, PrivateIPAddress, NSGName
+| order by location asc
+```
+
 # Azure Resource Graph Queries - Networking
 
 ## List All VNets, Subnets and NSG Associations
