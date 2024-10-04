@@ -13,3 +13,11 @@
 
 ## Authentication in AML
 * [Set up authentication for Azure Machine Learning resources and workflows](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-setup-authentication?view=azureml-api-2&tabs=sdk#use-interactive-authentication)
+
+## AML Base Images & Environments
+* [What are Azure Machine Learning environments?](https://learn.microsoft.com/en-us/azure/machine-learning/concept-environments?view=azureml-api-2)
+* [Azure Machine Learning base images](https://github.com/Azure/AzureML-Containers)
+
+# Operations
+## Troubleshooting
+* [Troubleshooting environment issues](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-troubleshoot-environments?view=azureml-api-2)
