@@ -1,3 +1,4 @@
+# Core Concepts
 ## Compute in AML
 **Compute Instances**
 * [Tutorial: Create resources you need to get started](https://learn.microsoft.com/en-us/azure/machine-learning/quickstart-create-resources?view=azureml-api-2#create-a-compute-instance)
@@ -17,6 +18,11 @@
 ## AML Base Images & Environments
 * [What are Azure Machine Learning environments?](https://learn.microsoft.com/en-us/azure/machine-learning/concept-environments?view=azureml-api-2)
 * [Azure Machine Learning base images](https://github.com/Azure/AzureML-Containers)
+
+# Additional Resources
+## Labs, guides and cheetsheets
+* [Python Cheat Sheet](https://azure.github.io/azureml-cheatsheets/docs/cheatsheets/python/v1/cheatsheet)
+
 
 # Operations
 ## Troubleshooting
