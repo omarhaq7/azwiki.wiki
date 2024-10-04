@@ -206,6 +206,42 @@ Resources
 | order by location asc
 ```
 
+# Azure Resource Graph Queries - Azure Compute Gallery
+
+## List images and include image definition, compute gallery name, region and replica
+
+```kql
+Resources
+| where type == 'microsoft.compute/galleries/images/versions'
+| extend id_parts = split(id, '/')
+| extend galleryName = tostring(id_parts[8])
+        , imageDefinitionName = tostring(id_parts[10])
+        , versionName = tostring(id_parts[12])
+| mv-expand targetRegion = properties.publishingProfile.targetRegions
+| extend publishDate = properties.publishingProfile.publishedDate
+        , replicaCount = toint(targetRegion.regionalReplicaCount)
+| project galleryName
+        , imageDefinitionName
+        , versionName
+        , publishDate
+        , region = tostring(targetRegion.name)
+        , storageSku = tostring(targetRegion.storageAccountType)
+        , replicaCount
+| order by galleryName asc, imageDefinitionName asc, versionName asc
+```
+
+
+## Summary of images by region
+
+```kql
+Resources
+| where type == 'microsoft.compute/galleries/images/versions'
+| mv-expand targetRegion = properties.publishingProfile.targetRegions
+| extend region = tostring(targetRegion.name)
+| summarize imageCount = count() by region
+| order by imageCount desc
+```
+
 # Azure Resource Graph Queries - Networking
 
 ## List All VNets, Subnets and NSG Associations
