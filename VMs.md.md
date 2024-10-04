@@ -30,6 +30,10 @@ https://learn.microsoft.com/en-us/azure/virtual-machines/windows/tutorial-custom
 * [az image copy](https://learn.microsoft.com/en-us/cli/azure/image?view=azure-cli-latest#az-image-copy)
 * [Copy an Azure Image from a subscription to another](https://www.starwindsoftware.com/blog/copy-an-azure-image-from-a-subscription-to-another/#:~:text=So,%20if%20you%20want%20to%20give%20an%20Azure%20access%20to)
 
+##Clock Operations
+**Related to Invariant TSC (Time Stamp Count)**
+* [Clock source options in Azure VMs](https://learn.microsoft.com/en-us/azure/sap/workloads/hana-vm-operations#clock-source-options-in-azure-vms)
+
 ### Windows Images with different languages
 General Notes
 * When deploying images that need local language its best just to get the ISO from Microsoft and download the specific ISO in the language that you want vs trying to install the specific language pack
