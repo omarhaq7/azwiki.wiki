@@ -113,15 +113,35 @@ Explore Azure Firewall features, NAT behaviors, and how to implement network sec
 
 - [Azure Firewall Tips from the Field - Microsoft Community Hub](https://techcommunity.microsoft.com/t5/azure-networking-blog/bg-p/AzureNetworkingBlog)
 
-## Azure Virtual Network Manager
-Understand how to use Azure Virtual Network Manager to secure, connect, and simplify network resources.
-
-- [Securing Your Virtual Networks with Azure Virtual Network Manager - Microsoft Community Hub](https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/securing-your-virtual-networks-with-azure-virtual-network/ba-p/2241581)
-
 ## VPN Gateway and NAT Gateway
 Configure BGP for VPN Gateway and understand the supported metrics for NAT Gateway.
 
 - [Configure BGP for VPN Gateway: Portal - Azure VPN Gateway](https://learn.microsoft.com/en-us/azure/vpn-gateway/bgp-howto)
+
+# Azure Virtual Network Manager
+Understand how to use Azure Virtual Network Manager to secure, connect, and simplify network resources.
+
+## General
+* [Hub-spoke network topology in Azure](https://learn.microsoft.com/en-us/azure/architecture/networking/architecture/hub-spoke?tabs=cli)
+* [Securing Your Virtual Networks with Azure Virtual Network Manager - Microsoft Community Hub](https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/securing-your-virtual-networks-with-azure-virtual-network/ba-p/2241581)
+
+## Key Concepts
+**Peering**
+* [Virtual network peering in AVNM](https://learn.microsoft.com/en-us/azure/virtual-network/virtual-network-peering-overview)
+
+**Deployments**
+* [Deployments & Deployment Latency](https://learn.microsoft.com/en-us/azure/virtual-network-manager/concept-deployments#deployment)
+
+## Labs & Demos
+* [mddazure-avnm-demo](https://github.com/mddazure/avnm-demo)
+* [kaysal-network-manager](https://github.com/kaysalawu/azure-network-terraform/tree/main/3-network-manager)
+* [vWAN-and-AVNM-For-Red-Blue](https://github.com/Danieleg82/vWAN-and-AVNM-For-Red-Blue)
+* [PieterbasNagengast-Azure-HubSpoke-LabBuilder](https://github.com/PieterbasNagengast/Azure-HubSpoke-LabBuilder?tab=readme-ov-file#topology-drawing---hub--spoke)
+
+## Field Notes
+* For cross region connectivity, verify global mesh is enabled (off by default)
+* For connectivity issues between regions also check the region scope to make sure AVNM has the right scope
+* Remember to deploy the configuration to take effect
 
 # Virtual WAN
 Dive into the documentation and best practices for deploying and managing Azure Virtual WAN.
