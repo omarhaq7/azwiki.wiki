@@ -138,17 +138,17 @@ Understand how to use Azure Virtual Network Manager to secure, connect, and simp
 * [vWAN-and-AVNM-For-Red-Blue](https://github.com/Danieleg82/vWAN-and-AVNM-For-Red-Blue)
 * [PieterbasNagengast-Azure-HubSpoke-LabBuilder](https://github.com/PieterbasNagengast/Azure-HubSpoke-LabBuilder?tab=readme-ov-file#topology-drawing---hub--spoke)
 
-## Field Notes
-* For cross region connectivity, verify global mesh is enabled (off by default)
-* For connectivity issues between regions also check the region scope to make sure AVNM has the right scope
-* Remember to deploy the configuration to take effect
-
 # Azure Virtual Network Manager
 - [Securing Your Virtual Networks with Azure Virtual Network Manager - Microsoft Community Hub](https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/securing-your-virtual-networks-with-azure-virtual-network/ba-p/2241581)
 - [Quickstart: Create a mesh network topology with Azure Virtual Network Manager using Terraform](https://learn.microsoft.com/en-us/azure/virtual-network-manager/quickstart-create-mesh-with-terraform)
 
 ## Connectivity & Routing
 [Azure Virtual Network Manager – Routing Configuration](https://aidanfinn.com/?p=23613&amp)
+
+## Field Notes
+* For cross region connectivity, verify global mesh is enabled (off by default)
+* For connectivity issues between regions also check the region scope to make sure AVNM has the right scope
+* Remember to deploy the configuration to take effect
 
 ## Security Admin Rules Overview
 
