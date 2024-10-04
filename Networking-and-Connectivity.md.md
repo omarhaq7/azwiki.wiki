@@ -143,6 +143,45 @@ Understand how to use Azure Virtual Network Manager to secure, connect, and simp
 * For connectivity issues between regions also check the region scope to make sure AVNM has the right scope
 * Remember to deploy the configuration to take effect
 
+# Azure Virtual Network Manager
+- [Securing Your Virtual Networks with Azure Virtual Network Manager - Microsoft Community Hub](https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/securing-your-virtual-networks-with-azure-virtual-network/ba-p/2241581)
+- [Quickstart: Create a mesh network topology with Azure Virtual Network Manager using Terraform](https://learn.microsoft.com/en-us/azure/virtual-network-manager/quickstart-create-mesh-with-terraform)
+
+## Connectivity & Routing
+[Azure Virtual Network Manager – Routing Configuration](https://aidanfinn.com/?p=23613&amp)
+
+## Security Admin Rules Overview
+
+Security admin rules offer a flexible way to manage network traffic across your Azure environment, providing mechanisms not only to block risky traffic but also to ensure essential services continue running smoothly.
+
+### Key Uses of Security Admin Rules
+- **Blocking Risky Traffic**: Admin rules can be employed to block unwanted or risky traffic organization-wide.
+- **Force-Allowing Essential Traffic**: For scenarios where certain services must continue running (e.g., software updates for VMs), admin rules can force-allow traffic on specified ports, overriding any conflicting NSG configurations.
+
+### Types of Actions
+Admin rules can be defined to perform one of three actions on the traffic:
+- **Allow**: These rules are evaluated before NSG rules. If a match is found, NSG rules can still alter the traffic flow.
+- **Always Allow**: Traffic matching these rules is directly allowed to the resource, bypassing further evaluation by NSG rules. This is crucial for ensuring vital traffic isn't denied.
+- **Deny**: These rules stop the traffic outright, irrespective of NSG configurations, offering a strong tool for default security measures.
+
+### Priority and Evaluation
+- When multiple admin rules are applied, **priority determines the outcome**; lower priority numbers take precedence.
+- Admin rules take priority over NSG rules, ensuring admin-level policies are enforced without interference.
+- Admin rules are **stateful**, allowing for basic packet filtering based on protocol, source, and destination.
+
+### **Azure Virtual Network Manager (AVNM) Scope and Capabilities**
+
+#### Current Scope
+- AVNM currently focuses on managing Virtual Networks (VNets) within specified subscriptions and/or management groups (MGs).
+- The network groups formed by AVNM currently support VNets exclusively.
+
+#### Hierarchical Management
+- AVNM allows for hierarchical scope definition, enabling both high-level oversight and granular management within sub-scopes.
+- This structure permits network admin teams to enforce broad policies or connectivity rules, while allowing individual teams the flexibility to manage their segments according to specific needs.
+
+By leveraging these insights and tools, Azure administrators can effectively safeguard their cloud environments while maintaining the necessary flexibility for operational continuity and security compliance.
+
+
 # Virtual WAN
 Dive into the documentation and best practices for deploying and managing Azure Virtual WAN.
 
