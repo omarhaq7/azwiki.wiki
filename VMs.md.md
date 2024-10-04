@@ -19,7 +19,10 @@
 # VM Networking
 * [Microsoft Azure Network Adapter overview](https://learn.microsoft.com/en-us/azure/virtual-network/accelerated-networking-mana-overview)
 
-# Operations
+# Operations & Troubleshooting
+## Connectivity Problems
+* [Troubleshoot Azure VM connectivity problems](https://learn.microsoft.com/en-us/azure/virtual-network/troubleshoot-vm-connectivity)
+
 ## Image Management
 https://learn.microsoft.com/en-us/azure/virtual-machines/windows/prepare-for-upload-vhd-image
 https://learn.microsoft.com/en-us/azure/virtual-machines/windows/tutorial-custom-images
