@@ -5,20 +5,6 @@
 **AML**
 * [MachineLearningWorkspaceData Class](https://learn.microsoft.com/en-us/dotnet/api/azure.resourcemanager.machinelearning.machinelearningworkspacedata?view=azure-dotnet)
 
-# Compute
-## Compute in AML
-**Compute Instances**
-* [Tutorial: Create resources you need to get started](https://learn.microsoft.com/en-us/azure/machine-learning/quickstart-create-resources?view=azureml-api-2#create-a-compute-instance)
-* [What is an Azure Machine Learning compute instance?](https://learn.microsoft.com/en-us/azure/machine-learning/concept-compute-instance?view=azureml-api-2)
-
-**Compute Targets**
-[What are compute targets in Azure Machine Learning?](https://learn.microsoft.com/en-us/azure/machine-learning/concept-compute-target?view=azureml-api-2#azure-machine-learning-compute-managed)
-
-**AML Compute**
-* [CLI (v2) compute cluster (AmlCompute) YAML schema](https://learn.microsoft.com/en-us/azure/machine-learning/reference-yaml-compute-aml?view=azureml-api-2)
-* [AmlCompute Class](https://learn.microsoft.com/en-us/python/api/azureml-core/azureml.core.compute.amlcompute%28class%29?view=azure-ml-py)
-* [az ml compute](https://learn.microsoft.com/en-us/cli/azure/ml/compute?view=azure-cli-latest#az-ml-compute-create)
-
 
 # Networking in Azure AI Services
 ## General
