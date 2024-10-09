@@ -27,6 +27,16 @@
 https://learn.microsoft.com/en-us/azure/virtual-machines/windows/prepare-for-upload-vhd-image
 https://learn.microsoft.com/en-us/azure/virtual-machines/windows/tutorial-custom-images
 
+**Compute Gallery CLI Reference**
+* https://learn.microsoft.com/en-us/cli/azure/sig/image-definition?view=azure-cli-latest
+
+**Working with Packer**
+* https://developer.hashicorp.com/packer/integrations/hashicorp/azure/latest/components/builder/arm#shared-image-gallery-destination
+* [Using Packer to create Azure Machine Images](https://jakewalsh.co.uk/using-packer-to-create-azure-machine-images/)
+
+**Terraform Examples**
+* [Terraform - Azure Compute Gallery Deployment and Image Management](https://www.jorgebernhardt.com/terraform-azure-computer-gallery/)
+
 **VHDs & Image Gallery Alternatives**
 * [Create a managed disk from a VHD file in a storage account in the same subscription with CLI (Linux)](https://learn.microsoft.com/en-us/azure/virtual-machines/scripts/create-managed-disk-from-vhd)
 * [Bringing and creating Linux images in Azure](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/imaging)
