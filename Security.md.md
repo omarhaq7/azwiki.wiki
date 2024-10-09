@@ -5,6 +5,10 @@
 # KeyVault
 * https://github.com/shibayan/keyvault-acmebot (cert generator & manager)
 
+**Key Vault Throttling Guidance**
+* [Azure Key Vault throttling guidance](https://learn.microsoft.com/en-us/azure/key-vault/general/overview-throttling)
+[Azure Key Vault service limits](https://learn.microsoft.com/en-us/azure/key-vault/general/service-limits)
+
 # Defender for Cloud
 ## Overview
 * https://learn.microsoft.com/en-us/azure/defender-for-cloud/critical-assets-protection
