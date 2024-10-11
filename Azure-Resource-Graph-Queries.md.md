@@ -230,6 +230,19 @@ Resources
 ## List VMs affected by Live Migrations or Provisioning Failures
 ```kql
 HealthResources
+| where type == "microsoft.resourcehealth/resourceannotations"
+| where properties.category in ('Unplanned', 'Error', 'Degraded', 'Incident', 'Other') or properties.context != 'Customer Initiated'
+| project ResourceId = tolower(tostring(properties.targetResourceId)), HealthEvent = tostring(properties.reason), Region = location, OccurredTime = tostring(properties.occurredTime)
+| extend VMName = tostring(split(ResourceId, "/")[8])
+| project VMName, ResourceId, Region, HealthEvent, OccurredTime
+| summarize count() by VMName, HealthEvent, Region, OccurredTime
+| order by ['count_'] desc
+```
+
+
+## Summary of VMs affected by Live Migrations or Provisioning Failures
+```kql
+HealthResources
 | where type == "microsoft.resourcehealth/resourceannotations"
 | where  properties.category == 'Unplanned' and  properties.context != 'Customer Initiated'
 | project ResourceId = tolower(tostring(properties.targetResourceId)), Annotation = tostring(properties.reason)
