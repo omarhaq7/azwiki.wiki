@@ -124,7 +124,12 @@ Understand how to use Azure Virtual Network Manager to secure, connect, and simp
 ## General
 **Overview Docs**
 * [Hub-spoke network topology in Azure](https://learn.microsoft.com/en-us/azure/architecture/networking/architecture/hub-spoke?tabs=cli)
+
+**Security Admin Rules**
 * [Securing your Azure Networks with AVNM Security Admin Rules and VNet Flow Logs](https://techcommunity.microsoft.com/t5/azure-networking-blog/securing-your-azure-networks-with-avnm-security-admin-rules-and/ba-p/4062349)
+
+**IP Address Management**
+* [Optimize Azure Landing Zone with Azure Virtual Network Manager IP Address Management](https://techcommunity.microsoft.com/t5/azure-networking-blog/optimize-azure-landing-zone-with-azure-virtual-network-manager/ba-p/4262040)
 
 ## Key Concepts
 **Peering**
