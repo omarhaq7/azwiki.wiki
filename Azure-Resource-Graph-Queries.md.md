@@ -226,6 +226,22 @@ Resources
 | order by location asc
 ```
 
+# Azure Resource Graph Queries - Health Events
+## List VMs affected by Live Migrations or Provisioning Failures
+```kql
+HealthResources
+| where type == "microsoft.resourcehealth/resourceannotations"
+| where  properties.category == 'Unplanned' and  properties.context != 'Customer Initiated'
+| project ResourceId = tolower(tostring(properties.targetResourceId)), Annotation = tostring(properties.reason)
+| join (
+    HealthResources
+    | where type == 'microsoft.resourcehealth/availabilitystatuses'
+    | project ResourceId = tolower(tostring(properties.targetResourceId)), AvailabilityState = tostring(properties.availabilityState)) on ResourceId
+| project ResourceId, AvailabilityState, Annotation
+| summarize count() by Annotation
+| order by ['count_'] desc
+```
+
 # Azure Resource Graph Queries - Azure Compute Gallery
 
 ## List images and include image definition, compute gallery name, region and replica
