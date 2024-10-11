@@ -172,6 +172,7 @@ Containers and microservices are foundational to modern application development 
 - [KQL Queries](KQL.md)
 - [Disaster Recovery and Backup](Disaster-Recovery-and-Backup.md)
 - [Update Manager](Update-Manager.md)
+- [Quota Management](QuotaManagement.md)
 
 
 </details>
