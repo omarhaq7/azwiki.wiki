@@ -1,0 +1,1 @@
+https://arsenvlad.medium.com/azure-quota-rest-api-comparing-microsoft-quota-vs-microsoft-capacity-553f5880650c
