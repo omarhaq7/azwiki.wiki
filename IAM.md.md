@@ -1,7 +1,11 @@
 # Entra ID
 ## Blogs
+**General Blogs**
 * https://entra.news/
-https://techcommunity.microsoft.com/t5/microsoft-security-experts-blog/welcome-to-the-microsoft-defender-experts-ninja-hub/ba-p/4061509
+* https://techcommunity.microsoft.com/t5/microsoft-security-experts-blog/welcome-to-the-microsoft-defender-experts-ninja-hub/ba-p/4061509
+
+**Mapping AWS IAM Concepts to Azure**
+* [Mapping AWS IAM concepts to similar ones in Azure](https://techcommunity.microsoft.com/t5/fasttrack-for-azure/mapping-aws-iam-concepts-to-similar-ones-in-azure/ba-p/3612216)
 
 
 ## Entra ID Overview & Deep Dive Docs
