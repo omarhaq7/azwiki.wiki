@@ -21,6 +21,8 @@
 
 # Additional Resources
 ## Labs, guides and cheetsheets
+* [Explore developer tools for workspace interaction](https://microsoftlearning.github.io/mslearn-azure-ml/Instructions/02-Explore-developer-tools.html#create-a-compute-instance-with-the-azure-cli)
+* [AminSaied-AML](https://aminsaied.github.io/docs/category/azure-ml)
 * [Python Cheat Sheet](https://azure.github.io/azureml-cheatsheets/docs/cheatsheets/python/v1/cheatsheet)
 
 
