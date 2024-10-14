@@ -23,6 +23,9 @@
 * http://netsekure.org/2010/03/tls-overhead/ (TLS Overhead explanation)
 * [What is OCSP and how does it work?](https://blog.ascertia.com/what-is-ocsp-and-how-does-it-work)
 
+**Self-Signed Certificates**
+* [How to Create Azure Service Principal with Certificates (PowerShell)](https://adamtheautomator.com/service-principal-certificates/)
+
 ## Trusted Signing
 * [What is Trusted Signing?](https://learn.microsoft.com/en-us/azure/trusted-signing/overview)
 * [Trusted Signing is in Public Preview](https://techcommunity.microsoft.com/t5/security-compliance-and-identity/trusted-signing-is-in-public-preview/ba-p/4103457)
