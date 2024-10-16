@@ -32,3 +32,6 @@
 # Operations
 ## Troubleshooting
 * [Troubleshooting environment issues](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-troubleshoot-environments?view=azureml-api-2)
+
+**Conda Issues**
+* Issue: In some cases a customer might get a 429 licensing error when building their environment. The problem is that some dependencies are being downloaded from the default channel and that is blocker for some enterprises since they dont have a license. This can be addressed by using the conda-forge (which was already being used) and also a nodefaults channel, which forces to always use conda-forge.
