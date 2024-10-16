@@ -10,10 +10,6 @@
 ## General
 * [Configure Azure AI services virtual networks](https://learn.microsoft.com/en-us/azure/ai-services/cognitive-services-virtual-networks?tabs=portal)
 
-## OpenAI
-* [Azure OpenAI Private Endpoints: Connecting Across VNET’s](https://techcommunity.microsoft.com/t5/azure-architecture-blog/azure-openai-private-endpoints-connecting-across-vnet-s/ba-p/3913325)
-* [Securely use Azure OpenAI On Your Data](https://learn.microsoft.com/en-us/azure/ai-services/openai/how-to/use-your-data-securely#disable-public-network-access-1)
-
 ## Azure AI Search
 * [Configure an IP firewall for Azure AI Search](https://learn.microsoft.com/en-us/azure/search/service-configure-firewall)
 
