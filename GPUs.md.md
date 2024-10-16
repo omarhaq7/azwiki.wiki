@@ -18,6 +18,9 @@
 * https://learn.microsoft.com/en-us/azure/virtual-machines/nva10v5-series 
 * https://learn.microsoft.com/en-us/azure/virtual-machines/nct4-v3-series
 
+## GPU Instances for AI Workloads
+* [ND H200 v5 series Launch Blog](https://azure.microsoft.com/en-us/blog/microsoft-launches-latest-azure-virtual-machines-optimized-for-ai-supercomputing-the-nd-h200-v5-series/)
+
 ## Field Notes
 * The A10 solution provides a way to assign a partial GPU to the VM whereas the T4 utilizes the entire GPU via a passthrough assignment (DDA).  The largest A10 has 22GiB of VRAM with ECC enabled whereas the T4 has a total of 16GiB of VRAM without ECC.  
 
