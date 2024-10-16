@@ -15,6 +15,9 @@
 * [AmlCompute Class](https://learn.microsoft.com/en-us/python/api/azureml-core/azureml.core.compute.amlcompute%28class%29?view=azure-ml-py)
 * [az ml compute](https://learn.microsoft.com/en-us/cli/azure/ml/compute?view=azure-cli-latest#az-ml-compute-create)
 
+## Model Catalog
+* [Model Catalog and Collections](https://learn.microsoft.com/en-us/azure/machine-learning/concept-model-catalog?view=azureml-api-2)
+
 ## Authentication in AML
 * [Set up authentication for Azure Machine Learning resources and workflows](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-setup-authentication?view=azureml-api-2&tabs=sdk#use-interactive-authentication)
 
