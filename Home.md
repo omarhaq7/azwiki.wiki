@@ -263,6 +263,7 @@ Comprehensive management and robust operations are the backbones of Azure infras
 <summary><b>Data, AI & Copilot</summary>
 
 - [AI](AI.md)
+- [Azure OpenAI](AzureOpenAI.md)
 - [AML](AML.md)
 - [Databricks](Databricks.md)
 - [SQL](SQL.md)
