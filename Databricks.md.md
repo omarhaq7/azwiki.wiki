@@ -15,6 +15,7 @@
 * https://community.databricks.com/t5/data-engineering/relationship-between-databricks-account-and-azure-resources/td-p/9068
 
 ## Compute Instances & Sizing
+**General**
 * https://azure.microsoft.com/en-us/pricing/details/databricks/#instances
 * https://learn.microsoft.com/en-us/azure/databricks/cheat-sheet/compute
 * https://learn.microsoft.com/en-us/azure/databricks/compute/cluster-config-best-practices#--compute-sizing-examples
