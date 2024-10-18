@@ -16,8 +16,17 @@
 **Security Best Practices**
 * [Allow or block B2B collaboration with organizations](https://learn.microsoft.com/en-us/entra/external-id/allow-deny-list#set-the-allow-or-blocklist-policy-in-the-portal)
 
-## Workload Identities
+# Managed Identities & Workload Identities
+## Overview & Key Concepts
+**General**
+* [What are managed identities for Azure resources?](https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/overview#managed-identity-types)
 * https://www.cloud-architekt.net/entra-workload-id-introduction-and-delegation/
+
+**Signing in using Managed Identities**
+* [Sign into Azure with a managed identity using the Azure CLI](https://learn.microsoft.com/en-us/cli/azure/authenticate-azure-cli-managed-identity)
+
+## MSAL & Managed Identities
+* [Using Managed Identities with MSAL](https://learn.microsoft.com/en-us/entra/msal/python/advanced/managed-identity)
 
 ## Service Principals and App Registrations
 * [Convert single-tenant app to multitenant on Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/identity-platform/howto-convert-app-to-be-multi-tenant)
