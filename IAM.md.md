@@ -21,6 +21,16 @@
 **General**
 * [What are managed identities for Azure resources?](https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/overview#managed-identity-types)
 * https://www.cloud-architekt.net/entra-workload-id-introduction-and-delegation/
+[Connecting from your application to resources without handling credentials](https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/overview-for-developers?tabs=dotnet)
+
+*System vs User-assigned**
+* [Choosing system or user-assigned managed identities](https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/managed-identity-best-practice-recommendations#choosing-system-or-user-assigned-managed-identities)
+
+**User-assigned**
+[Manage user-assigned managed identities](Choosing system or user-assigned managed identities)
+
+**Deep Dives & Trainings**
+[https://www.youtube.com/watch?v=rC1TV0_sIrM](https://www.youtube.com/watch?v=rC1TV0_sIrM)
 
 **Signing in using Managed Identities**
 * [Sign into Azure with a managed identity using the Azure CLI](https://learn.microsoft.com/en-us/cli/azure/authenticate-azure-cli-managed-identity)
