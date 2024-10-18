@@ -10,6 +10,12 @@ This page serves as a quick reference for the most frequently used Azure CLI com
 - Logged in to your Azure account (`az login`)
 
 ## Common Commands
+### Sign-in 
+
+- **Sign in using managed identity**: 'az login --identity'
+- **Sign in using user-assigned managed identity**: 'az login --identity --username <client_id|object_id|resource_id>'
+
+
 
 ### Resource Management
 - **Create a resource group**: `az group create --name <GroupName> --location <Location>`
