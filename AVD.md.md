@@ -1,14 +1,18 @@
 ## Overview
 https://github.com/Azure/avdaccelerator/
 
-## MMR
+## Core Concepts
+**MMR (Multi-media Redirects)**
 * https://aka.ms/avdmmr/msi
 * https://learn.microsoft.com/en-us/azure/virtual-desktop/troubleshoot-multimedia-redirection#known-issues-and-limitations
 <img width="320" alt="image" src="https://github.com/omarhaq7/azwiki/assets/116299060/f17aa5eb-23b7-4a52-93d0-b9b14ac4360d">
 
-## Modifying Hostnames
+**Modifying Hostnames**
 > Note: Modifying hostname is useful in cases where you have a developer that needs access to more than one application group. This reduces the need for multiple application groups which can quickly grow.
 * [View and modify hostnames](https://learn.microsoft.com/en-us/azure/virtual-network/virtual-networks-viewing-and-modifying-hostnames)
+
+**Windows App**
+* [Windows App](https://learn.microsoft.com/en-us/windows-app/overview)
 
 ## Azure Virtual Desktop Group Policy Settings
 
