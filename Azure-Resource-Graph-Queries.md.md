@@ -44,7 +44,7 @@ resourcecontainerchanges
 
 ## List Running VMs with OS, Extensions, Tags and Disk Details
 
-``kql
+```kql
 Resources
 | where type == 'microsoft.compute/virtualmachines'
 | extend powerState = tostring(properties.extended.instanceView.powerState.code),
