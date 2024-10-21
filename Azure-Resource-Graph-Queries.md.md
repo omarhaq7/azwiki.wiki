@@ -42,6 +42,45 @@ resourcecontainerchanges
 
 # Azure Resource Graph Queries - Compute
 
+## List Running VMs with OS, Extensions, Tags and Disk Details
+
+``kql
+Resources
+| where type == 'microsoft.compute/virtualmachines'
+| extend powerState = tostring(properties.extended.instanceView.powerState.code),
+          os = properties.storageProfile.osDisk.osType,
+          sourceImagePublisher = properties.storageProfile.imageReference.publisher,
+          sourceImageOffer = properties.storageProfile.imageReference.offer,
+          sourceImagePlan = properties.storageProfile.imageReference.sku,
+          dataDisks = properties.storageProfile.dataDisks,
+          tags = tags
+| where tolower(powerState) == 'powerstate/running'
+| project vmName = name,
+          vmLocation = location,
+          vmResourceGroup = resourceGroup,
+          os,
+          sourceImagePublisher,
+          sourceImageOffer,
+          sourceImagePlan,
+          numberOfDataDisks = array_length(dataDisks),
+          osDiskCaching = properties.storageProfile.osDisk.caching,
+          osDiskId = tostring(properties.storageProfile.osDisk.managedDisk.id),
+          tags,
+          powerState
+| join kind=leftouter (
+    Resources
+    | where type == 'microsoft.compute/disks'
+    | project osDiskId = id,
+              osDiskSku = sku.name
+) on osDiskId
+| join kind=leftouter (
+    Resources
+    | where type == 'microsoft.compute/virtualmachines/extensions'
+    | summarize vmExtensions = make_list(name) by vmName = extract(".+/virtualMachines/(.*?)/extensions", 1, id)
+) on vmName
+| project vmName, vmLocation, vmResourceGroup, os, sourceImagePublisher, sourceImageOffer, sourceImagePlan, numberOfDataDisks, osDiskCaching, osDiskSku, vmExtensions, tags, powerState
+```
+
 ## List VM SKUs and include subscription, resource group and region
 ```kql
 Resources
