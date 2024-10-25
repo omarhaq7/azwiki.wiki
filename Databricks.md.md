@@ -20,6 +20,9 @@
 * https://learn.microsoft.com/en-us/azure/databricks/cheat-sheet/compute
 * https://learn.microsoft.com/en-us/azure/databricks/compute/cluster-config-best-practices#--compute-sizing-examples
 
+**Cobalt & ARM Instances**
+* [Announcing Azure Cobalt 100 VMs: Powering the Future of Azure Databricks](https://www.databricks.com/blog/announcing-azure-cobalt-100-vms-powering-future-azure-databricks)
+
 ## Data Connectivity
 [Connect to Amazon S3](https://learn.microsoft.com/en-us/azure/databricks/connect/storage/amazon-s3)
 
