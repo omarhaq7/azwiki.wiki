@@ -205,10 +205,11 @@ Dive into the documentation and best practices for deploying and managing Azure 
 - [Routing Intent](https://learn.microsoft.com/en-us/azure/virtual-wan/how-to-routing-policies)
 - [VWAN Traffic Patterns](https://techcommunity.microsoft.com/t5/azure-networking-blog/virtual-wan-traffic-flow-patterns/ba-p/4102655?WT.mc_id=DT-MVP-5001664)
 
-## Security
+## Security & Secure Hub
 - [Secure Hub Overview](https://learn.microsoft.com/en-us/azure/firewall-manager/secured-virtual-hub?toc=%2Fazure%2Fvirtual-wan%2Ftoc.json&bc=%2Fazure%2Fvirtual-wan%2Fbreadcrumb%2Ftoc.json)
 [Comparison: Hub vs Secure Virtual Hub](https://learn.microsoft.com/en-us/azure/firewall-manager/vhubs-and-vnets)
 [Best practices to secure your Azure Virtual WAN](https://techcommunity.microsoft.com/t5/marketplace-blog/best-practices-to-secure-your-azure-virtual-wan/ba-p/3695803)
+* [Deploy a new Azure Firewall with availability zones to an existing hub](https://learn.microsoft.com/en-us/azure/firewall-manager/secure-cloud-network-powershell#deploy-a-new-azure-firewall-with-availability-zones-to-an-existing-hub)
 
 ## Scenarios & Reference Architectures
 - [Route traffic through an NVA](https://learn.microsoft.com/en-us/azure/virtual-wan/scenario-route-through-nva)
@@ -248,3 +249,6 @@ Utilize Terraform to automate the provisioning and management of your Azure netw
 
 - [azurerm_virtual_wan - Terraform Registry](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/virtual_wan)
 - [Sample Virtual WAN Terraform Repository](https://github.com/kaysalawu/azure-network-terraform/tree/main/2-virtual-wan)
+
+# Cross Cloud Connectivity
+* [How to easily set up a VPN between Azure and AWS using managed services](https://techcommunity.microsoft.com/t5/startups-at-microsoft/how-to-easily-set-up-a-vpn-between-azure-and-aws-using-managed/ba-p/4278966)
