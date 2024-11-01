@@ -16,6 +16,9 @@
 # Disks
 * https://learn.microsoft.com/en-us/azure/virtual-machines/disks-enable-performance?tabs=azure-cli
 
+**Disk Resizing**
+[Expand without downtime](https://learn.microsoft.com/en-us/azure/virtual-machines/windows/expand-os-disk#expand-without-downtime)
+
 # VM Networking
 * [Microsoft Azure Network Adapter overview](https://learn.microsoft.com/en-us/azure/virtual-network/accelerated-networking-mana-overview)
 
