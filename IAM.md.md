@@ -93,6 +93,14 @@ Misc Items
 ## Classic Administrators
 https://learn.microsoft.com/en-us/azure/role-based-access-control/classic-administrators?tabs=azure-resource-graph#list-classic-administrators
 
+# Application IAM Using Entra
+## App Roles & API Protection
+* [Add app roles to your application and receive them in the token](https://learn.microsoft.com/en-us/entra/identity-platform/howto-add-app-roles-in-apps)
+* [Protected web API: App registration](https://learn.microsoft.com/en-us/entra/identity-platform/scenario-protected-web-api-app-registration)
+
+## Group Claims for Applications
+* [Configure group claims for applications by using Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-fed-group-claims)
+
 # Cybersecurity 
 * [Hunting in Azure subscriptions](https://techcommunity.microsoft.com/t5/microsoft-security-experts-blog/hunting-in-azure-subscriptions/ba-p/4125875)
 * [Token tactics: How to prevent, detect, and respond to cloud token theft](https://www.microsoft.com/en-us/security/blog/2022/11/16/token-tactics-how-to-prevent-detect-and-respond-to-cloud-token-theft/)
