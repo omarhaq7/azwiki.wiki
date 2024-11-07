@@ -15,6 +15,9 @@
 * [AmlCompute Class](https://learn.microsoft.com/en-us/python/api/azureml-core/azureml.core.compute.amlcompute%28class%29?view=azure-ml-py)
 * [az ml compute](https://learn.microsoft.com/en-us/cli/azure/ml/compute?view=azure-cli-latest#az-ml-compute-create)
 
+## Security Recommendations
+* [Azure Machine Learning best practices for enterprise security](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/azure-best-practices/ai-machine-learning-enterprise-security)
+
 ## Model Catalog
 * [Model Catalog and Collections](https://learn.microsoft.com/en-us/azure/machine-learning/concept-model-catalog?view=azureml-api-2)
 
