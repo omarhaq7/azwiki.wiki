@@ -15,6 +15,12 @@
 * https://techcommunity.microsoft.com/t5/fasttrack-for-azure/a-practical-guide-to-zone-redundant-aks-clusters-and-storage/ba-p/4036254
 * [AKS baseline for multiregion clusters](https://learn.microsoft.com/en-us/azure/architecture/reference-architectures/containers/aks-multi-region/aks-multi-cluster)
 
+## Open Policy Agent / Gatekeeper
+* [Understand Azure Policy for Kubernetes clusters](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/policy-for-kubernetes)
+* [Open Policy Agent](https://github.com/open-policy-agent/opa)
+* [OPA Docs](https://www.openpolicyagent.org/docs/latest/)
+* [Creating Custom OPA Policies with Azure Policy](https://jfarrell.net/2022/09/16/creating-custom-opa-policies-with-azure-policy/)
+
 ## Container Registry
 * [Registry Concepts](https://learn.microsoft.com/en-us/azure/container-registry/container-registry-concepts)
 * [Get repositories in a registry](https://learn.microsoft.com/en-us/rest/api/containerregistry/repository/get-list?view=rest-containerregistry-2019-08-15&tabs=HTTP#get-repositories-in-a-registry)
