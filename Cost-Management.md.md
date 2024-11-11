@@ -9,6 +9,10 @@ Learn how to export Azure cost management data with this tutorial:
 > 
 <img width="1255" alt="image" src="https://github.com/omarhaq7/azwiki/assets/116299060/01851b2d-db09-4197-9ea1-fda00365444d">
 
+**Exporting via CLI**
+* [az costmanagement export](https://learn.microsoft.com/en-us/cli/azure/costmanagement/export?view=azure-cli-latest)
+* [Get usage data with the Azure CLI](https://learn.microsoft.com/en-us/azure/cost-management-billing/automate/get-usage-data-azure-cli)
+
 ## Budget Alerts
 * [Create a budget in the Azure portal](https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/tutorial-acm-create-budgets?tabs=psbudget#create-a-budget-in-the-azure-portal)
 
@@ -41,6 +45,9 @@ Directly access Azure cost and usage data through these APIs:
 - [Reservations Details: List](https://docs.microsoft.com/en-us/rest/api/consumption/reservations-details/list)
 - [Reservations Summaries: List](https://docs.microsoft.com/en-us/rest/api/consumption/reservations-summaries/list)
 - [Usage Details: List (Amortized and Actual Cost)](https://docs.microsoft.com/en-us/rest/api/consumption/usage-details/list)
+
+**Exports API**
+* [Exports - Get](https://learn.microsoft.com/en-us/rest/api/cost-management/exports/get?view=rest-cost-management-2023-11-01&tabs=HTTP)
 
 **Examples**
 * [Azure Cost Management JSON Body Examples](https://www.cloudsma.com/2021/03/azure-cost-management-json-body-examples/)
