@@ -69,6 +69,9 @@
 ## AKS & Entra Integration
 * [How AKS authentication integrates & works with Entra ID](https://matthiasguentert.net/how-aks-authentication-integrates-and-works-with-microsoft-entra-id/)
 
+## Pod Sandboxing
+* [Pod Sandboxing (preview) with Azure Kubernetes Service (AKS)](https://learn.microsoft.com/en-us/azure/aks/use-pod-sandboxing)
+
 ***
 
 # AKS GPU
