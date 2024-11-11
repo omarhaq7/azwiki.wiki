@@ -5,6 +5,9 @@
 **AML**
 * [MachineLearningWorkspaceData Class](https://learn.microsoft.com/en-us/dotnet/api/azure.resourcemanager.machinelearning.machinelearningworkspacedata?view=azure-dotnet)
 
+# AI Security
+* [Generative AI Security Top Considerations (YouTube)](https://www.youtube.com/watch?v=NuSL-FwviIQ)
+* [Planning red teaming for large language models (LLMs) and their applications](https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/red-teaming)
 
 # Networking in Azure AI Services
 ## General
