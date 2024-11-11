@@ -16,6 +16,9 @@
 **Security Best Practices**
 * [Allow or block B2B collaboration with organizations](https://learn.microsoft.com/en-us/entra/external-id/allow-deny-list#set-the-allow-or-blocklist-policy-in-the-portal)
 
+## Smart Lockout
+* [Protect user accounts from attacks with Microsoft Entra smart lockout](https://learn.microsoft.com/en-us/entra/identity/authentication/howto-password-smart-lockout)
+
 # Managed Identities & Workload Identities
 ## Overview & Key Concepts
 **General**
