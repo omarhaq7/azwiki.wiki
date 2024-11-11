@@ -9,6 +9,9 @@
 * [Azure Inventory Workbook](https://www.cloudsma.com/2020/10/ultimate-azure-inventory-dashboard/)
 * [GitHub Repo](https://github.com/scautomation/Azure-Inventory-Workbook)
 
+**Azure VM Disk Volumes**
+* [ Azure Virtual Machine Volumes Workbook](https://github.com/ElanShudnow/AzureCode/tree/main/Workbooks/Azure%20Virtual%20Machine%20Volumes)
+
 **Compute Specific Workbooks**
 * [Create interactive reports with VM insights workbooks](https://learn.microsoft.com/en-us/azure/azure-monitor/vm/vminsights-workbooks)
 
