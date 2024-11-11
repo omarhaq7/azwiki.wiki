@@ -26,6 +26,10 @@
 ## Data Connectivity
 [Connect to Amazon S3](https://learn.microsoft.com/en-us/azure/databricks/connect/storage/amazon-s3)
 
+## Cost Management & Billing
+* [Pricing system table reference](https://learn.microsoft.com/en-us/azure/databricks/admin/system-tables/pricing)
+* [Best practices for cost optimization](https://learn.microsoft.com/en-us/azure/databricks/lakehouse-architecture/cost-optimization/best-practices)
+
 # Networking
 ## General
 https://learn.microsoft.com/en-us/azure/databricks/security/network/classic/on-prem-network
