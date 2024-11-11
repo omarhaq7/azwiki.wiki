@@ -14,7 +14,11 @@
 * [Create a Zonal Virtual Machine in an Azure-selected Zone](https://learn.microsoft.com/en-us/azure/virtual-machines/create-portal-availability-zone#create-a-zonal-virtual-machine-in-an-azure-selected-zone)
 
 # Disks
+## General Topics
 * https://learn.microsoft.com/en-us/azure/virtual-machines/disks-enable-performance?tabs=azure-cli
+
+## Disk Backups
+* [Overview of Azure Disk Backup](https://learn.microsoft.com/en-us/azure/backup/disk-backup-overview)
 
 **Disk Resizing**
 [Expand without downtime](https://learn.microsoft.com/en-us/azure/virtual-machines/windows/expand-os-disk#expand-without-downtime)
