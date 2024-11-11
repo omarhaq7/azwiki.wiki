@@ -1,3 +1,9 @@
+## Architecture Patterns
+* [Azure OpenAI Architecture Patterns and implementation steps](https://techcommunity.microsoft.com/blog/azure-ai-services-blog/azure-openai-architecture-patterns-and-implementation-steps/3979934)
+
+## AOAI Landing Zones
+[Azure OpenAI Landing Zone reference architecture](https://techcommunity.microsoft.com/blog/azurearchitectureblog/azure-openai-landing-zone-reference-architecture/3882102)
+
 ## Network Connectivity
 * [Azure OpenAI Private Endpoints: Connecting Across VNET’s](https://techcommunity.microsoft.com/t5/azure-architecture-blog/azure-openai-private-endpoints-connecting-across-vnet-s/ba-p/3913325)
 * [Securely use Azure OpenAI On Your Data](https://learn.microsoft.com/en-us/azure/ai-services/openai/how-to/use-your-data-securely#disable-public-network-access-1)
