@@ -1,5 +1,13 @@
+## Overview
+**Deployment Types**
+* [Azure OpenAI deployment types](https://learn.microsoft.com/en-us/azure/ai-services/openai/how-to/deployment-types)
+* [Azure OpenAI Deployment Options and Availability](https://www.linkedin.com/pulse/azure-openai-deployment-options-availability-john-savill-vk0jc/?trackingId=xTFSrRbYSeG250ym53Abnw%3D%3D)
+
 ## Architecture Patterns
 * [Azure OpenAI Architecture Patterns and implementation steps](https://techcommunity.microsoft.com/blog/azure-ai-services-blog/azure-openai-architecture-patterns-and-implementation-steps/3979934)
+
+**Well Architected**
+* [Ensuring Platform Resiliency: The Next Step in AI Deployment](https://techcommunity.microsoft.com/blog/aiplatformblog/ensuring-platform-resiliency-the-next-step-in-ai-deployment/4239906)
 
 ## AOAI Landing Zones
 [Azure OpenAI Landing Zone reference architecture](https://techcommunity.microsoft.com/blog/azurearchitectureblog/azure-openai-landing-zone-reference-architecture/3882102)
