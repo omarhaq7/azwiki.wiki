@@ -24,6 +24,9 @@
 * https://learn.microsoft.com/en-us/azure/frontdoor/front-door-routing-architecture?pivots=front-door-standard-premium
 * https://learn.microsoft.com/en-us/azure/frontdoor/standard-premium/how-to-configure-rule-set
 
+**Routing Methods to Ogrin**
+* [Traffic routing methods to origin](https://learn.microsoft.com/en-us/azure/frontdoor/routing-methods)
+
 ## Logs, Metrics & Analytics
 * [Configure Azure Front Door logs](https://learn.microsoft.com/en-us/azure/frontdoor/standard-premium/how-to-logs)
 * https://learn.microsoft.com/en-us/azure/frontdoor/standard-premium/how-to-reports?tabs=traffic-by-domain#how-to-access-reports
