@@ -3,10 +3,14 @@
 ## General Info
 * https://learn.microsoft.com/en-us/azure/frontdoor/scenarios
 * https://techcommunity.microsoft.com/t5/apps-on-azure-blog/a-b-testing-session-affinity-amp-regional-rules-for-multi-region/ba-p/4088901
+* [Introduction to Azure Front Door](https://learn.microsoft.com/en-us/training/modules/intro-to-azure-front-door/)
 
 **Best Practices and Well-Architected**
 * [Best practices for Front Door](https://learn.microsoft.com/en-us/azure/frontdoor/best-practices)
 * [Azure Well-Architected Framework perspective on Azure Front Door](https://learn.microsoft.com/en-us/azure/well-architected/service-guides/azure-front-door)
+
+**Multitenant Architectures**
+* [Use Azure Front Door in a multitenant solution](https://learn.microsoft.com/en-us/azure/architecture/guide/multitenant/service/front-door)
 
 ## Rulesets & Routing
 * https://learn.microsoft.com/en-us/azure/frontdoor/front-door-routing-architecture?pivots=front-door-standard-premium
