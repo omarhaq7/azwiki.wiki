@@ -1,6 +1,8 @@
 # Overview
 
 ## Drivers
+* [Install NVIDIA GPU drivers on N-series VMs running Windows](https://learn.microsoft.com/en-us/azure/virtual-machines/windows/n-series-driver-setup#nvidia-gridvgpu-drivers)
+* [azhpc-extensions-nvidiaGPU](https://github.com/Azure/azhpc-extensions/blob/master/NvidiaGPU/resources.json)
 * https://learn.microsoft.com/en-us/azure/virtual-machines/windows/n-series-driver-setup
 * https://github.com/Azure/azhpc-extensions/blob/master/NvidiaGPU/resources.json
 
