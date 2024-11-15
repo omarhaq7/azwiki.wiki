@@ -6,6 +6,7 @@
 * [Azure security baseline for API Management](https://learn.microsoft.com/en-us/security/benchmark/azure/baselines/api-management-security-baseline?toc=%2Fazure%2Fapi-management%2F&bc=%2Fazure%2Fapi-management%2Fbreadcrumb%2Ftoc.json)
 * [Building a  comprehensive API  security strategy - Whitepaper](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/microsoft-brand/documents/Building-a-comprehensive-API-security-strategy.pdf)
 * [Recommendations to mitigate OWASP API Security Top 10 threats using API Management](https://learn.microsoft.com/en-us/azure/api-management/mitigate-owasp-api-threats)
+* [Escalating from Reader to Contributor in Azure API Management pt II](https://binarysecurity.no/posts/2024/11/apim-privesc)
 
 **Authentication & Authorization**
 * [Authentication and authorization to APIs in Azure API Management](https://learn.microsoft.com/en-us/azure/api-management/authentication-authorization-overview)
