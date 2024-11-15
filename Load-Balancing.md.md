@@ -5,12 +5,20 @@
 * https://techcommunity.microsoft.com/t5/apps-on-azure-blog/a-b-testing-session-affinity-amp-regional-rules-for-multi-region/ba-p/4088901
 * [Introduction to Azure Front Door](https://learn.microsoft.com/en-us/training/modules/intro-to-azure-front-door/)
 
+**APIM Integration**
+* [Connect Azure Front Door Premium to an Azure API Management with Private Link](https://learn.microsoft.com/en-us/azure/frontdoor/standard-premium/how-to-enable-private-link-apim?pivots=front-door-ps)
+* [Configure Front Door Standard/Premium in front of Azure API Management](https://learn.microsoft.com/en-us/azure/api-management/front-door-api-management)
+* [Integrate Azure Front Door with Azure API Management](https://techcommunity.microsoft.com/blog/azurepaasblog/integrate-azure-front-door-with-azure-api-management/2654925)
+
 **Best Practices and Well-Architected**
 * [Best practices for Front Door](https://learn.microsoft.com/en-us/azure/frontdoor/best-practices)
 * [Azure Well-Architected Framework perspective on Azure Front Door](https://learn.microsoft.com/en-us/azure/well-architected/service-guides/azure-front-door)
 
 **Multitenant Architectures**
 * [Use Azure Front Door in a multitenant solution](https://learn.microsoft.com/en-us/azure/architecture/guide/multitenant/service/front-door)
+
+**Protocol Support**
+* [Azure Front Door WebSocket (preview)](https://learn.microsoft.com/en-us/azure/frontdoor/standard-premium/websocket)
 
 ## Rulesets & Routing
 * https://learn.microsoft.com/en-us/azure/frontdoor/front-door-routing-architecture?pivots=front-door-standard-premium
