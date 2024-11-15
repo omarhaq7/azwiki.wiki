@@ -7,6 +7,8 @@
 **Mapping AWS IAM Concepts to Azure**
 * [Mapping AWS IAM concepts to similar ones in Azure](https://techcommunity.microsoft.com/t5/fasttrack-for-azure/mapping-aws-iam-concepts-to-similar-ones-in-azure/ba-p/3612216)
 
+## User Management
+* [Convert external users to internal users](https://learn.microsoft.com/en-us/entra/identity/users/convert-external-users-internal)
 
 ## Entra ID Overview & Deep Dive Docs
 * https://learn.microsoft.com/en-us/entra/architecture/secure-fundamentals
@@ -103,6 +105,9 @@ https://learn.microsoft.com/en-us/azure/role-based-access-control/classic-admini
 
 ## Group Claims for Applications
 * [Configure group claims for applications by using Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/identity/hybrid/connect/how-to-connect-fed-group-claims)
+
+# Global Secure Access 
+[What is Global Secure Access](https://learn.microsoft.com/en-us/entra/global-secure-access/overview-what-is-global-secure-access)
 
 # Cybersecurity 
 * [Hunting in Azure subscriptions](https://techcommunity.microsoft.com/t5/microsoft-security-experts-blog/hunting-in-azure-subscriptions/ba-p/4125875)
