@@ -20,6 +20,9 @@
 * https://learn.microsoft.com/en-us/azure/databricks/cheat-sheet/compute
 * https://learn.microsoft.com/en-us/azure/databricks/compute/cluster-config-best-practices#--compute-sizing-examples
 
+**Using Spot Instances**
+* [Leverage Unused Compute Capacity for Data + AI With Azure Spot Instances and Azure Databricks](https://www.databricks.com/blog/2021/05/25/leverage-unused-compute-capacity-for-data-ai-with-azure-spot-instances-and-azure-databricks.html)
+
 **Cobalt & ARM Instances**
 * [Announcing Azure Cobalt 100 VMs: Powering the Future of Azure Databricks](https://www.databricks.com/blog/announcing-azure-cobalt-100-vms-powering-future-azure-databricks)
 
