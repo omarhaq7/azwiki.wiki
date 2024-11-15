@@ -5,7 +5,12 @@
 * [Virtual machines selector](https://azure.microsoft.com/en-us/pricing/vm-selector/)
 
 ## Spot VMs
+**General**
+* [Use Azure Spot Virtual Machines](https://learn.microsoft.com/en-us/azure/virtual-machines/spot-vms)
+* [How to build workloads on spot virtual machines](https://learn.microsoft.com/en-us/azure/architecture/guide/spot/spot-eviction)
+
 **Pricing Considerations**
+* [Azure Spot Virtual Machines pricing tool](https://azure.microsoft.com/en-us/pricing/spot-advisor/)
 * [Frequently asked questions about Spot Virtual Machines](https://azure.microsoft.com/en-in/products/virtual-machines/spot#faq)
 ![image](https://github.com/user-attachments/assets/073a29ca-9af8-4b03-bb51-f65f7fe3e95c)
 
