@@ -37,6 +37,8 @@
 
 ### Bastion
 * [Connect to a VM using Bastion and a Linux native client](https://learn.microsoft.com/en-us/azure/bastion/connect-vm-native-client-linux)
+* [Connect to a Linux VM (Using Azure Bastion)](https://learn.microsoft.com/en-us/azure/bastion/connect-vm-native-client-linux#ssh)
+* [Connecting to VMs (useful table to understand how to connect from native clients)](https://learn.microsoft.com/en-us/azure/bastion/native-client#connect)
 
 ### Connectivity Issues / Troubleshooting
 * [Troubleshoot SSH connections to an Azure Linux VM that fails, errors out, or is refused](https://learn.microsoft.com/en-us/troubleshoot/azure/virtual-machines/linux/troubleshoot-ssh-connection)
