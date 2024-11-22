@@ -28,11 +28,25 @@
 **Disk Resizing**
 [Expand without downtime](https://learn.microsoft.com/en-us/azure/virtual-machines/windows/expand-os-disk#expand-without-downtime)
 
-# VM Networking
+## VM/VMSS Connectivity
+
+### Entra Sign in
+* [Sign in to a Linux virtual machine in Azure by using Microsoft Entra ID and OpenSSH](https://learn.microsoft.com/en-us/entra/identity/devices/howto-vm-sign-in-azure-ad-linux)
+
+* [Meet requirements for login with Microsoft Entra ID using OpenSSH certificate-based authentication](https://learn.microsoft.com/en-us/entra/identity/devices/howto-vm-sign-in-azure-ad-linux#meet-requirements-for-login-with-microsoft-entra-id-using-openssh-certificate-based-authentication)
+
+### Bastion
+* [Connect to a VM using Bastion and a Linux native client](https://learn.microsoft.com/en-us/azure/bastion/connect-vm-native-client-linux)
+
+### Connectivity Issues / Troubleshooting
+* [Troubleshoot SSH connections to an Azure Linux VM that fails, errors out, or is refused](https://learn.microsoft.com/en-us/troubleshoot/azure/virtual-machines/linux/troubleshoot-ssh-connection)
+* [Fix Permission denied (publickey) SSH Error in Linux](https://linuxhandbook.com/fix-permission-denied-publickey/)
+
+## VM Networking
 * [Microsoft Azure Network Adapter overview](https://learn.microsoft.com/en-us/azure/virtual-network/accelerated-networking-mana-overview)
 
-# Operations & Troubleshooting
-## Connectivity Problems
+## Operations & Troubleshooting
+### Connectivity Problems
 * [Troubleshoot Azure VM connectivity problems](https://learn.microsoft.com/en-us/azure/virtual-network/troubleshoot-vm-connectivity)
 
 ## Image Management
