@@ -289,3 +289,10 @@ Comprehensive management and robust operations are the backbones of Azure infras
 
 </details>
 
+<details>
+<summary><b>Demo Labs</summary>
+
+- [Demo Labs](DemoLabs.md)
+
+</details>
+
