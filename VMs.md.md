@@ -4,6 +4,9 @@
 * [Virtual Machine series](https://azure.microsoft.com/en-us/pricing/details/virtual-machines/series/)
 * [Virtual machines selector](https://azure.microsoft.com/en-us/pricing/vm-selector/)
 
+## Extensions 
+* [Azure virtual machine extensions and features](https://learn.microsoft.com/en-us/azure/virtual-machines/extensions/overview)
+
 ## Spot VMs
 **General**
 * [Use Azure Spot Virtual Machines](https://learn.microsoft.com/en-us/azure/virtual-machines/spot-vms)
@@ -89,7 +92,7 @@ General Notes
 
 # VMSS
 
-## VMSS Extensions
+## Extensions (specific for VMSS)
 * [Sequence extension provisioning in Virtual Machine Scale Sets](https://learn.microsoft.com/en-us/azure/virtual-machine-scale-sets/virtual-machine-scale-sets-extension-sequencing)
 
 ## Placement Groups & VMSS
