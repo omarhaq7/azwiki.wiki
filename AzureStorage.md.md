@@ -30,6 +30,9 @@
 **Operations & Status Messages
 * [Storage Analytics logged operations and status messages](https://learn.microsoft.com/en-us/rest/api/storageservices/storage-analytics-logged-operations-and-status-messages)
 
+**NVMe**
+* [NVMe-Preflight-Check](https://github.com/Azure/SAP-on-Azure-Scripts-and-Utilities/tree/main/NVMe-Preflight-Check)
+
 ## REST API
 **Operations on Blobs**
 * [Operations on blobs](https://learn.microsoft.com/en-us/rest/api/storageservices/operations-on-blobs)
