@@ -25,6 +25,10 @@
 ## General Topics
 * https://learn.microsoft.com/en-us/azure/virtual-machines/disks-enable-performance?tabs=azure-cli
 
+## NVMe
+* [FAQ for remote NVMe disks](https://learn.microsoft.com/en-us/azure/virtual-machines/enable-nvme-remote-faqs)
+* [NVMe-Preflight-Check](https://github.com/Azure/SAP-on-Azure-Scripts-and-Utilities/tree/main/NVMe-Preflight-Check)
+
 ## Disk Backups
 * [Overview of Azure Disk Backup](https://learn.microsoft.com/en-us/azure/backup/disk-backup-overview)
 
