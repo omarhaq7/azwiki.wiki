@@ -65,7 +65,6 @@ References
 https://github.com/marckean/AzurePolicyWorkshop
 
 
-
 ## Policy Aliases
 * [Azure Policy definition structure aliases](https://learn.microsoft.com/en-us/azure/governance/policy/concepts/definition-structure-alias)
 * `Get-AzPolicyAlias -ListAvailable`
@@ -81,6 +80,10 @@ https://github.com/marckean/AzurePolicyWorkshop
 * [gettek-terraform-azurerm-policy-as-code](https://github.com/gettek/terraform-azurerm-policy-as-code)
 * [globalbao/azure-policy-as-code](https://github.com/globalbao/azure-policy-as-code)
 * [Deploy Microsoft Defender for Cloud via Terraform](https://techcommunity.microsoft.com/t5/microsoft-defender-for-cloud/deploy-microsoft-defender-for-cloud-via-terraform/ba-p/3563710)
+
+## Azure Policy for ARC/Servers/Windows
+* [Use Azure Policy to restrict extensions installation on Windows VMs](https://learn.microsoft.com/en-us/azure/virtual-machines/extensions/extensions-rmpolicy-howto-ps)
+* [Azure Policy built-in definitions for Azure Arc-enabled servers](https://learn.microsoft.com/en-us/azure/azure-arc/servers/policy-reference)
 
 ## Azure Policy for AKS
 * https://www.kristhecodingunicorn.com/post/aks-azure-policy/
