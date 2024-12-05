@@ -79,6 +79,9 @@ NSGs help you filter network traffic to and from Azure resources in an Azure Vir
 - [Tutorial: Filter network traffic with a network security group (NSG) - Azure portal](https://learn.microsoft.com/en-us/azure/virtual-network/tutorial-filter-network-traffic)
 - [Logically segment subnets using NSGs](https://learn.microsoft.com/en-us/azure/security/fundamentals/network-best-practices)
 
+**Perform Bulk Updates**
+* [Perform bulk NSG rule rollout across multiple target NSGs](https://techcommunity.microsoft.com/blog/azureinfrastructureblog/perform-bulk-nsg-rule-rollout-across-multiple-target-nsgs/4120673)
+
 
 ## NSG Flow Logs
 - [VNet flow logs (preview) - Azure Network Watcher](https://learn.microsoft.com/en-us/azure/network-watcher/network-watcher-nsg-flow-logging-portal)
