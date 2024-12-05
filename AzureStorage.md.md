@@ -98,5 +98,5 @@
 ## Security
 * [secure-azure-file-shares-entra-private-access](https://charbelnemnom.com/secure-azure-file-shares-entra-private-access/)
 
-#Elastic SAN
+# Elastic SAN
 * https://learn.microsoft.com/en-us/powershell/module/mpio/?view=windowsserver2022-ps (Note: ESAN uses MPIO interface for performance/availability)
