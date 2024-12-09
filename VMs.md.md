@@ -28,6 +28,8 @@
 ## NVMe
 * [FAQ for remote NVMe disks](https://learn.microsoft.com/en-us/azure/virtual-machines/enable-nvme-remote-faqs)
 * [NVMe-Preflight-Check](https://github.com/Azure/SAP-on-Azure-Scripts-and-Utilities/tree/main/NVMe-Preflight-Check)
+* [Converting Azure Virtual Machines running Windows from SCSI to NVMe](https://techcommunity.microsoft.com/blog/sapapplications/converting-azure-virtual-machines-running-windows-from-scsi-to-nvme/4192583)
+* [Converting Virtual Machines Running Linux from SCSI to NVMe](https://learn.microsoft.com/en-us/azure/virtual-machines/nvme-linux)
 
 ## Disk Backups
 * [Overview of Azure Disk Backup](https://learn.microsoft.com/en-us/azure/backup/disk-backup-overview)
