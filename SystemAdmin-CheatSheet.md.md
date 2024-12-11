@@ -1,3 +1,7 @@
+# VSCode
+## Working with MD files:
+- To preview files: open the Command Palette (Ctrl+Shift+P) --> Markdown: Preview Side-by-Side (Ctrl+K V)
+
 # Linux
 ## Daily Heroes:
 - `ps aux | grep {process}` - Find that sneaky process
