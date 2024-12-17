@@ -42,6 +42,7 @@ Understand the basics of Azure network topology and best practices to get starte
 
 ## DNS & Private Endpoints 
 * [Azure DNS Private resolver deep dive - Alexis Plantin Blog](https://alexisplantin.fr/dns-private-resolver/)
+* [DNS in Microsoft Azure – Private DNS in B2B Scenarios](https://journeyofthegeek.com/2024/12/03/dns-in-microsoft-azure-private-dns-in-b2b-scenarios/)
 
 **Private Endpoints**
 **Network Policies for Private Endpoints**
