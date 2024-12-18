@@ -146,6 +146,7 @@ https://www.microsoft.com/insidetrack/blog/enhancing-microsofts-security-posture
 [Azure Firewall central management](https://learn.microsoft.com/en-us/azure/firewall/central-management)
 
 ## Monitoring, Scaling & Analytics
+* [Azure Firewall monitoring data reference](https://learn.microsoft.com/en-us/azure/firewall/monitor-firewall-reference)
 * [Using Azure Firewall Workbooks](https://learn.microsoft.com/en-us/azure/firewall/firewall-workbook)
 * [New Monitoring and Scaling Updates in Azure Firewall](https://techcommunity.microsoft.com/t5/azure-network-security-blog/announcing-new-monitoring-and-scaling-updates-in-azure-firewall/ba-p/4055166)
 * [Azure Structured Firewall Logs](https://learn.microsoft.com/en-us/azure/firewall/firewall-structured-logs)
