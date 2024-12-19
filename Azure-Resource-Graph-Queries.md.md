@@ -418,4 +418,10 @@ resources
 | where networkACLs_defaultAction =~ 'allow'
 ```
 
+# Azure Firewall
+```kql
+networkresourcechanges
+| where properties contains "microsoft.network/firewallpolicies/rulecollectiongroups"
+| where properties contains "properties.ruleCollections"`
+```
 
