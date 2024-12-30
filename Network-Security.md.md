@@ -126,6 +126,7 @@ Azure Firewall is a managed, cloud-based network security service that protects 
 ## Policies & Rules
 * [Azure Firewall Policy rule sets](https://learn.microsoft.com/en-us/azure/firewall/policy-rule-sets)
 * [Organizing rule collections and rule collection groups in Azure Firewall Policy](https://techcommunity.microsoft.com/t5/azure-network-security-blog/organizing-rule-collections-and-rule-collection-groups-in-azure/ba-p/4138881)
+* [Azure Firewall Policy hierarchy design](https://github.com/erjosito/segmentation-iac/tree/master?tab=readme-ov-file#azure-firewall-policy-hierarchy-design)
 
 **Policy Optimization**
 * https://github.com/erjosito/azure-firewall-rules-scripts/blob/master/Optimize/README.md
