@@ -10,6 +10,7 @@
 ## General Examples
 **General Resources**
 * [awesome-kql](https://github.com/globalbao/awesome-kql/blob/master/README.md)
+* [terenceluk-kusto](https://github.com/terenceluk/Azure/tree/main/Kusto%20KQL)
 
 ## Compute
 **Leveraging VM Insights**
