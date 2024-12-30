@@ -15,3 +15,6 @@
 
 ## Packer
 * [ElanShudnow-AzureCode-Packer](https://github.com/ElanShudnow/AzureCode/tree/main/Packer)
+
+## Azure Firewall
+* [terenceluk-AzureFirewall](https://github.com/terenceluk/Azure/tree/main/Azure%20Firewall)
