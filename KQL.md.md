@@ -12,6 +12,9 @@
 * [awesome-kql](https://github.com/globalbao/awesome-kql/blob/master/README.md)
 * [terenceluk-kusto](https://github.com/terenceluk/Azure/tree/main/Kusto%20KQL)
 
+**Azure Firewall**
+* [Azure-Firewall-Azure-Diagnostics.kusto](https://github.com/terenceluk/Azure/blob/main/Kusto%20KQL/Azure-Firewall-Azure-Diagnostics.kusto)
+
 ## Compute
 **Leveraging VM Insights**
 * [Azure VM Insights and Performance using KQL](https://charbelnemnom.com/get-azure-vm-insights-performance-using-kql/#Introduction)
