@@ -1,6 +1,7 @@
 # Scripts
 ## Repos with good utility scripts
 * [ElanShudnow-AzureCode-PowerShell](https://github.com/ElanShudnow/AzureCode/tree/main/PowerShell)
+* [terenceluk](https://github.com/terenceluk/Azure/tree/main)
 
 ## Utility Scripts
 **Get AvailabilityZoneMapping**
