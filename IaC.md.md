@@ -15,9 +15,9 @@
 **If/Else & Conditional Statements**
 * [Terraform If/Else statements with Conditional and Null Coalesce Examples](https://build5nines.com/terraform-if-else-statements-with-conditional-and-null-coalesce-examples/)
 
-## Repos
+## Repos & Accelerators
+**General Accelerators**
 * https://github.com/jakewalsh90/Terraform-Azure/tree/main
-* https://github.com/jakewalsh90/Terraform-Tips/tree/main
 * https://github.com/kumarvna
 * https://github.com/ned1313/Deep-Dive-Terraform/tree/main
 * https://github.com/terraform-azurerm-examples
