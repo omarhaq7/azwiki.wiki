@@ -55,6 +55,14 @@ AzureDiagnostics
 | where ResourceProvider == "MICROSOFT.NETWORK" and Category == "ApplicationGatewayFirewallLog"
 ```
 
+## Azure Web Application Firewall (WAF)
+```kql
+AzureDiagnostics
+| where Category == "FrontDoorWebApplicationFirewallLog"
+| order by TimeGenerated desc
+| limit 100
+```
+
 # RBAC
 `authorizationresources
 | where type == "microsoft.authorization/roleassignments" and properties.principalId == <GUID>`
