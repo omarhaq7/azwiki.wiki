@@ -104,6 +104,13 @@ General Notes
 ## Extensions (specific for VMSS)
 * [Sequence extension provisioning in Virtual Machine Scale Sets](https://learn.microsoft.com/en-us/azure/virtual-machine-scale-sets/virtual-machine-scale-sets-extension-sequencing)
 
+## VMSS Snapshots
+
+https://learn.microsoft.com/en-us/azure/virtual-machines/snapshot-copy-managed-disk?tabs=portal
+https://learn.microsoft.com/en-us/azure/virtual-machines/disks-incremental-snapshots?tabs=azure-cli
+https://dubeyanjali1303.medium.com/azure-vm-snapshots-3347979f6422
+https://github.com/CorgiDev/AzureVMSnapshots
+
 ## Placement Groups & VMSS
 * Scale sets created from custom images (VM images you create and upload yourself) can currently scale up to 1000 VMs. Plan for multiple scale sets for more than 1000 instances.
 * Choose Scale sets with Uniform orchestration. Virtual Machine Scale Sets with Uniform orchestration use a virtual machine profile or template to scale up to desired capacity.
