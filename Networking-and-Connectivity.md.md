@@ -47,6 +47,9 @@ Understand the basics of Azure network topology and best practices to get starte
 [Name resolution for resources in Azure virtual networks](https://learn.microsoft.com/en-us/azure/virtual-network/virtual-networks-name-resolution-for-vms-and-role-instances?tabs=redhat)
 
 **Private Endpoints**
+**How Private Link / Endpoints Work**
+* [Private Link reality bites](https://blog.cloudtrooper.net/category/privatelink/privatelinkrealitybites/)
+
 **Network Policies for Private Endpoints**
 * [Manage network policies for private endpoints](https://learn.microsoft.com/en-us/azure/private-link/disable-private-endpoint-network-policy?tabs=network-policy-portal)
 
