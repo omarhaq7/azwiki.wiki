@@ -34,6 +34,7 @@ Understand the basics of Azure network topology and best practices to get starte
 
 - [Define an Azure network topology - Cloud Adoption Framework](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/azure-setup-guide/network-topology-and-connectivity)
 - [Ten Azure networking tips that may simplify your life - Microsoft Community Hub](https://techcommunity.microsoft.com/t5/azure-networking-blog/bg-p/AzureNetworkingBlog)
+* [Azure Virtual Networks Do Not Exist](https://aidanfinn.com/?p=23909)
 
 ## IP Management
 * [How to add a new CIDR to an existing Virtual Network](https://microsoft.github.io/AzureTipsAndTricks/blog/blog/tip224.html)
