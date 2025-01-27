@@ -17,7 +17,7 @@
 * [Frequently asked questions about Spot Virtual Machines](https://azure.microsoft.com/en-in/products/virtual-machines/spot#faq)
 ![image](https://github.com/user-attachments/assets/073a29ca-9af8-4b03-bb51-f65f7fe3e95c)
 
-# VM Billing
+## VM Billing
 **VM States and Billing**
 * https://learn.microsoft.com/en-us/azure/virtual-machines/states-billing#power-states-and-billing
 
