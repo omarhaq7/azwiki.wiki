@@ -30,6 +30,16 @@ https://github.com/peterbax117/azure-sas-token-expiration-alert
 * https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/migrating-from-the-azure-mma-to-ama-agent/ba-p/4027227
 * https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/azure-mma-agent-bulk-removal/ba-p/3980631 (legacy agent)
 
+## Action Groups
+**General**
+* https://learn.microsoft.com/en-us/azure/azure-monitor/alerts/action-groups
+
+**WebHooks**
+* https://learn.microsoft.com/en-us/azure/azure-monitor/alerts/action-groups#configure-authentication-for-secure-webhook
+
+
+
+
 # OpenTelemetry
 - Overview of OpenTelemetry: https://opentelemetry.io/docs/what-is-opentelemetry/
 
