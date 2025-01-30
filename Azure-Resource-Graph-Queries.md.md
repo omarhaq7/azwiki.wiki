@@ -265,7 +265,7 @@ Resources
 | order by location asc
 ```
 
-# Quota usage
+# Quota & AHUB usage
 ## Quota usage for VMs
 ```kql
 QuotaResources 
@@ -281,6 +281,47 @@ QuotaResources
 | where usagePercent > 80
 | join kind=leftouter (ResourceContainers | where type=='microsoft.resources/subscriptions' | project subscriptionName=name, subscriptionId) on subscriptionId
 | project subscriptionId, subscriptionName, location, usage, quota, quotaName, quotaLocalizedName, usagePercent
+```
+
+## Azure Hybrid Use Benefit (AHUB)
+**List VMs by Subscription**
+```kql
+resources
+| where type =~ 'microsoft.compute/virtualmachines'
+    and tostring(properties.storageProfile.imageReference.publisher) =~ 'MicrosoftWindowsServer'
+    and tostring(properties.['licenseType']) == 'Windows_Server'
+| extend SubscriptionId = tostring(split(id, '/')[2]), ResourceGroup = tostring(split(id, '/')[4])
+| summarize Count=count() by SubscriptionId, ResourceGroup, VMSize = tostring(properties.hardwareProfile.vmSize)
+| project SubscriptionId, ResourceGroup, VMSize, Count
+| order by SubscriptionId, ResourceGroup, VMSize
+```
+**Summarize by core count**
+```kql
+resources
+| where type =~ 'microsoft.compute/virtualmachines'
+    and tostring(properties.storageProfile.imageReference.publisher) =~ 'MicrosoftWindowsServer'
+    and tostring(properties.licenseType) == 'Windows_Server'
+| extend SubscriptionId = tostring(split(id, '/')[2]), 
+         ResourceGroup = tostring(split(id, '/')[4]), 
+         VMSize = tostring(properties.hardwareProfile.vmSize)
+| extend Cores = case(
+    VMSize == "Standard_B2ms", 2,
+    VMSize == "Standard_B4ms", 4,
+    VMSize == "Standard_B12ms", 12,
+    VMSize == "Standard_D2s_v5", 2,
+    VMSize == "Standard_D4s_v5", 4,
+    VMSize == "Standard_D4ds_v5", 4,
+    VMSize == "Standard_D8s_v5", 8,
+    VMSize == "Standard_D16s_v5", 16,
+    VMSize == "Standard_D32s_v5", 32,
+    VMSize == "Standard_E4s_v3", 4,
+    VMSize == "Standard_E8s_v3", 8,
+    VMSize == "Standard_E16s_v3", 16,
+    VMSize == "Standard_E32s_v3", 32,
+    0)  // Default to 0 if no match
+| summarize VMCount = count(), TotalCores = sum(Cores) by SubscriptionId, ResourceGroup, VMSize, Cores
+| project SubscriptionId, ResourceGroup, VMSize, Cores, VMCount, TotalCores
+| order by SubscriptionId, ResourceGroup, VMSize
 ```
 
 # Azure Resource Graph Queries - Health Events
