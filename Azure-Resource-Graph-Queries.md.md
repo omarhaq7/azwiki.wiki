@@ -265,6 +265,24 @@ Resources
 | order by location asc
 ```
 
+# Quota usage
+## Quota usage for VMs
+```kql
+QuotaResources 
+| where type =~ 'microsoft.compute/locations/usages' 
+| where isnotempty(properties) 
+| mv-expand propertyJson = properties.value 
+| extend usage = propertyJson.currentValue, 
+         quota = propertyJson.['limit'], 
+         quotaLocalizedName = tostring(propertyJson.['name'].localizedValue),
+         quotaName = tostring(propertyJson.['name'].value) 
+| extend usagePercent = toint(usage) * 100 / toint(quota) 
+| project-away properties
+| where usagePercent > 80
+| join kind=leftouter (ResourceContainers | where type=='microsoft.resources/subscriptions' | project subscriptionName=name, subscriptionId) on subscriptionId
+| project subscriptionId, subscriptionName, location, usage, quota, quotaName, quotaLocalizedName, usagePercent
+```
+
 # Azure Resource Graph Queries - Health Events
 ## List VMs affected by Live Migrations or Provisioning Failures
 ```kql
