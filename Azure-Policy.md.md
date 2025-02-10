@@ -54,6 +54,9 @@ References
 * [Create NSG Rule](https://www.azadvertizer.net/azpolicyadvertizer/b3c42011-a92e-467a-9fe7-cad14c218451.html)
 * [Deny inbound NSG Rule creation via Azure Policy](https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/deny-inbound-nsg-rule-creation-via-azure-policy/ba-p/4241803)
 
+**Network Specific**
+* [Audit or Deny the creation of Private Link Private DNS Zones](https://www.azadvertizer.net/azpolicyadvertizer/Audit-PrivateLinkDnsZones.html)
+
 **Tagging Specific Policies**
 * [Assign policy definitions for tag compliance](https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/tag-policies#policy-definitions)
 
