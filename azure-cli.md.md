@@ -41,6 +41,7 @@ This page serves as a quick reference for the most frequently used Azure CLI com
 - **Check network traffic on a specific eth interface**: `ethtool -S eth0 | grep ' vf_'`
 - **Create a virtual network**: `az network vnet create --resource-group <GroupName> --name <VNetName> --address-prefix 10.0.0.0/16`
 - **Create a subnet**: `az network vnet subnet create --resource-group <GroupName> --vnet-name <VNetName> --name <SubnetName> --address-prefixes 10.0.0.0/24`
+* **Check ExR Direct port availability** `az network express-route port location show -l "Equinix-San-Jose-SV1"` [CLI Ref](https://learn.microsoft.com/en-us/azure/expressroute/expressroute-howto-expressroute-direct-cli#resources)
 
 ### Azure Active Directory / Entra ID
 - **Create a user**: `az ad user create --display-name <DisplayName> --password <Password> --user-principal-name <UserPrincipalName>`
