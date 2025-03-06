@@ -7,9 +7,16 @@
 * [View resource changes in the Azure portal](https://learn.microsoft.com/en-us/azure/governance/resource-graph/changes/view-resource-changes)
 * [Change Actor](https://techcommunity.microsoft.com/t5/azure-governance-and-management/announcing-the-general-availability-of-change-actor/ba-p/4171801)
 
+## Azure Advisor
+- https://learn.microsoft.com/en-us/azure/advisor/advisor-azure-resource-graph
+
+## Sample queries for tags
+* https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/resource-graph-samples?tabs=azure-cli#sample-queries-for-tags
+
 **Resource Graph Examples & Sample Queries**
 * [Azure Resource Graph sample queries by category](https://learn.microsoft.com/en-us/azure/governance/resource-graph/samples/samples-by-category?tabs=azure-cli)
 * [AzureResourceGraph-Examples](https://github.com/scautomation/AzureResourceGraph-Examples/tree/master)
+
 
 # Azure Resource Graph Queries - Change Actor
 ```kql
