@@ -8,6 +8,18 @@
 ### VWAN Observability
 * [Monitoring, Metrics, and Alerts with Azure Virtual WAN - YouTube](https://www.youtube.com/watch?v=X1Zisq3Xt6Q)
 
+## S2S VPN Troubleshooting (including in VWAN)
+https://learn.microsoft.com/en-us/powershell/module/az.network/update-azvpnsite?view=azps-13.3.0
+
+`
+$vpnsite = Get-AzVpnSite -ResourceGroupName <"Resource Group"> -Name <"VPN site">
+Update-AzVpnSite -InputObject $vpnsite
+`
+
+Cmdlets for reference:
+[Get-AzVpnSite (Az.Network) | Microsoft Learn](https://learn.microsoft.com/en-us/powershell/module/az.network/get-azvpnsite?view=azps-13.3.0)
+[Update-AzVpnSite (Az.Network) | Microsoft Learn](https://learn.microsoft.com/en-us/powershell/module/az.network/update-azvpnsite?view=azps-13.3.0)
+
 ## Latency & performance tools
 > Network testing doing file transfers is not reccomended because that has dependency on storage and cannot tell if it is a network issue or a storage issue, not to mention most built-in copy tools (think Windows File Explorer drag and drop, Linux scp, rsync) use a single TCP stream, which won't get much throughput. Recommended approach is to test network throughput is to use at least 2 endpoints on each side and use a tool like
 [iPerf](https://iperf.fr/)
