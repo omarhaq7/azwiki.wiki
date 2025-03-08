@@ -11,6 +11,7 @@
 ## S2S VPN Troubleshooting (including in VWAN)
 https://learn.microsoft.com/en-us/powershell/module/az.network/update-azvpnsite?view=azps-13.3.0
 
+**Reset VPN Gateway Connections**
 `
 $vpnsite = Get-AzVpnSite -ResourceGroupName <"Resource Group"> -Name <"VPN site">
 Update-AzVpnSite -InputObject $vpnsite
