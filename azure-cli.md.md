@@ -57,6 +57,9 @@ This page serves as a quick reference for the most frequently used Azure CLI com
 - **Start a VM**: `az vm start --resource-group <GroupName> --name <VMName>`
 - **Stop a VM**: `az vm stop --resource-group <GroupName> --name <VMName>`
 
+**Searching for specific SKUs**
+* `az vm list-sizes -l westus2 | grep Standard_F`
+
 **Availability Zones & Viewing Restrictions**
 * az vm list-skus --location centralus --zone --all --output table
 * **To include SKUs with restrictions, use the --all parameter** az vm list-skus --location centralus --resource-type virtualMachines --zone --all --output table
