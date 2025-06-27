@@ -1,6 +1,6 @@
 # GitHub
 ## Repo Setup & AuthN
-* git remote set-url origin https://<username>:<PAT>/<reponame>
+* ```git remote set-url origin https://<username>:<PAT>/<reponame>```
 
 ## Authentication
 **General**
