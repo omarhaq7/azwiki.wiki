@@ -1,4 +1,7 @@
 # GitHub
+## Repo Setup & AuthN
+git remote set-url origin https://<username>:<PAT>/<reponame>
+
 ## Authentication
 **General**
 * [Types of GitHub accounts](https://docs.github.com/en/enterprise-cloud@latest/get-started/learning-about-github/types-of-github-accounts#enterprise-managed-users)
